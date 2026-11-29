@@ -1,253 +1,223 @@
 {
-  "checked_at": "2026-11-28T06:29:51.234152+00:00",
-  "date": "2026-11-28",
+  "checked_at": "2026-11-29T05:49:49.168300+00:00",
+  "date": "2026-11-29",
   "platforms": {
     "x": {
       "status": "ok",
       "items": [
         {
-          "heat": "425785",
-          "title": "#GMMTVStarlympics2026",
+          "heat": "36125",
+          "title": "Bama",
           "rank": 1,
-          "url": "https://x.com/search?q=%23GMMTVStarlympics2026&src=trend_click",
-          "title_zh": "#GMMTVStarlympics2026",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Bama&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "37004",
-          "title": "Lakers",
+          "heat": "45115",
+          "title": "Auburn",
           "rank": 2,
-          "url": "https://x.com/search?q=Lakers&src=trend_click",
-          "title_zh": "湖人队",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Auburn&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "69650",
-          "title": "Luka",
+          "heat": "37026",
+          "title": "Oregon",
           "rank": 3,
-          "url": "https://x.com/search?q=Luka&src=trend_click",
-          "title_zh": "卢卡",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Oregon&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "37027",
-          "title": "Spurs",
+          "heat": "134034",
+          "title": "#SurvivorSeries",
           "rank": 4,
-          "url": "https://x.com/search?q=Spurs&src=trend_click",
-          "title_zh": "热刺",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%23SurvivorSeries&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "",
-          "title": "Mark Pope",
+          "heat": "11341",
+          "title": "#PEBACAFamConcert",
           "rank": 5,
-          "url": "https://x.com/search?q=Mark+Pope&src=trend_click",
-          "title_zh": "马克·波普",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%23PEBACAFamConcert&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "14208",
-          "title": "スパリク",
+          "heat": "34671",
+          "title": "Indiana",
           "rank": 6,
-          "url": "https://x.com/search?q=%E3%82%B9%E3%83%91%E3%83%AA%E3%82%AF&src=trend_click",
-          "title_zh": "斯帕里克",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Indiana&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "",
-          "title": "#ホロじゃんスタイル診断",
+          "heat": "30440",
+          "title": "UCLA",
           "rank": 7,
-          "url": "https://x.com/search?q=%23%E3%83%9B%E3%83%AD%E3%81%98%E3%82%83%E3%82%93%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB%E8%A8%BA%E6%96%AD&src=trend_click",
-          "title_zh": "#Holojan式诊断",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=UCLA&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "66553",
-          "title": "JOONG DUNK JAIDEE SPORTS DAY",
+          "heat": "10865",
+          "title": "レジューノワール",
           "rank": 8,
-          "url": "https://x.com/search?q=JOONG+DUNK+JAIDEE+SPORTS+DAY&src=trend_click",
-          "title_zh": "JOONG DUNK JAIDEE 运动会",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%E3%83%AC%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%8E%E3%83%AF%E3%83%BC%E3%83%AB&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "",
-          "title": "運命のタレント",
+          "heat": "80101",
+          "title": "Washington",
           "rank": 9,
-          "url": "https://x.com/search?q=%E9%81%8B%E5%91%BD%E3%81%AE%E3%82%BF%E3%83%AC%E3%83%B3%E3%83%88&src=trend_click",
-          "title_zh": "命运的天赋",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Washington&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "#アニメスタいしかわ",
+          "title": "Almada",
           "rank": 10,
-          "url": "https://x.com/search?q=%23%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%B9%E3%82%BF%E3%81%84%E3%81%97%E3%81%8B%E3%82%8F&src=trend_click",
-          "title_zh": "#动漫明星石川",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Almada&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "119378",
-          "title": "Bronson Reed",
+          "heat": "49883",
+          "title": "Iowa",
           "rank": 11,
-          "url": "https://x.com/search?q=Bronson+Reed&src=trend_click",
-          "title_zh": "布朗森·里德",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Iowa&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "13607",
-          "title": "#KPF2026",
+          "heat": "109863",
+          "title": "ジャパンカップ",
           "rank": 12,
-          "url": "https://x.com/search?q=%23KPF2026&src=trend_click",
-          "title_zh": "#KPF2026",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%AB%E3%83%83%E3%83%97&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "17842",
-          "title": "#PinoyBigBoycottDay7",
+          "heat": "",
+          "title": "DeBoer",
           "rank": 13,
-          "url": "https://x.com/search?q=%23PinoyBigBoycottDay7&src=trend_click",
-          "title_zh": "#PinoyBigBoycottDay7",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=DeBoer&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "20019",
-          "title": "Wemby",
+          "heat": "10849",
+          "title": "Grubb",
           "rank": 14,
-          "url": "https://x.com/search?q=Wemby&src=trend_click",
-          "title_zh": "温比",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Grubb&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "セシリア先生",
+          "title": "#ยัวร์ทูบเบอร์Q12",
           "rank": 15,
-          "url": "https://x.com/search?q=%E3%82%BB%E3%82%B7%E3%83%AA%E3%82%A2%E5%85%88%E7%94%9F&src=trend_click",
-          "title_zh": "张柏芝老师",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%23%E0%B8%A2%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B9%E0%B8%9A%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8CQ12&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "Reaves",
+          "title": "YOURTUBER Q12",
           "rank": 16,
-          "url": "https://x.com/search?q=Reaves&src=trend_click",
-          "title_zh": "里夫斯",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=YOURTUBER+Q12&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "18891",
-          "title": "MCDO BETTER PBB",
+          "heat": "18258",
+          "title": "#PinoyBigBoycottDay8",
           "rank": 17,
-          "url": "https://x.com/search?q=MCDO+BETTER+PBB&src=trend_click",
-          "title_zh": "MCDO 更好的 PBB",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%23PinoyBigBoycottDay8&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "GoFood DiGoPay Mulai 5RB",
+          "title": "#星の海パフポスト",
           "rank": 18,
-          "url": "https://x.com/search?q=GoFood+DiGoPay+Mulai+5RB&src=trend_click",
-          "title_zh": "GoFood DiGoPay 5K 起",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%23%E6%98%9F%E3%81%AE%E6%B5%B7%E3%83%91%E3%83%95%E3%83%9D%E3%82%B9%E3%83%88&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "26046",
-          "title": "WILLIAMEST WESLEY RACE ON",
+          "heat": "",
+          "title": "Cerrillo",
           "rank": 19,
-          "url": "https://x.com/search?q=WILLIAMEST+WESLEY+RACE+ON&src=trend_click",
-          "title_zh": "威廉梅斯特韦斯利比赛",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Cerrillo&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "14947",
-          "title": "伊藤大海",
+          "heat": "",
+          "title": "パフメール",
           "rank": 20,
-          "url": "https://x.com/search?q=%E4%BC%8A%E8%97%A4%E5%A4%A7%E6%B5%B7&src=trend_click",
-          "title_zh": "伊藤大海",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%E3%83%91%E3%83%95%E3%83%A1%E3%83%BC%E3%83%AB&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "Kessler",
+          "title": "Mike Love",
           "rank": 21,
-          "url": "https://x.com/search?q=Kessler&src=trend_click",
-          "title_zh": "凯斯勒",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Mike+Love&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "",
-          "title": "そくほー",
+          "heat": "12698",
+          "title": "🌱12",
           "rank": 22,
-          "url": "https://x.com/search?q=%E3%81%9D%E3%81%8F%E3%81%BB%E3%83%BC&src=trend_click",
-          "title_zh": "束峰",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%F0%9F%8C%B112&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "15684",
-          "title": "Goodbye Police in Love",
+          "heat": "19452",
+          "title": "PROVE YOUR INTEGRITY GMA",
           "rank": 23,
-          "url": "https://x.com/search?q=Goodbye+Police+in+Love&src=trend_click",
-          "title_zh": "再见爱情警察",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=PROVE+YOUR+INTEGRITY+GMA&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "17471",
-          "title": "PPP FAMILY FIGHTING",
+          "heat": "121875",
+          "title": "River",
           "rank": 24,
-          "url": "https://x.com/search?q=PPP+FAMILY+FIGHTING&src=trend_click",
-          "title_zh": "PPP家庭斗争",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=River&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "GO GO JOSSGAWIN GUINZLY",
+          "title": "War Eagle",
           "rank": 25,
-          "url": "https://x.com/search?q=GO+GO+JOSSGAWIN+GUINZLY&src=trend_click",
-          "title_zh": "GO GO 乔斯加温·吉兹利",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=War+Eagle&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "アメリカンドッグ",
+          "title": "Alex Golesh",
           "rank": 26,
-          "url": "https://x.com/search?q=%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%89%E3%83%83%E3%82%B0&src=trend_click",
-          "title_zh": "玉米热狗",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Alex+Golesh&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "ディディ",
+          "title": "のど自慢",
           "rank": 27,
-          "url": "https://x.com/search?q=%E3%83%87%E3%82%A3%E3%83%87%E3%82%A3&src=trend_click",
-          "title_zh": "滴滴",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=%E3%81%AE%E3%81%A9%E8%87%AA%E6%85%A2&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
-          "heat": "10057",
-          "title": "ベルベットルーム",
+          "heat": "75883",
+          "title": "The Rock",
           "rank": 28,
-          "url": "https://x.com/search?q=%E3%83%99%E3%83%AB%E3%83%99%E3%83%83%E3%83%88%E3%83%AB%E3%83%BC%E3%83%A0&src=trend_click",
-          "title_zh": "天鹅绒房间",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=The+Rock&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "महान समाज",
+          "title": "War Damn Eagle",
           "rank": 29,
-          "url": "https://x.com/search?q=%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A8+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C&src=trend_click",
-          "title_zh": "伟大的社会",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=War+Damn+Eagle&src=trend_click",
+          "translation_status": "unavailable"
         },
         {
           "heat": "",
-          "title": "オーイシ",
+          "title": "Raiola",
           "rank": 30,
-          "url": "https://x.com/search?q=%E3%82%AA%E3%83%BC%E3%82%A4%E3%82%B7&src=trend_click",
-          "title_zh": "大石",
-          "translation_status": "machine"
+          "url": "https://x.com/search?q=Raiola&src=trend_click",
+          "translation_status": "unavailable"
         }
       ],
-      "collected_at": "2026-11-28T06:29:51.244380+00:00",
-      "upstream_time": "2026-11-28T05:51:25.718000+00:00",
+      "collected_at": "2026-11-29T05:49:49.212211+00:00",
+      "upstream_time": "2026-11-29T05:15:27.133000+00:00",
       "kind": "third_party_trends",
       "region": "全球 · 保留榜单原语言",
       "source_name": "Trends24",
@@ -256,764 +226,383 @@
     },
     "bilibili": {
       "status": "ok",
-      "collected_at": "2026-11-28T06:29:51.724602+00:00",
+      "collected_at": "2026-11-29T05:49:49.873365+00:00",
       "items": [
         {
           "rank": 1,
-          "title": "黎曼猜想证明为何能被大幅压缩",
-          "heat": 2676544,
-          "url": "https://search.bilibili.com/all?keyword=%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E8%AF%81%E6%98%8E%E4%B8%BA%E4%BD%95%E8%83%BD%E8%A2%AB%E5%A4%A7%E5%B9%85%E5%8E%8B%E7%BC%A9"
+          "title": "神23神24航天员完成在轨交接",
+          "heat": 5412472,
+          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E23%E7%A5%9E24%E8%88%AA%E5%A4%A9%E5%91%98%E5%AE%8C%E6%88%90%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5"
         },
         {
           "rank": 2,
-          "title": "歼35A落地珠海将首次静态展示",
-          "heat": 1629869,
-          "url": "https://search.bilibili.com/all?keyword=%E6%AD%BC35A%E8%90%BD%E5%9C%B0%E7%8F%A0%E6%B5%B7%E5%B0%86%E9%A6%96%E6%AC%A1%E9%9D%99%E6%80%81%E5%B1%95%E7%A4%BA"
+          "title": "IG官宣Assum选手离队",
+          "heat": 5006912,
+          "url": "https://search.bilibili.com/all?keyword=IG%E5%AE%98%E5%AE%A3Assum%E9%80%89%E6%89%8B%E7%A6%BB%E9%98%9F"
         },
         {
           "rank": 3,
-          "title": "文班亚马25分16板助马刺逆转湖人",
-          "heat": 1559084,
-          "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%8F%AD%E4%BA%9A%E9%A9%AC25%E5%88%8616%E6%9D%BF%E5%8A%A9%E9%A9%AC%E5%88%BA%E9%80%86%E8%BD%AC%E6%B9%96%E4%BA%BA"
+          "title": "华语辩坛老友赛",
+          "heat": 1183668,
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E8%AF%AD%E8%BE%A9%E5%9D%9B%E8%80%81%E5%8F%8B%E8%B5%9B"
         },
         {
           "rank": 4,
-          "title": "拉宏桑即将走出哈萨克斯坦",
-          "heat": 1456164,
-          "url": "https://search.bilibili.com/all?keyword=%E6%8B%89%E5%AE%8F%E6%A1%91%E5%8D%B3%E5%B0%86%E8%B5%B0%E5%87%BA%E5%93%88%E8%90%A8%E5%85%8B%E6%96%AF%E5%9D%A6"
+          "title": "曼联再丢4球濒临垫底如何自救",
+          "heat": 1074920,
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E5%86%8D%E4%B8%A24%E7%90%83%E6%BF%92%E4%B8%B4%E5%9E%AB%E5%BA%95%E5%A6%82%E4%BD%95%E8%87%AA%E6%95%91"
         },
         {
           "rank": 5,
-          "title": "MRC vs ACT IVL秋季赛",
-          "heat": 1413310,
-          "url": "https://search.bilibili.com/all?keyword=MRC%20vs%20ACT%20IVL%E7%A7%8B%E5%AD%A3%E8%B5%9B"
+          "title": "小孩曾卓君进入SWC决赛",
+          "heat": 1005806,
+          "url": "https://search.bilibili.com/all?keyword=%E5%B0%8F%E5%AD%A9%E6%9B%BE%E5%8D%93%E5%90%9B%E8%BF%9B%E5%85%A5SWC%E5%86%B3%E8%B5%9B"
         },
         {
           "rank": 6,
-          "title": "切尔西雪崩式连败原因何在",
-          "heat": 1260286,
-          "url": "https://search.bilibili.com/all?keyword=%E5%88%87%E5%B0%94%E8%A5%BF%E9%9B%AA%E5%B4%A9%E5%BC%8F%E8%BF%9E%E8%B4%A5%E5%8E%9F%E5%9B%A0%E4%BD%95%E5%9C%A8"
+          "title": "AI发展会催生出新岗位吗",
+          "heat": 865633,
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%8F%91%E5%B1%95%E4%BC%9A%E5%82%AC%E7%94%9F%E5%87%BA%E6%96%B0%E5%B2%97%E4%BD%8D%E5%90%97"
         },
         {
           "rank": 7,
-          "title": "UP主亲身试验短剧真会降智吗",
-          "heat": 1040100,
-          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E4%BA%B2%E8%BA%AB%E8%AF%95%E9%AA%8C%E7%9F%AD%E5%89%A7%E7%9C%9F%E4%BC%9A%E9%99%8D%E6%99%BA%E5%90%97"
+          "title": "秦牧陷神舟空间禁制",
+          "heat": 849940,
+          "url": "https://search.bilibili.com/all?keyword=%E7%A7%A6%E7%89%A7%E9%99%B7%E7%A5%9E%E8%88%9F%E7%A9%BA%E9%97%B4%E7%A6%81%E5%88%B6"
         },
         {
           "rank": 8,
-          "title": "挑战在罪恶都市做好人好事",
-          "heat": 962847,
-          "url": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E5%9C%A8%E7%BD%AA%E6%81%B6%E9%83%BD%E5%B8%82%E5%81%9A%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B"
+          "title": "AI大模型算法对抗大赛",
+          "heat": 842759,
+          "url": "https://search.bilibili.com/all?keyword=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95%E5%AF%B9%E6%8A%97%E5%A4%A7%E8%B5%9B"
         },
         {
           "rank": 9,
-          "title": "起底后会友期节目组的叙事诡计",
-          "heat": 935775,
-          "url": "https://search.bilibili.com/all?keyword=%E8%B5%B7%E5%BA%95%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%8A%82%E7%9B%AE%E7%BB%84%E7%9A%84%E5%8F%99%E4%BA%8B%E8%AF%A1%E8%AE%A1"
+          "title": "曼联队史首次英超十轮不胜",
+          "heat": 784645,
+          "url": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%94%E9%98%9F%E5%8F%B2%E9%A6%96%E6%AC%A1%E8%8B%B1%E8%B6%85%E5%8D%81%E8%BD%AE%E4%B8%8D%E8%83%9C"
         },
         {
           "rank": 10,
-          "title": "7.9分的DC泥面人值得看吗",
-          "heat": 862690,
-          "url": "https://search.bilibili.com/all?keyword=7.9%E5%88%86%E7%9A%84DC%E6%B3%A5%E9%9D%A2%E4%BA%BA%E5%80%BC%E5%BE%97%E7%9C%8B%E5%90%97"
+          "title": "如果在GTA6赚的钱成为真的钱",
+          "heat": 764432,
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9C%E5%9C%A8GTA6%E8%B5%9A%E7%9A%84%E9%92%B1%E6%88%90%E4%B8%BA%E7%9C%9F%E7%9A%84%E9%92%B1"
         },
         {
           "rank": 11,
-          "title": "下一个是谁7大决战",
-          "heat": 805214,
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%98%AF%E8%B0%817%E5%A4%A7%E5%86%B3%E6%88%98"
+          "title": "UP主把粉丝评论做成游戏",
+          "heat": 764431,
+          "url": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E6%8A%8A%E7%B2%89%E4%B8%9D%E8%AF%84%E8%AE%BA%E5%81%9A%E6%88%90%E6%B8%B8%E6%88%8F"
         },
         {
           "rank": 12,
-          "title": "厉娜和文吉儿的共同点在哪",
-          "heat": 730258,
-          "url": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E5%92%8C%E6%96%87%E5%90%89%E5%84%BF%E7%9A%84%E5%85%B1%E5%90%8C%E7%82%B9%E5%9C%A8%E5%93%AA"
+          "title": "汉斯季默为终末地音乐会作曲",
+          "heat": 764429,
+          "url": "https://search.bilibili.com/all?keyword=%E6%B1%89%E6%96%AF%E5%AD%A3%E9%BB%98%E4%B8%BA%E7%BB%88%E6%9C%AB%E5%9C%B0%E9%9F%B3%E4%B9%90%E4%BC%9A%E4%BD%9C%E6%9B%B2"
         },
         {
           "rank": 13,
-          "title": "后会友期名场面画地为牢来了",
-          "heat": 730257,
-          "url": "https://search.bilibili.com/all?keyword=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%8D%E5%9C%BA%E9%9D%A2%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E6%9D%A5%E4%BA%86"
+          "title": "绝区零挽昼设计幕后",
+          "heat": 764428,
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E6%8C%BD%E6%98%BC%E8%AE%BE%E8%AE%A1%E5%B9%95%E5%90%8E"
         },
         {
           "rank": 14,
-          "title": "英语属于刘晓艳",
-          "heat": 730255,
-          "url": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E8%AF%AD%E5%B1%9E%E4%BA%8E%E5%88%98%E6%99%93%E8%89%B3"
+          "title": "绝区零fes绝活哥齐聚B站展台",
+          "heat": 764427,
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%9D%E5%8C%BA%E9%9B%B6fes%E7%BB%9D%E6%B4%BB%E5%93%A5%E9%BD%90%E8%81%9AB%E7%AB%99%E5%B1%95%E5%8F%B0"
         },
         {
           "rank": 15,
-          "title": "弹丸论破超高校级的绝望舞步",
-          "heat": 730254,
-          "url": "https://search.bilibili.com/all?keyword=%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E8%B6%85%E9%AB%98%E6%A0%A1%E7%BA%A7%E7%9A%84%E7%BB%9D%E6%9C%9B%E8%88%9E%E6%AD%A5"
+          "title": "Tank曾沛慈记忆是阵阵花香",
+          "heat": 764426,
+          "url": "https://search.bilibili.com/all?keyword=Tank%E6%9B%BE%E6%B2%9B%E6%85%88%E8%AE%B0%E5%BF%86%E6%98%AF%E9%98%B5%E9%98%B5%E8%8A%B1%E9%A6%99"
         },
         {
           "rank": 16,
-          "title": "BLG夺冠背后的心路历程",
-          "heat": 730253,
-          "url": "https://search.bilibili.com/all?keyword=BLG%E5%A4%BA%E5%86%A0%E8%83%8C%E5%90%8E%E7%9A%84%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B"
+          "title": "画地为牢的原片有多烧心",
+          "heat": 764424,
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E7%9A%84%E5%8E%9F%E7%89%87%E6%9C%89%E5%A4%9A%E7%83%A7%E5%BF%83"
         },
         {
           "rank": 17,
-          "title": "可口可乐为何不标生产日期了",
-          "heat": 730252,
-          "url": "https://search.bilibili.com/all?keyword=%E5%8F%AF%E5%8F%A3%E5%8F%AF%E4%B9%90%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%A0%87%E7%94%9F%E4%BA%A7%E6%97%A5%E6%9C%9F%E4%BA%86"
+          "title": "伊拉克UP主为贵州装路灯",
+          "heat": 764409,
+          "url": "https://search.bilibili.com/all?keyword=%E4%BC%8A%E6%8B%89%E5%85%8BUP%E4%B8%BB%E4%B8%BA%E8%B4%B5%E5%B7%9E%E8%A3%85%E8%B7%AF%E7%81%AF"
         },
         {
           "rank": 18,
-          "title": "罗小黑无限给小白家长送礼",
-          "heat": 730251,
-          "url": "https://search.bilibili.com/all?keyword=%E7%BD%97%E5%B0%8F%E9%BB%91%E6%97%A0%E9%99%90%E7%BB%99%E5%B0%8F%E7%99%BD%E5%AE%B6%E9%95%BF%E9%80%81%E7%A4%BC"
+          "title": "特朗普为何不反腐还卖特赦",
+          "heat": 764389,
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E4%B8%8D%E5%8F%8D%E8%85%90%E8%BF%98%E5%8D%96%E7%89%B9%E8%B5%A6"
         },
         {
           "rank": 19,
-          "title": "赖冠霖和赵昭仪聊花少前后",
-          "heat": 730251,
-          "url": "https://search.bilibili.com/all?keyword=%E8%B5%96%E5%86%A0%E9%9C%96%E5%92%8C%E8%B5%B5%E6%98%AD%E4%BB%AA%E8%81%8A%E8%8A%B1%E5%B0%91%E5%89%8D%E5%90%8E"
+          "title": "下一个是谁7大决战",
+          "heat": 764337,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8B%E4%B8%80%E4%B8%AA%E6%98%AF%E8%B0%817%E5%A4%A7%E5%86%B3%E6%88%98"
         },
         {
           "rank": 20,
-          "title": "中国男篮爆冷不敌沙特",
-          "heat": 730250,
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E7%88%86%E5%86%B7%E4%B8%8D%E6%95%8C%E6%B2%99%E7%89%B9"
+          "title": "巴拉拉东北魔仙",
+          "heat": 763834,
+          "url": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E6%8B%89%E6%8B%89%E4%B8%9C%E5%8C%97%E9%AD%94%E4%BB%99"
         },
         {
           "rank": 21,
           "title": "韩立炼制阴火雷",
-          "heat": 730250,
+          "heat": 763668,
           "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E7%AB%8B%E7%82%BC%E5%88%B6%E9%98%B4%E7%81%AB%E9%9B%B7"
         },
         {
           "rank": 22,
-          "title": "假如罗永浩和厉娜对质",
-          "heat": 730248,
-          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E7%BD%97%E6%B0%B8%E6%B5%A9%E5%92%8C%E5%8E%89%E5%A8%9C%E5%AF%B9%E8%B4%A8"
+          "title": "厉娜和文吉儿的共同点在哪",
+          "heat": 763103,
+          "url": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E5%92%8C%E6%96%87%E5%90%89%E5%84%BF%E7%9A%84%E5%85%B1%E5%90%8C%E7%82%B9%E5%9C%A8%E5%93%AA"
         },
         {
           "rank": 23,
-          "title": "华山最险栈道有多刺激",
-          "heat": 730247,
-          "url": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E5%B1%B1%E6%9C%80%E9%99%A9%E6%A0%88%E9%81%93%E6%9C%89%E5%A4%9A%E5%88%BA%E6%BF%80"
+          "title": "复联3会成漫威群像天花板吗",
+          "heat": 758941,
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%943%E4%BC%9A%E6%88%90%E6%BC%AB%E5%A8%81%E7%BE%A4%E5%83%8F%E5%A4%A9%E8%8A%B1%E6%9D%BF%E5%90%97"
         },
         {
           "rank": 24,
-          "title": "胡兵做客papi自曝50岁仍长身高",
-          "heat": 730247,
-          "url": "https://search.bilibili.com/all?keyword=%E8%83%A1%E5%85%B5%E5%81%9A%E5%AE%A2papi%E8%87%AA%E6%9B%9D50%E5%B2%81%E4%BB%8D%E9%95%BF%E8%BA%AB%E9%AB%98"
+          "title": "美妆UP主小猪姐姐结婚",
+          "heat": 744555,
+          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%A6%86UP%E4%B8%BB%E5%B0%8F%E7%8C%AA%E5%A7%90%E5%A7%90%E7%BB%93%E5%A9%9A"
         },
         {
           "rank": 25,
-          "title": "迈阿密国际季后赛两连败出局",
-          "heat": 730246,
-          "url": "https://search.bilibili.com/all?keyword=%E8%BF%88%E9%98%BF%E5%AF%86%E5%9B%BD%E9%99%85%E5%AD%A3%E5%90%8E%E8%B5%9B%E4%B8%A4%E8%BF%9E%E8%B4%A5%E5%87%BA%E5%B1%80"
+          "title": "许飞告密争议能找到答案吗",
+          "heat": 724965,
+          "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE%E8%83%BD%E6%89%BE%E5%88%B0%E7%AD%94%E6%A1%88%E5%90%97"
         },
         {
           "rank": 26,
-          "title": "国乙爱的缄默法则首曝PV",
-          "heat": 730244,
-          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%B9%99%E7%88%B1%E7%9A%84%E7%BC%84%E9%BB%98%E6%B3%95%E5%88%99%E9%A6%96%E6%9B%9DPV"
-        },
-        {
-          "rank": 27,
           "title": "Claude开发搜打撤游戏",
-          "heat": 730241,
+          "heat": 688170,
           "url": "https://search.bilibili.com/all?keyword=Claude%E5%BC%80%E5%8F%91%E6%90%9C%E6%89%93%E6%92%A4%E6%B8%B8%E6%88%8F"
         },
         {
+          "rank": 27,
+          "title": "挑战把GTA6的鳄鱼运到市中心",
+          "heat": 681205,
+          "url": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E6%8A%8AGTA6%E7%9A%84%E9%B3%84%E9%B1%BC%E8%BF%90%E5%88%B0%E5%B8%82%E4%B8%AD%E5%BF%83"
+        },
+        {
           "rank": 28,
-          "title": "神24发射引印度网友争议",
-          "heat": 730211,
-          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E24%E5%8F%91%E5%B0%84%E5%BC%95%E5%8D%B0%E5%BA%A6%E7%BD%91%E5%8F%8B%E4%BA%89%E8%AE%AE"
+          "title": "欧盟特别峰会为何分歧明显",
+          "heat": 680204,
+          "url": "https://search.bilibili.com/all?keyword=%E6%AC%A7%E7%9B%9F%E7%89%B9%E5%88%AB%E5%B3%B0%E4%BC%9A%E4%B8%BA%E4%BD%95%E5%88%86%E6%AD%A7%E6%98%8E%E6%98%BE"
         },
         {
           "rank": 29,
-          "title": "欢迎来龙餐馆B站上线",
-          "heat": 730028,
-          "url": "https://search.bilibili.com/all?keyword=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86B%E7%AB%99%E4%B8%8A%E7%BA%BF"
+          "title": "凡人新角色白凝道友登场",
+          "heat": 674642,
+          "url": "https://search.bilibili.com/all?keyword=%E5%87%A1%E4%BA%BA%E6%96%B0%E8%A7%92%E8%89%B2%E7%99%BD%E5%87%9D%E9%81%93%E5%8F%8B%E7%99%BB%E5%9C%BA"
         },
         {
           "rank": 30,
-          "title": "厉娜许飞不同频的原因何在",
-          "heat": 729273,
-          "url": "https://search.bilibili.com/all?keyword=%E5%8E%89%E5%A8%9C%E8%AE%B8%E9%A3%9E%E4%B8%8D%E5%90%8C%E9%A2%91%E7%9A%84%E5%8E%9F%E5%9B%A0%E4%BD%95%E5%9C%A8"
+          "title": "LOL 休赛期一起跳舞",
+          "heat": 669811,
+          "url": "https://search.bilibili.com/all?keyword=LOL%20%E4%BC%91%E8%B5%9B%E6%9C%9F%E4%B8%80%E8%B5%B7%E8%B7%B3%E8%88%9E"
         }
       ],
       "endpoint": "https://api.bilibili.com/x/web-interface/search/square?limit=30",
       "upstream_time": null
     },
-    "facebook": {
-      "status": "ok",
-      "items": [
-        {
-          "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXNFeVY3UFR6eFlYQ0xBc21CSGs3S25xN21IYUxSbzZrdF9rMGV2WXRGMG9GeUIzSmUwTFp0VVl3bmxEa01lZXM3TXdSM0lEdnhKd0RRM0VzS0FmZk1ZWWtzaTBNQndRdkxyaDUxVlZ0Q1pqMk9NVVVLekkycTNGUg?oc=5",
-          "heat": "",
-          "publisher": "CNN",
-          "feed_time": "2026-11-26T10:00:15+00:00",
-          "source_url": "https://www.cnn.com",
-          "rank": 1,
-          "title_zh": "由于担心人工智能会窃取他们的作品，艺术家正在退出 Instagram 和 Facebook",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Woman drags, runs over seller during Gwinnett County Facebook Marketplace robbery, police say",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSndRZ01OdUdyZDFrUk84akFwNDFwUjkyVE9CN3FqdmxtOGJoYzJCc3JkN1U0YU5yd2pOSTlzMVJERWdjSjdDMUUybDlUVzhzNnhqOEhUbExocW51VzRtdmp1YkkwcnVaV3JQOUkwSmh1NzRYdGFpelRkV29UY1RpX1VUaEN2OVctTWdqWmdySjhRY1RxQlBUUHJ5MDBsdndEenk3cTE3Q1gxTzJ6aUl3Mmw5Rmk3U0NUcmRqRHpKY2ppVU96RVMydQ?oc=5",
-          "heat": "",
-          "publisher": "CBS News",
-          "feed_time": "2026-11-25T16:44:06+00:00",
-          "source_url": "https://www.cbsnews.com",
-          "rank": 2,
-          "title_zh": "警方称，格威内特县 Facebook Marketplace 抢劫案中，一名女子拖拽、碾压卖家",
-          "translation_status": "machine"
-        }
-      ],
-      "collected_at": "2026-11-28T06:29:51.242548+00:00",
-      "kind": "reported_signals",
-      "region": "全球报道 · 英文优先",
-      "source_name": "英文媒体报道",
-      "source_url": "https://www.facebook.com/",
-      "partial": false,
-      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
-      "empty_reason": ""
-    },
-    "tiktok": {
-      "status": "ok",
-      "items": [
-        {
-          "title": "Weekly quiz: What shocked a TikTok star at Number 10?",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdGxTMW1EdmhhUktyLXl5VndVWkdDVWN1Zy1LUE4xakMtd29fb1R2b0xJZEVxVGhpaXpUanJxN1o4Ukk3Zk1iVGpnU1NVTkNBUWxnMHJheFp6Q0E?oc=5",
-          "heat": "",
-          "publisher": "BBC",
-          "feed_time": "2026-11-27T06:22:08+00:00",
-          "source_url": "https://www.bbc.com",
-          "rank": 1,
-          "title_zh": "每周测验：是什么让排名第十的 TikTok 明星感到震惊？",
-          "translation_status": "machine"
-        },
-        {
-          "title": "How To Use New TikTok Comment Features To Speed Up Conversion",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0d2wyNkNWUHNNRXFBNU9PWEl0RGt2eVFtOWdyUWV6QmNSYzhUTlpxU0FNQ2ZSWUNtNE9yUkEtZldDTm52Tm1hajFIUUo3QnRjOXdfd3NfRWNlb2NTTFN2QmlZcW12TGZOWkhzdktjdFotT09VM0NUQzN4NmVqRmhoTHRzWFhucTJDTG9zWGxGTmdsb0Q5dkx5QTRrT2M?oc=5",
-          "heat": "",
-          "publisher": "Social Media Examiner",
-          "feed_time": "2026-11-26T11:08:11+00:00",
-          "source_url": "https://www.socialmediaexaminer.com",
-          "rank": 2,
-          "title_zh": "如何使用新的 TikTok 评论功能加速转化",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Burnham refuses to apologise over controversial video by TikTok star despite calling it ‘wrong’",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1pMUHdIVXhOZElTcG1ZYS0yc0VxRVFpWENBZUMwc0VPeTI3TGxUakJqVkpMT2xOYnN3U0lGbGFxUVhoam1qSUtUUk1GZ2hEY2xLN01wdlM2ZDZFUEJ3ZnlQODU0Rlc0TmlKWDFtZHdXWUlDWll5V1prb05iVjFQekxDaHJBUjZsQ0ZzOC0wME5CZGFLN0lfTnh6SQ?oc=5",
-          "heat": "",
-          "publisher": "The Independent",
-          "feed_time": "2026-11-25T18:30:00+00:00",
-          "source_url": "https://www.independent.co.uk",
-          "rank": 3,
-          "title_zh": "伯纳姆拒绝就 TikTok 明星有争议的视频道歉，尽管称其为“错误”",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Why Burnham won’t say sorry over TikTok influencer row",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXRQbThsTGVnWlYtN1BQalF2OFc0N2duUDNqYnFXb0FlSFRBdVpIU0RxQkRzV0JtOE1MNHBKUHJyaWs0cXpDaDhXZnFqV3NrSlRtSVA4NXMxeFBuY2w5VVdkMjRHVVRTOE1MNlRBOGFvYlRKWm5obDlEbDdkekJKZmM2OG5DdUpFbmJIWTN5NkJabVFmb3RjUWpGbFA?oc=5",
-          "heat": "",
-          "publisher": "The Independent",
-          "feed_time": "2026-11-25T13:25:00+00:00",
-          "source_url": "https://www.independent.co.uk",
-          "rank": 4,
-          "title_zh": "为什么伯纳姆不会就 TikTok 影响者之争道歉",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Meta Is a Surprise Winner in TikTok Shop's Holiday Push",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlBEb1NtNUNrSm5ZMk1xRnk1ZGZGc3JvQzl1VWowbEx5aWw2eG5KaDRJbHlScUZhTzRhdkxQUTdmQXdzUUZVR2FTMmtWR2FOMUdDbGJBOXVudFFnTkJzQ0JqdE9oZUlKWDhpLVlQWHF5MDZxQjlCOVVRUGdiWHFZaC1Nb2daZkNfSHFUbHhhZm5maUxpUDNOQUxB?oc=5",
-          "heat": "",
-          "publisher": "Business Insider",
-          "feed_time": "2026-11-25T12:00:00+00:00",
-          "source_url": "https://www.businessinsider.com",
-          "rank": 5,
-          "title_zh": "Meta 出人意料地成为 TikTok 商店假日推送的赢家",
-          "translation_status": "machine"
-        },
-        {
-          "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkJCVnpGeG1jdkNoT2pFamlJek51R3ZXZFpEeDV6ZDFyTUhuTlAtdjhNSE9DUGVCXzdHRE1ydE9XT1dPOTk3Ulkta1ktOWZsMXh2Z3ZDbEZNZHlpRkJWanJRc1NuMHg5Sk9oSWJFcUc5VVpyMFk2Vk5qS2RMTjNWbWxpRUMwOVJUcVhDTEhBaGpod0tyMENfQW16UXpqdw?oc=5",
-          "heat": "",
-          "publisher": "WIRED",
-          "feed_time": "2026-11-25T11:00:00+00:00",
-          "source_url": "https://www.wired.com",
-          "rank": 6,
-          "title_zh": "“真正的犯罪社区”正在通过 TikTok 煽动暴力袭击",
-          "translation_status": "machine"
-        }
-      ],
-      "collected_at": "2026-11-28T06:29:51.246381+00:00",
-      "kind": "reported_signals",
-      "region": "全球报道 · 英文优先",
-      "source_name": "英文媒体报道",
-      "source_url": "https://ads.tiktok.com/creative/creativeCenter/trends?LanguageId=1",
-      "partial": false,
-      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
-      "empty_reason": ""
-    },
-    "instagram": {
-      "status": "ok",
-      "items": [
-        {
-          "title": "The Killers guitarist reveals he suffered a ‘major stroke’ in emotional Thanksgiving Instagram post",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjdFblZRRC1udFlWMlZTNVpDaXVNNW9WdFFQYWpMaDJLWmxQaEFTRHVSeHlPdVRTdzZLcWZfWmlwaDdaWkdpZ0prU0dlamRCVlFwbnlSdHFzS0R5aW9KS0NwdG1iWGxadmRfcDdCbnl4ZERJU2tIRWlveG1rY0lXMUx1b2p5SlZkSnhkSWJTWlYyR19YcFNkN3gtZDJ4eVlfbGttQQ?oc=5",
-          "heat": "",
-          "publisher": "The Independent",
-          "feed_time": "2026-11-27T21:42:00+00:00",
-          "source_url": "https://www.independent.co.uk",
-          "rank": 1,
-          "title_zh": "Killers 吉他手在感恩节 Instagram 帖子中透露自己遭遇了“严重中风”",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Lando Norris Reveals Why He Sometimes Deletes Instagram amid ‘Chaotic’ F1 Season (Exclusive)",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXdkbEpoQUI1eVlXS1ZQeVVJekZlN2JoeXRiQ2N5RjBfdUZLZVdnV29LWjdPY184MnZZUFp4SVEzTlZ1bjBDMXg2T2NVWmo2SXZneENFNTExUGpGdUtOWXlwdjZaVk1EM1gySWs4bGxEMjZJaGtoRWIzMUJwMGpPcnVOVlNtem1Zc3hMd0FnR2F0bmtJX3YyTnllQTFHdWRWOUlqaWtpOE5HZDNWOWp6dmM4eF93cGs?oc=5",
-          "heat": "",
-          "publisher": "People.com",
-          "feed_time": "2026-11-27T14:25:00+00:00",
-          "source_url": "https://people.com",
-          "rank": 2,
-          "title_zh": "兰多·诺里斯 (Lando Norris) 透露为何他有时会在“混乱”的 F1 赛季中删除 Instagram（独家）",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Cherelle Griner Returns to Instagram Months After Britney Griner Split, Shares Solo Photos with Their Son",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkdMUW5aS24tc3ZrRS1IUFJ2WkdTMk5pc0FkVUlDQXBwUzFJZl9JUzV6ZGdweGtjYjBLWVB5cFVJZlU3RWkweXVrSHV6TlNMWnEwd0JSQ3hSbWlCQkpEd21seno5VGxKMWlfSEpDVGc2U3Jfc0ZlWkdEME1URVFEUEk4Y1BVbGl0bGM3Y19jdVVSUzZKeVBtRGhPa2RydWFLWERhS3hJdk52dlVJTGprS3NIdG13c1BjZlhwS0lucXhyS2RkR1JSRXlFQ0g?oc=5",
-          "heat": "",
-          "publisher": "People.com",
-          "feed_time": "2026-11-26T20:47:59+00:00",
-          "source_url": "https://people.com",
-          "rank": 3,
-          "title_zh": "布兰妮·格林纳 (Britney Griner) 分手几个月后，切雷尔·格林纳 (Cherelle Griner) 重返 Instagram，与儿子分享个人照片",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXNFeVY3UFR6eFlYQ0xBc21CSGs3S25xN21IYUxSbzZrdF9rMGV2WXRGMG9GeUIzSmUwTFp0VVl3bmxEa01lZXM3TXdSM0lEdnhKd0RRM0VzS0FmZk1ZWWtzaTBNQndRdkxyaDUxVlZ0Q1pqMk9NVVVLekkycTNGUg?oc=5",
-          "heat": "",
-          "publisher": "CNN",
-          "feed_time": "2026-11-26T10:00:15+00:00",
-          "source_url": "https://www.cnn.com",
-          "rank": 4,
-          "title_zh": "由于担心人工智能会窃取他们的作品，艺术家正在退出 Instagram 和 Facebook",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Is grandma asking rude questions at the dinner table again? This Instagram account can help",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0w3THBGZGJ4Zkh4eVhxV0JYVTh1Q2c4dWplWXJFSGpPWTA2clBqOUtjQnAxVF9Ia3pxRHZaQ0lVSkhqbFQ5M29GOG1KX0NWUWFrdWhLWUJnUEJVMmVacV9VVHRWMWVHV29GSnV5T21WWlMxb2lQclg5VmIzY2IxMjY1VzRvQWFjZGc5OWdveDJaemZ5bXhuYzNST1hSOVQyc3RRVVBwUGxhc3M?oc=5",
-          "heat": "",
-          "publisher": "The Guardian",
-          "feed_time": "2026-11-25T17:07:00+00:00",
-          "source_url": "https://www.theguardian.com",
-          "rank": 5,
-          "title_zh": "奶奶又在饭桌上问粗鲁的问题了吗？这个 Instagram 帐户可以提供帮助",
-          "translation_status": "machine"
-        },
-        {
-          "title": "French tennis star Arthur Rinderknech issues Instagram denial after being charged with refusing a doping test",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkE2akxiYXBIS3lnT1ppTjZOQXNkdU40WnBXYUFGbVNpY1JrNlE2eGtuc0FGYk1LOElMNTBQNkpUSVBZZFc0U2dZSWo3ZnotUDF5ZWdyVDBfd19kOEk4d1lLTWtGWUpGLW91ZEpKYU9WUUlyWlJ1Tkk0WHhOWGlUVUpyOEpXdm5OcFc2RG51WHZ6YlFnUXpBeWRGYWtRb1oyY2JzTGRiZjNzQ29Zb0ZyelJ3?oc=5",
-          "heat": "",
-          "publisher": "The Independent",
-          "feed_time": "2026-11-25T14:19:00+00:00",
-          "source_url": "https://www.independent.co.uk",
-          "rank": 6,
-          "title_zh": "法国网球明星亚瑟·林德克内奇 (Arthur Rinderknech) 在被指控拒绝兴奋剂测试后在 Instagram 上发表否认声明",
-          "translation_status": "machine"
-        }
-      ],
-      "collected_at": "2026-11-28T06:29:51.242271+00:00",
-      "kind": "reported_signals",
-      "region": "全球报道 · 英文优先",
-      "source_name": "英文媒体报道",
-      "source_url": "https://www.instagram.com/explore/",
-      "partial": false,
-      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
-      "empty_reason": ""
-    },
-    "weibo": {
-      "status": "ok",
-      "collected_at": "2026-11-28T06:29:52.395848+00:00",
-      "items": [
-        {
-          "rank": 1,
-          "title": "董明珠直播训员工引争议",
-          "heat": 1151163,
-          "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E7%9B%B4%E6%92%AD%E8%AE%AD%E5%91%98%E5%B7%A5%E5%BC%95%E4%BA%89%E8%AE%AE"
-        },
-        {
-          "rank": 2,
-          "title": "白小纯把兄弟的经济状况梭哈了",
-          "heat": 848191,
-          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%8A%8A%E5%85%84%E5%BC%9F%E7%9A%84%E7%BB%8F%E6%B5%8E%E7%8A%B6%E5%86%B5%E6%A2%AD%E5%93%88%E4%BA%86"
-        },
-        {
-          "rank": 3,
-          "title": "工业经济新动能澎湃",
-          "heat": 669515,
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%A5%E4%B8%9A%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%8A%A8%E8%83%BD%E6%BE%8E%E6%B9%83"
-        },
-        {
-          "rank": 4,
-          "title": "于东来现身深圳迪厅舞姿火辣",
-          "heat": 533131,
-          "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E4%B8%9C%E6%9D%A5%E7%8E%B0%E8%BA%AB%E6%B7%B1%E5%9C%B3%E8%BF%AA%E5%8E%85%E8%88%9E%E5%A7%BF%E7%81%AB%E8%BE%A3"
-        },
-        {
-          "rank": 5,
-          "title": "澳门老人去珠海养老每月补5000元",
-          "heat": 469581,
-          "url": "https://s.weibo.com/weibo?q=%E6%BE%B3%E9%97%A8%E8%80%81%E4%BA%BA%E5%8E%BB%E7%8F%A0%E6%B5%B7%E5%85%BB%E8%80%81%E6%AF%8F%E6%9C%88%E8%A1%A55000%E5%85%83"
-        },
-        {
-          "rank": 6,
-          "title": "厉娜大哭 惊恐发作",
-          "heat": 463044,
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%A4%A7%E5%93%AD%20%E6%83%8A%E6%81%90%E5%8F%91%E4%BD%9C"
-        },
-        {
-          "rank": 7,
-          "title": "178万卖房次日得知拆迁房主反悔",
-          "heat": 433951,
-          "url": "https://s.weibo.com/weibo?q=178%E4%B8%87%E5%8D%96%E6%88%BF%E6%AC%A1%E6%97%A5%E5%BE%97%E7%9F%A5%E6%8B%86%E8%BF%81%E6%88%BF%E4%B8%BB%E5%8F%8D%E6%82%94"
-        },
-        {
-          "rank": 8,
-          "title": "梁靖崑赴俄超打球原因",
-          "heat": 304830,
-          "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E9%9D%96%E5%B4%91%E8%B5%B4%E4%BF%84%E8%B6%85%E6%89%93%E7%90%83%E5%8E%9F%E5%9B%A0"
-        },
-        {
-          "rank": 9,
-          "title": "NBA回应东契奇与球迷冲突",
-          "heat": 257366,
-          "url": "https://s.weibo.com/weibo?q=NBA%E5%9B%9E%E5%BA%94%E4%B8%9C%E5%A5%91%E5%A5%87%E4%B8%8E%E7%90%83%E8%BF%B7%E5%86%B2%E7%AA%81"
-        },
-        {
-          "rank": 10,
-          "title": "沙丘3导演很失望复联5撞档",
-          "heat": 257045,
-          "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E4%B8%983%E5%AF%BC%E6%BC%94%E5%BE%88%E5%A4%B1%E6%9C%9B%E5%A4%8D%E8%81%945%E6%92%9E%E6%A1%A3"
-        },
-        {
-          "rank": 11,
-          "title": "网友扒出厉娜雪藏期间行程图",
-          "heat": 256886,
-          "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E5%8F%8B%E6%89%92%E5%87%BA%E5%8E%89%E5%A8%9C%E9%9B%AA%E8%97%8F%E6%9C%9F%E9%97%B4%E8%A1%8C%E7%A8%8B%E5%9B%BE"
-        },
-        {
-          "rank": 12,
-          "title": "范丞丞你要毁了李晨吗",
-          "heat": 256331,
-          "url": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%E4%BD%A0%E8%A6%81%E6%AF%81%E4%BA%86%E6%9D%8E%E6%99%A8%E5%90%97"
-        },
-        {
-          "rank": 13,
-          "title": "董明珠让拿手机员工没动她急了",
-          "heat": 256080,
-          "url": "https://s.weibo.com/weibo?q=%E8%91%A3%E6%98%8E%E7%8F%A0%E8%AE%A9%E6%8B%BF%E6%89%8B%E6%9C%BA%E5%91%98%E5%B7%A5%E6%B2%A1%E5%8A%A8%E5%A5%B9%E6%80%A5%E4%BA%86"
-        },
-        {
-          "rank": 14,
-          "title": "后会友期给文吉儿美颜了",
-          "heat": 255764,
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E7%BB%99%E6%96%87%E5%90%89%E5%84%BF%E7%BE%8E%E9%A2%9C%E4%BA%86"
-        },
-        {
-          "rank": 15,
-          "title": "天霸 体坛",
-          "heat": 255296,
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%20%E4%BD%93%E5%9D%9B"
-        },
-        {
-          "rank": 16,
-          "title": "吴磊 大哥摆拍被全国人民知道了",
-          "heat": 255133,
-          "url": "https://s.weibo.com/weibo?q=%E5%90%B4%E7%A3%8A%20%E5%A4%A7%E5%93%A5%E6%91%86%E6%8B%8D%E8%A2%AB%E5%85%A8%E5%9B%BD%E4%BA%BA%E6%B0%91%E7%9F%A5%E9%81%93%E4%BA%86"
-        },
-        {
-          "rank": 17,
-          "title": "印度人呼吁禁播议员女儿婚礼视频",
-          "heat": 254525,
-          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E4%BA%BA%E5%91%BC%E5%90%81%E7%A6%81%E6%92%AD%E8%AE%AE%E5%91%98%E5%A5%B3%E5%84%BF%E5%A9%9A%E7%A4%BC%E8%A7%86%E9%A2%91"
-        },
-        {
-          "rank": 18,
-          "title": "看后会友期吵架报警",
-          "heat": 254128,
-          "url": "https://s.weibo.com/weibo?q=%E7%9C%8B%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%90%B5%E6%9E%B6%E6%8A%A5%E8%AD%A6"
-        },
-        {
-          "rank": 19,
-          "title": "冯骥后AI时代最重要的问题",
-          "heat": 254016,
-          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E5%90%8EAI%E6%97%B6%E4%BB%A3%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E9%97%AE%E9%A2%98"
-        },
-        {
-          "rank": 20,
-          "title": "九尾一诺互动受限",
-          "heat": 253766,
-          "url": "https://s.weibo.com/weibo?q=%E4%B9%9D%E5%B0%BE%E4%B8%80%E8%AF%BA%E4%BA%92%E5%8A%A8%E5%8F%97%E9%99%90"
-        },
-        {
-          "rank": 21,
-          "title": "马天宇说后会友期和某人起争执了",
-          "heat": 253304,
-          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E8%AF%B4%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%92%8C%E6%9F%90%E4%BA%BA%E8%B5%B7%E4%BA%89%E6%89%A7%E4%BA%86"
-        },
-        {
-          "rank": 22,
-          "title": "文吉儿 基金",
-          "heat": 253013,
-          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%20%E5%9F%BA%E9%87%91"
-        },
-        {
-          "rank": 23,
-          "title": "曝苹果器重iPhone20Pro系列",
-          "heat": 252473,
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%8B%B9%E6%9E%9C%E5%99%A8%E9%87%8DiPhone20Pro%E7%B3%BB%E5%88%97"
-        },
-        {
-          "rank": 24,
-          "title": "王一博新歌海报",
-          "heat": 252327,
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E6%B5%B7%E6%8A%A5"
-        },
-        {
-          "rank": 25,
-          "title": "王星越说自己北京有四个家",
-          "heat": 224021,
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%98%9F%E8%B6%8A%E8%AF%B4%E8%87%AA%E5%B7%B1%E5%8C%97%E4%BA%AC%E6%9C%89%E5%9B%9B%E4%B8%AA%E5%AE%B6"
-        },
-        {
-          "rank": 26,
-          "title": "曝辛巴赔蛋蛋3个多亿",
-          "heat": 216165,
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%BE%9B%E5%B7%B4%E8%B5%94%E8%9B%8B%E8%9B%8B3%E4%B8%AA%E5%A4%9A%E4%BA%BF"
-        },
-        {
-          "rank": 27,
-          "title": "女子身高153难买衣服怒而自己做",
-          "heat": 212979,
-          "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E8%BA%AB%E9%AB%98153%E9%9A%BE%E4%B9%B0%E8%A1%A3%E6%9C%8D%E6%80%92%E8%80%8C%E8%87%AA%E5%B7%B1%E5%81%9A"
-        },
-        {
-          "rank": 28,
-          "title": "梁靖崑加盟俄罗斯联赛",
-          "heat": 192705,
-          "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E9%9D%96%E5%B4%91%E5%8A%A0%E7%9B%9F%E4%BF%84%E7%BD%97%E6%96%AF%E8%81%94%E8%B5%9B"
-        },
-        {
-          "rank": 29,
-          "title": "泄露身份证后四位有多危险",
-          "heat": 192509,
-          "url": "https://s.weibo.com/weibo?q=%E6%B3%84%E9%9C%B2%E8%BA%AB%E4%BB%BD%E8%AF%81%E5%90%8E%E5%9B%9B%E4%BD%8D%E6%9C%89%E5%A4%9A%E5%8D%B1%E9%99%A9"
-        },
-        {
-          "rank": 30,
-          "title": "特朗普称不踢普京出G8就无俄乌冲突",
-          "heat": 191512,
-          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%8D%E8%B8%A2%E6%99%AE%E4%BA%AC%E5%87%BAG8%E5%B0%B1%E6%97%A0%E4%BF%84%E4%B9%8C%E5%86%B2%E7%AA%81"
-        }
-      ],
-      "endpoint": "https://weibo.com/ajax/side/hotSearch",
-      "upstream_time": null
-    },
     "douyin": {
       "status": "ok",
-      "collected_at": "2026-11-28T06:29:52.877763+00:00",
+      "collected_at": "2026-11-29T05:49:50.078117+00:00",
       "items": [
         {
           "rank": 1,
-          "title": "国考今日开考",
-          "heat": 11216211,
-          "url": "https://www.douyin.com/search/%E5%9B%BD%E8%80%83%E4%BB%8A%E6%97%A5%E5%BC%80%E8%80%83"
+          "title": "火箭131:93大胜76人",
+          "heat": 11257165,
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD131%3A93%E5%A4%A7%E8%83%9C76%E4%BA%BA"
         },
         {
           "rank": 2,
-          "title": "76人大胜步行者晋级淘汰赛",
-          "heat": 11161349,
-          "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85%E6%99%8B%E7%BA%A7%E6%B7%98%E6%B1%B0%E8%B5%9B"
+          "title": "2026成都混团世界杯今日开赛",
+          "heat": 11140487,
+          "url": "https://www.douyin.com/search/2026%E6%88%90%E9%83%BD%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B"
         },
         {
           "rank": 3,
-          "title": "八部门印发服务贸易发展十五五规划",
-          "heat": 11041045,
-          "url": "https://www.douyin.com/search/%E5%85%AB%E9%83%A8%E9%97%A8%E5%8D%B0%E5%8F%91%E6%9C%8D%E5%8A%A1%E8%B4%B8%E6%98%93%E5%8F%91%E5%B1%95%E5%8D%81%E4%BA%94%E4%BA%94%E8%A7%84%E5%88%92"
+          "title": "我国智慧农业应用场景加速拓展",
+          "heat": 11096895,
+          "url": "https://www.douyin.com/search/%E6%88%91%E5%9B%BD%E6%99%BA%E6%85%A7%E5%86%9C%E4%B8%9A%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF%E5%8A%A0%E9%80%9F%E6%8B%93%E5%B1%95"
         },
         {
           "rank": 4,
-          "title": "U17国足将迎战塞尔维亚",
-          "heat": 10923505,
-          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E5%B0%86%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
+          "title": "曼联主场0:4不敌布伦特福德",
+          "heat": 11021855,
+          "url": "https://www.douyin.com/search/%E6%9B%BC%E8%81%94%E4%B8%BB%E5%9C%BA0%3A4%E4%B8%8D%E6%95%8C%E5%B8%83%E4%BC%A6%E7%89%B9%E7%A6%8F%E5%BE%B7"
         },
         {
           "rank": 5,
-          "title": "坐火车的正确打开方式",
-          "heat": 10376921,
-          "url": "https://www.douyin.com/search/%E5%9D%90%E7%81%AB%E8%BD%A6%E7%9A%84%E6%AD%A3%E7%A1%AE%E6%89%93%E5%BC%80%E6%96%B9%E5%BC%8F"
+          "title": "跟着恩利逛吃沈阳找回童年记忆",
+          "heat": 10454802,
+          "url": "https://www.douyin.com/search/%E8%B7%9F%E7%9D%80%E6%81%A9%E5%88%A9%E9%80%9B%E5%90%83%E6%B2%88%E9%98%B3%E6%89%BE%E5%9B%9E%E7%AB%A5%E5%B9%B4%E8%AE%B0%E5%BF%86"
         },
         {
           "rank": 6,
-          "title": "淡人穿出时髦感的冬季穿搭",
-          "heat": 10356301,
-          "url": "https://www.douyin.com/search/%E6%B7%A1%E4%BA%BA%E7%A9%BF%E5%87%BA%E6%97%B6%E9%AB%A6%E6%84%9F%E7%9A%84%E5%86%AC%E5%AD%A3%E7%A9%BF%E6%90%AD"
+          "title": "杨瀚森确诊左脚踝高位扭伤",
+          "heat": 10403002,
+          "url": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E7%A1%AE%E8%AF%8A%E5%B7%A6%E8%84%9A%E8%B8%9D%E9%AB%98%E4%BD%8D%E6%89%AD%E4%BC%A4"
         },
         {
           "rank": 7,
-          "title": "草莓桶蛋糕已经进化成XXXL号了",
-          "heat": 9242554,
-          "url": "https://www.douyin.com/search/%E8%8D%89%E8%8E%93%E6%A1%B6%E8%9B%8B%E7%B3%95%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E6%88%90XXXL%E5%8F%B7%E4%BA%86"
+          "title": "比玩捏捏更过瘾的是自己做捏捏",
+          "heat": 9272138,
+          "url": "https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F"
         },
         {
           "rank": 8,
-          "title": "拿破仑夹克轻松拿捏秋冬混搭风",
-          "heat": 9179062,
-          "url": "https://www.douyin.com/search/%E6%8B%BF%E7%A0%B4%E4%BB%91%E5%A4%B9%E5%85%8B%E8%BD%BB%E6%9D%BE%E6%8B%BF%E6%8D%8F%E7%A7%8B%E5%86%AC%E6%B7%B7%E6%90%AD%E9%A3%8E"
+          "title": "冬天来一口榴莲炒冰夯爆了",
+          "heat": 9246960,
+          "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E6%9D%A5%E4%B8%80%E5%8F%A3%E6%A6%B4%E8%8E%B2%E7%82%92%E5%86%B0%E5%A4%AF%E7%88%86%E4%BA%86"
         },
         {
           "rank": 9,
-          "title": "严苛的训练迎来了专业选手",
-          "heat": 9046141,
-          "url": "https://www.douyin.com/search/%E4%B8%A5%E8%8B%9B%E7%9A%84%E8%AE%AD%E7%BB%83%E8%BF%8E%E6%9D%A5%E4%BA%86%E4%B8%93%E4%B8%9A%E9%80%89%E6%89%8B"
+          "title": "巴方官员同巴基斯坦航天员通话",
+          "heat": 9188942,
+          "url": "https://www.douyin.com/search/%E5%B7%B4%E6%96%B9%E5%AE%98%E5%91%98%E5%90%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%80%9A%E8%AF%9D"
         },
         {
           "rank": 10,
-          "title": "你看世间朗朗有光照",
-          "heat": 8967260,
-          "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9C%8B%E4%B8%96%E9%97%B4%E6%9C%97%E6%9C%97%E6%9C%89%E5%85%89%E7%85%A7"
+          "title": "国考公共科目笔试今天开考",
+          "heat": 9126165,
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E8%80%83%E5%85%AC%E5%85%B1%E7%A7%91%E7%9B%AE%E7%AC%94%E8%AF%95%E4%BB%8A%E5%A4%A9%E5%BC%80%E8%80%83"
         },
         {
           "rank": 11,
-          "title": "王一博时隔2年要在汽水发新歌了",
-          "heat": 8924613,
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%97%B6%E9%9A%942%E5%B9%B4%E8%A6%81%E5%9C%A8%E6%B1%BD%E6%B0%B4%E5%8F%91%E6%96%B0%E6%AD%8C%E4%BA%86"
+          "title": "国台办回应台湾“九合一”选举结果",
+          "heat": 8953085,
+          "url": "https://www.douyin.com/search/%E5%9B%BD%E5%8F%B0%E5%8A%9E%E5%9B%9E%E5%BA%94%E5%8F%B0%E6%B9%BE%E2%80%9C%E4%B9%9D%E5%90%88%E4%B8%80%E2%80%9D%E9%80%89%E4%B8%BE%E7%BB%93%E6%9E%9C"
         },
         {
           "rank": 12,
-          "title": "用小火人的方式打开甄嬛传",
-          "heat": 8905937,
-          "url": "https://www.douyin.com/search/%E7%94%A8%E5%B0%8F%E7%81%AB%E4%BA%BA%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%93%E5%BC%80%E7%94%84%E5%AC%9B%E4%BC%A0"
+          "title": "余秀华现身许飞杭州演唱会",
+          "heat": 8934136,
+          "url": "https://www.douyin.com/search/%E4%BD%99%E7%A7%80%E5%8D%8E%E7%8E%B0%E8%BA%AB%E8%AE%B8%E9%A3%9E%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A"
         },
         {
           "rank": 13,
-          "title": "詹姆斯开场三分3连中",
-          "heat": 8558772,
-          "url": "https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E5%BC%80%E5%9C%BA%E4%B8%89%E5%88%863%E8%BF%9E%E4%B8%AD"
+          "title": "绵竹辟谣“多次违停也要去烤肉店”",
+          "heat": 8827131,
+          "url": "https://www.douyin.com/search/%E7%BB%B5%E7%AB%B9%E8%BE%9F%E8%B0%A3%E2%80%9C%E5%A4%9A%E6%AC%A1%E8%BF%9D%E5%81%9C%E4%B9%9F%E8%A6%81%E5%8E%BB%E7%83%A4%E8%82%89%E5%BA%97%E2%80%9D"
         },
         {
           "rank": 14,
-          "title": "我爱上一张脸失去所有底线",
-          "heat": 8409750,
-          "url": "https://www.douyin.com/search/%E6%88%91%E7%88%B1%E4%B8%8A%E4%B8%80%E5%BC%A0%E8%84%B8%E5%A4%B1%E5%8E%BB%E6%89%80%E6%9C%89%E5%BA%95%E7%BA%BF"
+          "title": "神舟二十三号返回在即救护队备勤",
+          "heat": 8820974,
+          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%9C%A8%E5%8D%B3%E6%95%91%E6%8A%A4%E9%98%9F%E5%A4%87%E5%8B%A4"
         },
         {
           "rank": 15,
-          "title": "二档大姨模仿申请出战",
-          "heat": 8260617,
-          "url": "https://www.douyin.com/search/%E4%BA%8C%E6%A1%A3%E5%A4%A7%E5%A7%A8%E6%A8%A1%E4%BB%BF%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98"
+          "title": "边伯贤澳门见面会唱了女孩",
+          "heat": 8806133,
+          "url": "https://www.douyin.com/search/%E8%BE%B9%E4%BC%AF%E8%B4%A4%E6%BE%B3%E9%97%A8%E8%A7%81%E9%9D%A2%E4%BC%9A%E5%94%B1%E4%BA%86%E5%A5%B3%E5%AD%A9"
         },
         {
           "rank": 16,
-          "title": "coke赔小朋友自行车",
-          "heat": 7981032,
-          "url": "https://www.douyin.com/search/coke%E8%B5%94%E5%B0%8F%E6%9C%8B%E5%8F%8B%E8%87%AA%E8%A1%8C%E8%BD%A6"
+          "title": "广东徐闻县海域发生3.6级地震",
+          "heat": 8743943,
+          "url": "https://www.douyin.com/search/%E5%B9%BF%E4%B8%9C%E5%BE%90%E9%97%BB%E5%8E%BF%E6%B5%B7%E5%9F%9F%E5%8F%91%E7%94%9F3.6%E7%BA%A7%E5%9C%B0%E9%9C%87"
         },
         {
           "rank": 17,
-          "title": "严肃进入舒服过冬模式",
-          "heat": 7979155,
-          "url": "https://www.douyin.com/search/%E4%B8%A5%E8%82%83%E8%BF%9B%E5%85%A5%E8%88%92%E6%9C%8D%E8%BF%87%E5%86%AC%E6%A8%A1%E5%BC%8F"
+          "title": "无声的回响大结局",
+          "heat": 8696367,
+          "url": "https://www.douyin.com/search/%E6%97%A0%E5%A3%B0%E7%9A%84%E5%9B%9E%E5%93%8D%E5%A4%A7%E7%BB%93%E5%B1%80"
         },
         {
           "rank": 18,
-          "title": "湘江论见评慌啥子嘛",
-          "heat": 7828507,
-          "url": "https://www.douyin.com/search/%E6%B9%98%E6%B1%9F%E8%AE%BA%E8%A7%81%E8%AF%84%E6%85%8C%E5%95%A5%E5%AD%90%E5%98%9B"
+          "title": "王子异现身蔡徐坤香港演唱会",
+          "heat": 8230822,
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E5%AD%90%E5%BC%82%E7%8E%B0%E8%BA%AB%E8%94%A1%E5%BE%90%E5%9D%A4%E9%A6%99%E6%B8%AF%E6%BC%94%E5%94%B1%E4%BC%9A"
         },
         {
           "rank": 19,
-          "title": "冬装和冷空气一起到货了",
-          "heat": 7804540,
-          "url": "https://www.douyin.com/search/%E5%86%AC%E8%A3%85%E5%92%8C%E5%86%B7%E7%A9%BA%E6%B0%94%E4%B8%80%E8%B5%B7%E5%88%B0%E8%B4%A7%E4%BA%86"
+          "title": "广东连无人机表演都是烧鹅",
+          "heat": 8046115,
+          "url": "https://www.douyin.com/search/%E5%B9%BF%E4%B8%9C%E8%BF%9E%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%A1%A8%E6%BC%94%E9%83%BD%E6%98%AF%E7%83%A7%E9%B9%85"
         },
         {
           "rank": 20,
-          "title": "红发白敬亭帅到风扇摇头",
-          "heat": 7799251,
-          "url": "https://www.douyin.com/search/%E7%BA%A2%E5%8F%91%E7%99%BD%E6%95%AC%E4%BA%AD%E5%B8%85%E5%88%B0%E9%A3%8E%E6%89%87%E6%91%87%E5%A4%B4"
+          "title": "独牙200万柯秉中夺冠",
+          "heat": 7795735,
+          "url": "https://www.douyin.com/search/%E7%8B%AC%E7%89%99200%E4%B8%87%E6%9F%AF%E7%A7%89%E4%B8%AD%E5%A4%BA%E5%86%A0"
         },
         {
           "rank": 21,
-          "title": "盘点那些第五人格神操作",
-          "heat": 7786356,
-          "url": "https://www.douyin.com/search/%E7%9B%98%E7%82%B9%E9%82%A3%E4%BA%9B%E7%AC%AC%E4%BA%94%E4%BA%BA%E6%A0%BC%E7%A5%9E%E6%93%8D%E4%BD%9C"
+          "title": "男篮世预赛对阵黎巴嫩名单出炉",
+          "heat": 7770352,
+          "url": "https://www.douyin.com/search/%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%E5%AF%B9%E9%98%B5%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89"
         },
         {
           "rank": 22,
-          "title": "开口前这封音乐情书听得人动容",
-          "heat": 7783134,
-          "url": "https://www.douyin.com/search/%E5%BC%80%E5%8F%A3%E5%89%8D%E8%BF%99%E5%B0%81%E9%9F%B3%E4%B9%90%E6%83%85%E4%B9%A6%E5%90%AC%E5%BE%97%E4%BA%BA%E5%8A%A8%E5%AE%B9"
+          "title": "我担的KissMySoul甜到我心里了",
+          "heat": 7768467,
+          "url": "https://www.douyin.com/search/%E6%88%91%E6%8B%85%E7%9A%84KissMySoul%E7%94%9C%E5%88%B0%E6%88%91%E5%BF%83%E9%87%8C%E4%BA%86"
         },
         {
           "rank": 23,
-          "title": "看海BO3挑战",
-          "heat": 7779689,
-          "url": "https://www.douyin.com/search/%E7%9C%8B%E6%B5%B7BO3%E6%8C%91%E6%88%98"
+          "title": "Baby Baby你知道吗",
+          "heat": 7767170,
+          "url": "https://www.douyin.com/search/Baby%20Baby%E4%BD%A0%E7%9F%A5%E9%81%93%E5%90%97"
         },
         {
           "rank": 24,
-          "title": "我懵懵懂懂过了一年",
-          "heat": 7767677,
-          "url": "https://www.douyin.com/search/%E6%88%91%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4"
+          "title": "种粮农民为啥感谢李少昆",
+          "heat": 7739814,
+          "url": "https://www.douyin.com/search/%E7%A7%8D%E7%B2%AE%E5%86%9C%E6%B0%91%E4%B8%BA%E5%95%A5%E6%84%9F%E8%B0%A2%E6%9D%8E%E5%B0%91%E6%98%86"
         },
         {
           "rank": 25,
-          "title": "秋冬通勤气质穿搭教程",
-          "heat": 7767505,
-          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%80%9A%E5%8B%A4%E6%B0%94%E8%B4%A8%E7%A9%BF%E6%90%AD%E6%95%99%E7%A8%8B"
+          "title": "3名航天员将携神秘礼物返回地球",
+          "heat": 7738822,
+          "url": "https://www.douyin.com/search/3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%B0%86%E6%90%BA%E7%A5%9E%E7%A7%98%E7%A4%BC%E7%89%A9%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83"
         },
         {
           "rank": 26,
-          "title": "就这样线下查无此人",
-          "heat": 7757241,
-          "url": "https://www.douyin.com/search/%E5%B0%B1%E8%BF%99%E6%A0%B7%E7%BA%BF%E4%B8%8B%E6%9F%A5%E6%97%A0%E6%AD%A4%E4%BA%BA"
+          "title": "星期六是有田曦薇的颜色",
+          "heat": 7735234,
+          "url": "https://www.douyin.com/search/%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E6%9C%89%E7%94%B0%E6%9B%A6%E8%96%87%E7%9A%84%E9%A2%9C%E8%89%B2"
         },
         {
           "rank": 27,
-          "title": "龙浩天大舞台男团海岛整活",
-          "heat": 7750221,
-          "url": "https://www.douyin.com/search/%E9%BE%99%E6%B5%A9%E5%A4%A9%E5%A4%A7%E8%88%9E%E5%8F%B0%E7%94%B7%E5%9B%A2%E6%B5%B7%E5%B2%9B%E6%95%B4%E6%B4%BB"
+          "title": "萌宠的星期六是灰色的",
+          "heat": 7733341,
+          "url": "https://www.douyin.com/search/%E8%90%8C%E5%AE%A0%E7%9A%84%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E7%81%B0%E8%89%B2%E7%9A%84"
         },
         {
           "rank": 28,
-          "title": "熊出没之探险日记开播9周年",
-          "heat": 7741375,
-          "url": "https://www.douyin.com/search/%E7%86%8A%E5%87%BA%E6%B2%A1%E4%B9%8B%E6%8E%A2%E9%99%A9%E6%97%A5%E8%AE%B0%E5%BC%80%E6%92%AD9%E5%91%A8%E5%B9%B4"
+          "title": "王一博LETGO新歌片段释出",
+          "heat": 7722565,
+          "url": "https://www.douyin.com/search/%E7%8E%8B%E4%B8%80%E5%8D%9ALETGO%E6%96%B0%E6%AD%8C%E7%89%87%E6%AE%B5%E9%87%8A%E5%87%BA"
         },
         {
           "rank": 29,
-          "title": "易烊千玺生日单曲MV预告上线",
-          "heat": 7733314,
-          "url": "https://www.douyin.com/search/%E6%98%93%E7%83%8A%E5%8D%83%E7%8E%BA%E7%94%9F%E6%97%A5%E5%8D%95%E6%9B%B2MV%E9%A2%84%E5%91%8A%E4%B8%8A%E7%BA%BF"
+          "title": "寰际杭州双职业赛",
+          "heat": 7716610,
+          "url": "https://www.douyin.com/search/%E5%AF%B0%E9%99%85%E6%9D%AD%E5%B7%9E%E5%8F%8C%E8%81%8C%E4%B8%9A%E8%B5%9B"
         },
         {
           "rank": 30,
-          "title": "这只腊肠犬鼻子有点长",
-          "heat": 7727945,
-          "url": "https://www.douyin.com/search/%E8%BF%99%E5%8F%AA%E8%85%8A%E8%82%A0%E7%8A%AC%E9%BC%BB%E5%AD%90%E6%9C%89%E7%82%B9%E9%95%BF"
+          "title": "谁不想接姜月初飞升事业运",
+          "heat": 7710122,
+          "url": "https://www.douyin.com/search/%E8%B0%81%E4%B8%8D%E6%83%B3%E6%8E%A5%E5%A7%9C%E6%9C%88%E5%88%9D%E9%A3%9E%E5%8D%87%E4%BA%8B%E4%B8%9A%E8%BF%90"
         }
       ],
       "endpoint": "https://aweme-lq.snssdk.com/aweme/v1/hot/search/list/?aid=1128&version_code=880",
       "upstream_time": null
     },
     "rednote": {
-      "status": "stale",
-      "collected_at": "2026-11-22T05:18:57.869442+00:00",
+      "status": "ok",
+      "collected_at": "2026-11-29T05:49:50.384061+00:00",
       "items": [
         {
           "rank": 1,
@@ -1137,9 +726,394 @@
         }
       ],
       "endpoint": "https://60s.okbaike.com/v2/rednote",
-      "upstream_time": null,
-      "checked_at": "2026-11-28T06:29:51.234152+00:00",
-      "error": "HTTP Error 406: Not Acceptable; HTTP Error 500: Internal Server Error; HTTP Error 500: Internal Server Error"
+      "upstream_time": null
+    },
+    "weibo": {
+      "status": "ok",
+      "collected_at": "2026-11-29T05:49:50.623556+00:00",
+      "items": [
+        {
+          "rank": 1,
+          "title": "国考难度",
+          "heat": 1784339,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E9%9A%BE%E5%BA%A6"
+        },
+        {
+          "rank": 2,
+          "title": "iPhoneDuo直播中爆屏",
+          "heat": 1559650,
+          "url": "https://s.weibo.com/weibo?q=iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F"
+        },
+        {
+          "rank": 3,
+          "title": "来自天宫的礼物即将抵达地球",
+          "heat": 1245216,
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A5%E8%87%AA%E5%A4%A9%E5%AE%AB%E7%9A%84%E7%A4%BC%E7%89%A9%E5%8D%B3%E5%B0%86%E6%8A%B5%E8%BE%BE%E5%9C%B0%E7%90%83"
+        },
+        {
+          "rank": 4,
+          "title": "乘风2027 文吉儿",
+          "heat": 1057410,
+          "url": "https://s.weibo.com/weibo?q=%E4%B9%98%E9%A3%8E2027%20%E6%96%87%E5%90%89%E5%84%BF"
+        },
+        {
+          "rank": 5,
+          "title": "老板让我和分酒器滚出去",
+          "heat": 609045,
+          "url": "https://s.weibo.com/weibo?q=%E8%80%81%E6%9D%BF%E8%AE%A9%E6%88%91%E5%92%8C%E5%88%86%E9%85%92%E5%99%A8%E6%BB%9A%E5%87%BA%E5%8E%BB"
+        },
+        {
+          "rank": 6,
+          "title": "国考多岗位无人报名",
+          "heat": 466739,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%A4%9A%E5%B2%97%E4%BD%8D%E6%97%A0%E4%BA%BA%E6%8A%A5%E5%90%8D"
+        },
+        {
+          "rank": 7,
+          "title": "肖战十日终焉全新预告",
+          "heat": 437524,
+          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%8D%81%E6%97%A5%E7%BB%88%E7%84%89%E5%85%A8%E6%96%B0%E9%A2%84%E5%91%8A"
+        },
+        {
+          "rank": 8,
+          "title": "申论",
+          "heat": 414957,
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B3%E8%AE%BA"
+        },
+        {
+          "rank": 9,
+          "title": "50余人摘橘仅留10元果农拒绝和解",
+          "heat": 352427,
+          "url": "https://s.weibo.com/weibo?q=50%E4%BD%99%E4%BA%BA%E6%91%98%E6%A9%98%E4%BB%85%E7%95%9910%E5%85%83%E6%9E%9C%E5%86%9C%E6%8B%92%E7%BB%9D%E5%92%8C%E8%A7%A3"
+        },
+        {
+          "rank": 10,
+          "title": "曝iG给了ELK顶薪",
+          "heat": 344149,
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiG%E7%BB%99%E4%BA%86ELK%E9%A1%B6%E8%96%AA"
+        },
+        {
+          "rank": 11,
+          "title": "木薯 中毒",
+          "heat": 338502,
+          "url": "https://s.weibo.com/weibo?q=%E6%9C%A8%E8%96%AF%20%E4%B8%AD%E6%AF%92"
+        },
+        {
+          "rank": 12,
+          "title": "国考图推 给刘义恒下战书",
+          "heat": 334142,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8%20%E7%BB%99%E5%88%98%E4%B9%89%E6%81%92%E4%B8%8B%E6%88%98%E4%B9%A6"
+        },
+        {
+          "rank": 13,
+          "title": "何洁曾不止一次公开吐槽李宇春",
+          "heat": 323568,
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B4%81%E6%9B%BE%E4%B8%8D%E6%AD%A2%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E5%90%90%E6%A7%BD%E6%9D%8E%E5%AE%87%E6%98%A5"
+        },
+        {
+          "rank": 14,
+          "title": "娜然拥有传说中可以嫁进豪门的发质",
+          "heat": 318463,
+          "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E6%8B%A5%E6%9C%89%E4%BC%A0%E8%AF%B4%E4%B8%AD%E5%8F%AF%E4%BB%A5%E5%AB%81%E8%BF%9B%E8%B1%AA%E9%97%A8%E7%9A%84%E5%8F%91%E8%B4%A8"
+        },
+        {
+          "rank": 15,
+          "title": "柳岩印小天感情时间线",
+          "heat": 311018,
+          "url": "https://s.weibo.com/weibo?q=%E6%9F%B3%E5%B2%A9%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%84%9F%E6%83%85%E6%97%B6%E9%97%B4%E7%BA%BF"
+        },
+        {
+          "rank": 16,
+          "title": "孙颖莎3比0渡边劳拉",
+          "heat": 304126,
+          "url": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E3%E6%AF%940%E6%B8%A1%E8%BE%B9%E5%8A%B3%E6%8B%89"
+        },
+        {
+          "rank": 17,
+          "title": "苏醒 网友是对的",
+          "heat": 302629,
+          "url": "https://s.weibo.com/weibo?q=%E8%8B%8F%E9%86%92%20%E7%BD%91%E5%8F%8B%E6%98%AF%E5%AF%B9%E7%9A%84"
+        },
+        {
+          "rank": 18,
+          "title": "为什么厉娜坚定认为是许飞告密",
+          "heat": 293451,
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8E%89%E5%A8%9C%E5%9D%9A%E5%AE%9A%E8%AE%A4%E4%B8%BA%E6%98%AF%E8%AE%B8%E9%A3%9E%E5%91%8A%E5%AF%86"
+        },
+        {
+          "rank": 19,
+          "title": "A股明起实施重要调整",
+          "heat": 293416,
+          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E6%98%8E%E8%B5%B7%E5%AE%9E%E6%96%BD%E9%87%8D%E8%A6%81%E8%B0%83%E6%95%B4"
+        },
+        {
+          "rank": 20,
+          "title": "冯骥长文被批精英主义",
+          "heat": 292982,
+          "url": "https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E9%95%BF%E6%96%87%E8%A2%AB%E6%89%B9%E7%B2%BE%E8%8B%B1%E4%B8%BB%E4%B9%89"
+        },
+        {
+          "rank": 21,
+          "title": "郭晓婷王天辰夕阳下额头吻路透",
+          "heat": 292739,
+          "url": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%93%E5%A9%B7%E7%8E%8B%E5%A4%A9%E8%BE%B0%E5%A4%95%E9%98%B3%E4%B8%8B%E9%A2%9D%E5%A4%B4%E5%90%BB%E8%B7%AF%E9%80%8F"
+        },
+        {
+          "rank": 22,
+          "title": "国考答案",
+          "heat": 292412,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E7%AD%94%E6%A1%88"
+        },
+        {
+          "rank": 23,
+          "title": "王者S46赛季版本爆料",
+          "heat": 292299,
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%80%85S46%E8%B5%9B%E5%AD%A3%E7%89%88%E6%9C%AC%E7%88%86%E6%96%99"
+        },
+        {
+          "rank": 24,
+          "title": "国乒混团世界杯开门红",
+          "heat": 291990,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E4%B9%92%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%E5%BC%80%E9%97%A8%E7%BA%A2"
+        },
+        {
+          "rank": 25,
+          "title": "国考图推好难",
+          "heat": 291644,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83%E5%9B%BE%E6%8E%A8%E5%A5%BD%E9%9A%BE"
+        },
+        {
+          "rank": 26,
+          "title": "印小天方否认和柳岩已婚生子",
+          "heat": 291348,
+          "url": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%B0%8F%E5%A4%A9%E6%96%B9%E5%90%A6%E8%AE%A4%E5%92%8C%E6%9F%B3%E5%B2%A9%E5%B7%B2%E5%A9%9A%E7%94%9F%E5%AD%90"
+        },
+        {
+          "rank": 27,
+          "title": "曝Elk加入iG",
+          "heat": 291156,
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9DElk%E5%8A%A0%E5%85%A5iG"
+        },
+        {
+          "rank": 28,
+          "title": "国考",
+          "heat": 290741,
+          "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E8%80%83"
+        },
+        {
+          "rank": 29,
+          "title": "许飞被骂后厉娜也被骂网友吵翻",
+          "heat": 290555,
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E8%A2%AB%E9%AA%82%E5%90%8E%E5%8E%89%E5%A8%9C%E4%B9%9F%E8%A2%AB%E9%AA%82%E7%BD%91%E5%8F%8B%E5%90%B5%E7%BF%BB"
+        },
+        {
+          "rank": 30,
+          "title": "洛杉矶发生地震",
+          "heat": 290349,
+          "url": "https://s.weibo.com/weibo?q=%E6%B4%9B%E6%9D%89%E7%9F%B6%E5%8F%91%E7%94%9F%E5%9C%B0%E9%9C%87"
+        }
+      ],
+      "endpoint": "https://weibo.com/ajax/side/hotSearch",
+      "upstream_time": null
+    },
+    "facebook": {
+      "status": "stale",
+      "items": [
+        {
+          "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXNFeVY3UFR6eFlYQ0xBc21CSGs3S25xN21IYUxSbzZrdF9rMGV2WXRGMG9GeUIzSmUwTFp0VVl3bmxEa01lZXM3TXdSM0lEdnhKd0RRM0VzS0FmZk1ZWWtzaTBNQndRdkxyaDUxVlZ0Q1pqMk9NVVVLekkycTNGUg?oc=5",
+          "heat": "",
+          "publisher": "CNN",
+          "feed_time": "2026-11-26T10:00:15+00:00",
+          "source_url": "https://www.cnn.com",
+          "rank": 1,
+          "title_zh": "由于担心人工智能会窃取他们的作品，艺术家正在退出 Instagram 和 Facebook",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Woman drags, runs over seller during Gwinnett County Facebook Marketplace robbery, police say",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSndRZ01OdUdyZDFrUk84akFwNDFwUjkyVE9CN3FqdmxtOGJoYzJCc3JkN1U0YU5yd2pOSTlzMVJERWdjSjdDMUUybDlUVzhzNnhqOEhUbExocW51VzRtdmp1YkkwcnVaV3JQOUkwSmh1NzRYdGFpelRkV29UY1RpX1VUaEN2OVctTWdqWmdySjhRY1RxQlBUUHJ5MDBsdndEenk3cTE3Q1gxTzJ6aUl3Mmw5Rmk3U0NUcmRqRHpKY2ppVU96RVMydQ?oc=5",
+          "heat": "",
+          "publisher": "CBS News",
+          "feed_time": "2026-11-25T16:44:06+00:00",
+          "source_url": "https://www.cbsnews.com",
+          "rank": 2,
+          "title_zh": "警方称，格威内特县 Facebook Marketplace 抢劫案中，一名女子拖拽、碾压卖家",
+          "translation_status": "machine"
+        }
+      ],
+      "collected_at": "2026-11-28T06:29:51.242548+00:00",
+      "kind": "reported_signals",
+      "region": "全球报道 · 英文优先",
+      "source_name": "英文媒体报道",
+      "source_url": "https://www.facebook.com/",
+      "partial": false,
+      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
+      "empty_reason": "",
+      "checked_at": "2026-11-29T05:49:49.168300+00:00",
+      "error": "News feeds unavailable: HTTPError, HTTPError"
+    },
+    "instagram": {
+      "status": "stale",
+      "items": [
+        {
+          "title": "The Killers guitarist reveals he suffered a ‘major stroke’ in emotional Thanksgiving Instagram post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdjdFblZRRC1udFlWMlZTNVpDaXVNNW9WdFFQYWpMaDJLWmxQaEFTRHVSeHlPdVRTdzZLcWZfWmlwaDdaWkdpZ0prU0dlamRCVlFwbnlSdHFzS0R5aW9KS0NwdG1iWGxadmRfcDdCbnl4ZERJU2tIRWlveG1rY0lXMUx1b2p5SlZkSnhkSWJTWlYyR19YcFNkN3gtZDJ4eVlfbGttQQ?oc=5",
+          "heat": "",
+          "publisher": "The Independent",
+          "feed_time": "2026-11-27T21:42:00+00:00",
+          "source_url": "https://www.independent.co.uk",
+          "rank": 1,
+          "title_zh": "Killers 吉他手在感恩节 Instagram 帖子中透露自己遭遇了“严重中风”",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Lando Norris Reveals Why He Sometimes Deletes Instagram amid ‘Chaotic’ F1 Season (Exclusive)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXdkbEpoQUI1eVlXS1ZQeVVJekZlN2JoeXRiQ2N5RjBfdUZLZVdnV29LWjdPY184MnZZUFp4SVEzTlZ1bjBDMXg2T2NVWmo2SXZneENFNTExUGpGdUtOWXlwdjZaVk1EM1gySWs4bGxEMjZJaGtoRWIzMUJwMGpPcnVOVlNtem1Zc3hMd0FnR2F0bmtJX3YyTnllQTFHdWRWOUlqaWtpOE5HZDNWOWp6dmM4eF93cGs?oc=5",
+          "heat": "",
+          "publisher": "People.com",
+          "feed_time": "2026-11-27T14:25:00+00:00",
+          "source_url": "https://people.com",
+          "rank": 2,
+          "title_zh": "兰多·诺里斯 (Lando Norris) 透露为何他有时会在“混乱”的 F1 赛季中删除 Instagram（独家）",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Cherelle Griner Returns to Instagram Months After Britney Griner Split, Shares Solo Photos with Their Son",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkdMUW5aS24tc3ZrRS1IUFJ2WkdTMk5pc0FkVUlDQXBwUzFJZl9JUzV6ZGdweGtjYjBLWVB5cFVJZlU3RWkweXVrSHV6TlNMWnEwd0JSQ3hSbWlCQkpEd21seno5VGxKMWlfSEpDVGc2U3Jfc0ZlWkdEME1URVFEUEk4Y1BVbGl0bGM3Y19jdVVSUzZKeVBtRGhPa2RydWFLWERhS3hJdk52dlVJTGprS3NIdG13c1BjZlhwS0lucXhyS2RkR1JSRXlFQ0g?oc=5",
+          "heat": "",
+          "publisher": "People.com",
+          "feed_time": "2026-11-26T20:47:59+00:00",
+          "source_url": "https://people.com",
+          "rank": 3,
+          "title_zh": "布兰妮·格林纳 (Britney Griner) 分手几个月后，切雷尔·格林纳 (Cherelle Griner) 重返 Instagram，与儿子分享个人照片",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXNFeVY3UFR6eFlYQ0xBc21CSGs3S25xN21IYUxSbzZrdF9rMGV2WXRGMG9GeUIzSmUwTFp0VVl3bmxEa01lZXM3TXdSM0lEdnhKd0RRM0VzS0FmZk1ZWWtzaTBNQndRdkxyaDUxVlZ0Q1pqMk9NVVVLekkycTNGUg?oc=5",
+          "heat": "",
+          "publisher": "CNN",
+          "feed_time": "2026-11-26T10:00:15+00:00",
+          "source_url": "https://www.cnn.com",
+          "rank": 4,
+          "title_zh": "由于担心人工智能会窃取他们的作品，艺术家正在退出 Instagram 和 Facebook",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Is grandma asking rude questions at the dinner table again? This Instagram account can help",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0w3THBGZGJ4Zkh4eVhxV0JYVTh1Q2c4dWplWXJFSGpPWTA2clBqOUtjQnAxVF9Ia3pxRHZaQ0lVSkhqbFQ5M29GOG1KX0NWUWFrdWhLWUJnUEJVMmVacV9VVHRWMWVHV29GSnV5T21WWlMxb2lQclg5VmIzY2IxMjY1VzRvQWFjZGc5OWdveDJaemZ5bXhuYzNST1hSOVQyc3RRVVBwUGxhc3M?oc=5",
+          "heat": "",
+          "publisher": "The Guardian",
+          "feed_time": "2026-11-25T17:07:00+00:00",
+          "source_url": "https://www.theguardian.com",
+          "rank": 5,
+          "title_zh": "奶奶又在饭桌上问粗鲁的问题了吗？这个 Instagram 帐户可以提供帮助",
+          "translation_status": "machine"
+        },
+        {
+          "title": "French tennis star Arthur Rinderknech issues Instagram denial after being charged with refusing a doping test",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkE2akxiYXBIS3lnT1ppTjZOQXNkdU40WnBXYUFGbVNpY1JrNlE2eGtuc0FGYk1LOElMNTBQNkpUSVBZZFc0U2dZSWo3ZnotUDF5ZWdyVDBfd19kOEk4d1lLTWtGWUpGLW91ZEpKYU9WUUlyWlJ1Tkk0WHhOWGlUVUpyOEpXdm5OcFc2RG51WHZ6YlFnUXpBeWRGYWtRb1oyY2JzTGRiZjNzQ29Zb0ZyelJ3?oc=5",
+          "heat": "",
+          "publisher": "The Independent",
+          "feed_time": "2026-11-25T14:19:00+00:00",
+          "source_url": "https://www.independent.co.uk",
+          "rank": 6,
+          "title_zh": "法国网球明星亚瑟·林德克内奇 (Arthur Rinderknech) 在被指控拒绝兴奋剂测试后在 Instagram 上发表否认声明",
+          "translation_status": "machine"
+        }
+      ],
+      "collected_at": "2026-11-28T06:29:51.242271+00:00",
+      "kind": "reported_signals",
+      "region": "全球报道 · 英文优先",
+      "source_name": "英文媒体报道",
+      "source_url": "https://www.instagram.com/explore/",
+      "partial": false,
+      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
+      "empty_reason": "",
+      "checked_at": "2026-11-29T05:49:49.168300+00:00",
+      "error": "News feeds unavailable: HTTPError, HTTPError"
+    },
+    "tiktok": {
+      "status": "stale",
+      "items": [
+        {
+          "title": "Weekly quiz: What shocked a TikTok star at Number 10?",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TdGxTMW1EdmhhUktyLXl5VndVWkdDVWN1Zy1LUE4xakMtd29fb1R2b0xJZEVxVGhpaXpUanJxN1o4Ukk3Zk1iVGpnU1NVTkNBUWxnMHJheFp6Q0E?oc=5",
+          "heat": "",
+          "publisher": "BBC",
+          "feed_time": "2026-11-27T06:22:08+00:00",
+          "source_url": "https://www.bbc.com",
+          "rank": 1,
+          "title_zh": "每周测验：是什么让排名第十的 TikTok 明星感到震惊？",
+          "translation_status": "machine"
+        },
+        {
+          "title": "How To Use New TikTok Comment Features To Speed Up Conversion",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFU0d2wyNkNWUHNNRXFBNU9PWEl0RGt2eVFtOWdyUWV6QmNSYzhUTlpxU0FNQ2ZSWUNtNE9yUkEtZldDTm52Tm1hajFIUUo3QnRjOXdfd3NfRWNlb2NTTFN2QmlZcW12TGZOWkhzdktjdFotT09VM0NUQzN4NmVqRmhoTHRzWFhucTJDTG9zWGxGTmdsb0Q5dkx5QTRrT2M?oc=5",
+          "heat": "",
+          "publisher": "Social Media Examiner",
+          "feed_time": "2026-11-26T11:08:11+00:00",
+          "source_url": "https://www.socialmediaexaminer.com",
+          "rank": 2,
+          "title_zh": "如何使用新的 TikTok 评论功能加速转化",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Burnham refuses to apologise over controversial video by TikTok star despite calling it ‘wrong’",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS1pMUHdIVXhOZElTcG1ZYS0yc0VxRVFpWENBZUMwc0VPeTI3TGxUakJqVkpMT2xOYnN3U0lGbGFxUVhoam1qSUtUUk1GZ2hEY2xLN01wdlM2ZDZFUEJ3ZnlQODU0Rlc0TmlKWDFtZHdXWUlDWll5V1prb05iVjFQekxDaHJBUjZsQ0ZzOC0wME5CZGFLN0lfTnh6SQ?oc=5",
+          "heat": "",
+          "publisher": "The Independent",
+          "feed_time": "2026-11-25T18:30:00+00:00",
+          "source_url": "https://www.independent.co.uk",
+          "rank": 3,
+          "title_zh": "伯纳姆拒绝就 TikTok 明星有争议的视频道歉，尽管称其为“错误”",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Why Burnham won’t say sorry over TikTok influencer row",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXRQbThsTGVnWlYtN1BQalF2OFc0N2duUDNqYnFXb0FlSFRBdVpIU0RxQkRzV0JtOE1MNHBKUHJyaWs0cXpDaDhXZnFqV3NrSlRtSVA4NXMxeFBuY2w5VVdkMjRHVVRTOE1MNlRBOGFvYlRKWm5obDlEbDdkekJKZmM2OG5DdUpFbmJIWTN5NkJabVFmb3RjUWpGbFA?oc=5",
+          "heat": "",
+          "publisher": "The Independent",
+          "feed_time": "2026-11-25T13:25:00+00:00",
+          "source_url": "https://www.independent.co.uk",
+          "rank": 4,
+          "title_zh": "为什么伯纳姆不会就 TikTok 影响者之争道歉",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Meta Is a Surprise Winner in TikTok Shop's Holiday Push",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlBEb1NtNUNrSm5ZMk1xRnk1ZGZGc3JvQzl1VWowbEx5aWw2eG5KaDRJbHlScUZhTzRhdkxQUTdmQXdzUUZVR2FTMmtWR2FOMUdDbGJBOXVudFFnTkJzQ0JqdE9oZUlKWDhpLVlQWHF5MDZxQjlCOVVRUGdiWHFZaC1Nb2daZkNfSHFUbHhhZm5maUxpUDNOQUxB?oc=5",
+          "heat": "",
+          "publisher": "Business Insider",
+          "feed_time": "2026-11-25T12:00:00+00:00",
+          "source_url": "https://www.businessinsider.com",
+          "rank": 5,
+          "title_zh": "Meta 出人意料地成为 TikTok 商店假日推送的赢家",
+          "translation_status": "machine"
+        },
+        {
+          "title": "The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkJCVnpGeG1jdkNoT2pFamlJek51R3ZXZFpEeDV6ZDFyTUhuTlAtdjhNSE9DUGVCXzdHRE1ydE9XT1dPOTk3Ulkta1ktOWZsMXh2Z3ZDbEZNZHlpRkJWanJRc1NuMHg5Sk9oSWJFcUc5VVpyMFk2Vk5qS2RMTjNWbWxpRUMwOVJUcVhDTEhBaGpod0tyMENfQW16UXpqdw?oc=5",
+          "heat": "",
+          "publisher": "WIRED",
+          "feed_time": "2026-11-25T11:00:00+00:00",
+          "source_url": "https://www.wired.com",
+          "rank": 6,
+          "title_zh": "“真正的犯罪社区”正在通过 TikTok 煽动暴力袭击",
+          "translation_status": "machine"
+        }
+      ],
+      "collected_at": "2026-11-28T06:29:51.246381+00:00",
+      "kind": "reported_signals",
+      "region": "全球报道 · 英文优先",
+      "source_name": "英文媒体报道",
+      "source_url": "https://ads.tiktok.com/creative/creativeCenter/trends?LanguageId=1",
+      "partial": false,
+      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
+      "empty_reason": "",
+      "checked_at": "2026-11-29T05:49:49.168300+00:00",
+      "error": "News feeds unavailable: HTTPError, HTTPError"
     }
   }
 }
