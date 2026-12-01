@@ -1,223 +1,253 @@
 {
-  "checked_at": "2026-11-30T06:26:45.828240+00:00",
-  "date": "2026-11-30",
+  "checked_at": "2026-12-01T14:31:47.622483+00:00",
+  "date": "2026-12-01",
   "platforms": {
     "x": {
       "status": "ok",
       "items": [
         {
-          "heat": "63021",
-          "title": "#比例定数削減反対",
+          "heat": "17546",
+          "title": "#ゼンゼロアプデ直前生放送",
           "rank": 1,
-          "url": "https://x.com/search?q=%23%E6%AF%94%E4%BE%8B%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%23%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%82%A2%E3%83%97%E3%83%87%E7%9B%B4%E5%89%8D%E7%94%9F%E6%94%BE%E9%80%81&src=trend_click",
+          "title_zh": "#ZenZero更新直播",
+          "translation_status": "machine"
         },
         {
-          "heat": "56794",
-          "title": "#議員定数削減反対",
+          "heat": "23937",
+          "title": "#恋とき",
           "rank": 2,
-          "url": "https://x.com/search?q=%23%E8%AD%B0%E5%93%A1%E5%AE%9A%E6%95%B0%E5%89%8A%E6%B8%9B%E5%8F%8D%E5%AF%BE&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%23%E6%81%8B%E3%81%A8%E3%81%8D&src=trend_click",
+          "title_zh": "#koitoki",
+          "translation_status": "machine"
         },
         {
-          "heat": "43321",
-          "title": "Browns",
+          "heat": "168309",
+          "title": "#DMDCHARITYDAY26",
           "rank": 3,
-          "url": "https://x.com/search?q=Browns&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%23DMDCHARITYDAY26&src=trend_click",
+          "title_zh": "#DMDCHARITYDAY26",
+          "translation_status": "machine"
         },
         {
-          "heat": "38089",
-          "title": "Raiders",
+          "heat": "10252",
+          "title": "#DelimitationBillDebate",
           "rank": 4,
-          "url": "https://x.com/search?q=Raiders&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%23DelimitationBillDebate&src=trend_click",
+          "title_zh": "#DelimitationBillDebate",
+          "translation_status": "machine"
         },
         {
-          "heat": "39072",
-          "title": "Watson",
+          "heat": "13609",
+          "title": "#いろはの恋は時代をかける",
           "rank": 5,
-          "url": "https://x.com/search?q=Watson&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%23%E3%81%84%E3%82%8D%E3%81%AF%E3%81%AE%E6%81%8B%E3%81%AF%E6%99%82%E4%BB%A3%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B&src=trend_click",
+          "title_zh": "#伊吕波的爱历久弥新",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "#有楽製菓",
+          "heat": "232902",
+          "title": "ホームドア",
           "rank": 6,
-          "url": "https://x.com/search?q=%23%E6%9C%89%E6%A5%BD%E8%A3%BD%E8%8F%93&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%89%E3%82%A2&src=trend_click",
+          "title_zh": "站台门",
+          "translation_status": "machine"
         },
         {
-          "heat": "20804",
-          "title": "#OpenPBBLivestream",
+          "heat": "135328",
+          "title": "ANANTASAYA PRESSCON",
           "rank": 7,
-          "url": "https://x.com/search?q=%23OpenPBBLivestream&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=ANANTASAYA+PRESSCON&src=trend_click",
+          "title_zh": "阿纳塔萨亚新闻发布会",
+          "translation_status": "machine"
         },
         {
-          "heat": "79031",
-          "title": "Chivas",
+          "heat": "27659",
+          "title": "Jason Wilcox",
           "rank": 8,
-          "url": "https://x.com/search?q=Chivas&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=Jason+Wilcox&src=trend_click",
+          "title_zh": "贾森·威尔考克斯",
+          "translation_status": "machine"
         },
         {
-          "heat": "32352",
-          "title": "#PinoyBigBoycottDay9",
+          "heat": "",
+          "title": "真島先生",
           "rank": 9,
-          "url": "https://x.com/search?q=%23PinoyBigBoycottDay9&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E7%9C%9F%E5%B3%B6%E5%85%88%E7%94%9F&src=trend_click",
+          "title_zh": "真岛先生",
+          "translation_status": "machine"
         },
         {
-          "heat": "27833",
-          "title": "WAG PURO SALITA GMA",
+          "heat": "",
+          "title": "梨木先生",
           "rank": 10,
-          "url": "https://x.com/search?q=WAG+PURO+SALITA+GMA&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E6%A2%A8%E6%9C%A8%E5%85%88%E7%94%9F&src=trend_click",
+          "title_zh": "梨木先生",
+          "translation_status": "machine"
         },
         {
-          "heat": "49920",
-          "title": "Mendoza",
+          "heat": "128350",
+          "title": "GOMGOM FAM SHARE LOVE",
           "rank": 11,
-          "url": "https://x.com/search?q=Mendoza&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=GOMGOM+FAM+SHARE+LOVE&src=trend_click",
+          "title_zh": "GOMGOM FAM 分享爱",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "私のスーツケース",
+          "heat": "50532",
+          "title": "TRIGGER",
           "rank": 12,
-          "url": "https://x.com/search?q=%E7%A7%81%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%B9&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=TRIGGER&src=trend_click",
+          "title_zh": "扳机",
+          "translation_status": "machine"
         },
         {
-          "heat": "943207",
-          "title": "España",
+          "heat": "",
+          "title": "阿久津先生",
           "rank": 13,
-          "url": "https://x.com/search?q=Espa%C3%B1a&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E9%98%BF%E4%B9%85%E6%B4%A5%E5%85%88%E7%94%9F&src=trend_click",
+          "title_zh": "阿久津先生",
+          "translation_status": "machine"
         },
         {
           "heat": "",
-          "title": "ラーちゃん",
+          "title": "コラボライブ",
           "rank": 14,
-          "url": "https://x.com/search?q=%E3%83%A9%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%A9%E3%82%A4%E3%83%96&src=trend_click",
+          "title_zh": "协作直播",
+          "translation_status": "machine"
         },
         {
-          "heat": "297556",
-          "title": "Spain",
+          "heat": "",
+          "title": "Sant Rampal Ji Maharaj",
           "rank": 15,
-          "url": "https://x.com/search?q=Spain&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=Sant+Rampal+Ji+Maharaj&src=trend_click",
+          "title_zh": "桑特·拉姆帕尔·吉·马哈拉吉",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "YOURTUBER Q13",
+          "heat": "90993",
+          "title": "DMD REPLAY ONE MORE TIME",
           "rank": 16,
-          "url": "https://x.com/search?q=YOURTUBER+Q13&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=DMD+REPLAY+ONE+MORE+TIME&src=trend_click",
+          "title_zh": "DMD 重播一次",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "パドレス",
+          "heat": "12664",
+          "title": "Sahte Diploma",
           "rank": 17,
-          "url": "https://x.com/search?q=%E3%83%91%E3%83%89%E3%83%AC%E3%82%B9&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=Sahte+Diploma&src=trend_click",
+          "title_zh": "假文凭",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "あんスタ性格診断",
+          "heat": "316825",
+          "title": "TFO RAINY RELOVE",
           "rank": 18,
-          "url": "https://x.com/search?q=%E3%81%82%E3%82%93%E3%82%B9%E3%82%BF%E6%80%A7%E6%A0%BC%E8%A8%BA%E6%96%AD&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=TFO+RAINY+RELOVE&src=trend_click",
+          "title_zh": "TFO 雨情",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "Shedeur",
+          "heat": "150817",
+          "title": "TTP BB SPREAD HAPPINESS",
           "rank": 19,
-          "url": "https://x.com/search?q=Shedeur&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=TTP+BB+SPREAD+HAPPINESS&src=trend_click",
+          "title_zh": "TTP BB传播幸福",
+          "translation_status": "machine"
         },
         {
-          "heat": "17919",
-          "title": "Cleveland",
+          "heat": "29333",
+          "title": "AASMP DMD GIVING DAY",
           "rank": 20,
-          "url": "https://x.com/search?q=Cleveland&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=AASMP+DMD+GIVING+DAY&src=trend_click",
+          "title_zh": "AASMP DMD 捐赠日",
+          "translation_status": "machine"
         },
         {
           "heat": "",
-          "title": "Cruz Azul",
+          "title": "ナルコレプシー",
           "rank": 21,
-          "url": "https://x.com/search?q=Cruz+Azul&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E3%83%8A%E3%83%AB%E3%82%B3%E3%83%AC%E3%83%97%E3%82%B7%E3%83%BC&src=trend_click",
+          "title_zh": "发作性睡病",
+          "translation_status": "machine"
         },
         {
-          "heat": "10613",
-          "title": "アリューシャン列島",
+          "heat": "225458",
+          "title": "ZEENUNEW ZON SHARING LOVE",
           "rank": 22,
-          "url": "https://x.com/search?q=%E3%82%A2%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E5%88%97%E5%B3%B6&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=ZEENUNEW+ZON+SHARING+LOVE&src=trend_click",
+          "title_zh": "ZENUNNEW ZON 分享爱",
+          "translation_status": "machine"
         },
         {
-          "heat": "23800",
-          "title": "Happy New Week",
+          "heat": "",
+          "title": "生琉先生",
           "rank": 23,
-          "url": "https://x.com/search?q=Happy+New+Week&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E7%94%9F%E7%90%89%E5%85%88%E7%94%9F&src=trend_click",
+          "title_zh": "生琉先生",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "Piovi",
+          "heat": "50196",
+          "title": "Supriya Sule",
           "rank": 24,
-          "url": "https://x.com/search?q=Piovi&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=Supriya+Sule&src=trend_click",
+          "title_zh": "苏普里亚·苏莱",
+          "translation_status": "machine"
         },
         {
-          "heat": "16323",
-          "title": "MAGIC LOVER Q12",
+          "heat": "28571",
+          "title": "सुप्रिया सुले",
           "rank": 25,
-          "url": "https://x.com/search?q=MAGIC+LOVER+Q12&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E0%A4%B8%E0%A5%81%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%B8%E0%A5%81%E0%A4%B2%E0%A5%87&src=trend_click",
+          "title_zh": "苏普里亚·苏莱",
+          "translation_status": "machine"
         },
         {
           "heat": "",
-          "title": "チョコラン",
+          "title": "mumei",
           "rank": 26,
-          "url": "https://x.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%A9%E3%83%B3&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=mumei&src=trend_click",
+          "title_zh": "木美",
+          "translation_status": "machine"
         },
         {
-          "heat": "31943",
-          "title": "強行採決",
+          "heat": "",
+          "title": "Berrada",
           "rank": 27,
-          "url": "https://x.com/search?q=%E5%BC%B7%E8%A1%8C%E6%8E%A1%E6%B1%BA&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=Berrada&src=trend_click",
+          "title_zh": "贝拉达",
+          "translation_status": "machine"
         },
         {
-          "heat": "",
-          "title": "チョコットランド",
+          "heat": "13652",
+          "title": "बिल लोकसभा",
           "rank": 28,
-          "url": "https://x.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%83%E3%83%88%E3%83%A9%E3%83%B3%E3%83%89&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=%E0%A4%AC%E0%A4%BF%E0%A4%B2+%E0%A4%B2%E0%A5%8B%E0%A4%95%E0%A4%B8%E0%A4%AD%E0%A4%BE&src=trend_click",
+          "title_zh": "比尔·洛克·萨卜哈",
+          "translation_status": "machine"
         },
         {
-          "heat": "54265",
-          "title": "Padres",
+          "heat": "48112",
+          "title": "DAOUOFFROAD INTO ROYALTY",
           "rank": 29,
-          "url": "https://x.com/search?q=Padres&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=DAOUOFFROAD+INTO+ROYALTY&src=trend_click",
+          "title_zh": "道欧越野走进皇室",
+          "translation_status": "machine"
         },
         {
           "heat": "",
-          "title": "らぶしんく",
+          "title": "NUMBERS PT.2",
           "rank": 30,
-          "url": "https://x.com/search?q=%E3%82%89%E3%81%B6%E3%81%97%E3%82%93%E3%81%8F&src=trend_click",
-          "translation_status": "unavailable"
+          "url": "https://x.com/search?q=NUMBERS+PT.2&src=trend_click",
+          "title_zh": "数字 PT.2",
+          "translation_status": "machine"
         }
       ],
-      "collected_at": "2026-11-30T06:26:45.873145+00:00",
-      "upstream_time": "2026-11-30T06:15:43.181000+00:00",
+      "collected_at": "2026-12-01T14:31:47.633804+00:00",
+      "upstream_time": "2026-12-01T13:40:14.429000+00:00",
       "kind": "third_party_trends",
       "region": "全球 · 保留榜单原语言",
       "source_name": "Trends24",
@@ -226,272 +256,283 @@
     },
     "bilibili": {
       "status": "ok",
-      "collected_at": "2026-11-30T06:26:46.256160+00:00",
+      "collected_at": "2026-12-01T14:31:48.129721+00:00",
       "items": [
         {
           "rank": 1,
-          "title": "神舟二十三号飞船成功着陆",
-          "heat": 1086797,
-          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E9%A3%9E%E8%88%B9%E6%88%90%E5%8A%9F%E7%9D%80%E9%99%86"
+          "title": "习近平为金正恩举行欢迎仪式",
+          "heat": 7616523,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BA%E9%87%91%E6%AD%A3%E6%81%A9%E4%B8%BE%E8%A1%8C%E6%AC%A2%E8%BF%8E%E4%BB%AA%E5%BC%8F"
         },
         {
           "rank": 2,
-          "title": "金正恩将访华",
-          "heat": 992509,
-          "url": "https://search.bilibili.com/all?keyword=%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E"
+          "title": "金正恩首次对中国进行国事访问",
+          "heat": 7473223,
+          "url": "https://search.bilibili.com/all?keyword=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E8%BF%9B%E8%A1%8C%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE"
         },
         {
           "rank": 3,
-          "title": "神舟二十三号返回全记录",
-          "heat": 619324,
-          "url": "https://search.bilibili.com/all?keyword=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95"
+          "title": "南方极端回暖还会继续加强吗",
+          "heat": 6950016,
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%97%E6%96%B9%E6%9E%81%E7%AB%AF%E5%9B%9E%E6%9A%96%E8%BF%98%E4%BC%9A%E7%BB%A7%E7%BB%AD%E5%8A%A0%E5%BC%BA%E5%90%97"
         },
         {
           "rank": 4,
-          "title": "LVG贴纸收入人均仅30美元",
-          "heat": 561496,
-          "url": "https://search.bilibili.com/all?keyword=LVG%E8%B4%B4%E7%BA%B8%E6%94%B6%E5%85%A5%E4%BA%BA%E5%9D%87%E4%BB%8530%E7%BE%8E%E5%85%83"
+          "title": "中餐申遗成功",
+          "heat": 2168077,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F"
         },
         {
           "rank": 5,
-          "title": "本届菲奖会是最后的纯人类得主吗",
-          "heat": 420605,
-          "url": "https://search.bilibili.com/all?keyword=%E6%9C%AC%E5%B1%8A%E8%8F%B2%E5%A5%96%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84%E7%BA%AF%E4%BA%BA%E7%B1%BB%E5%BE%97%E4%B8%BB%E5%90%97"
+          "title": "Mongolz vs NAVI 新加坡Major",
+          "heat": 1181213,
+          "url": "https://search.bilibili.com/all?keyword=Mongolz%20vs%20NAVI%20%E6%96%B0%E5%8A%A0%E5%9D%A1Major"
         },
         {
           "rank": 6,
-          "title": "看许飞厉娜互动我的内心belike",
-          "heat": 413904,
-          "url": "https://search.bilibili.com/all?keyword=%E7%9C%8B%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%BA%92%E5%8A%A8%E6%88%91%E7%9A%84%E5%86%85%E5%BF%83belike"
+          "title": "华强买瓜但谍中谍中谍",
+          "heat": 826106,
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%8E%E5%BC%BA%E4%B9%B0%E7%93%9C%E4%BD%86%E8%B0%8D%E4%B8%AD%E8%B0%8D%E4%B8%AD%E8%B0%8D"
         },
         {
           "rank": 7,
-          "title": "Major第三阶段夺冠形势分析",
-          "heat": 404912,
-          "url": "https://search.bilibili.com/all?keyword=Major%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5%E5%A4%BA%E5%86%A0%E5%BD%A2%E5%8A%BF%E5%88%86%E6%9E%90"
+          "title": "如果GTA6是武侠游戏",
+          "heat": 789866,
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9CGTA6%E6%98%AF%E6%AD%A6%E4%BE%A0%E6%B8%B8%E6%88%8F"
         },
         {
           "rank": 8,
-          "title": "勇士压哨绝杀快船",
-          "heat": 363173,
-          "url": "https://search.bilibili.com/all?keyword=%E5%8B%87%E5%A3%AB%E5%8E%8B%E5%93%A8%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9"
+          "title": "跟着人生一串吃徐州白串",
+          "heat": 718067,
+          "url": "https://search.bilibili.com/all?keyword=%E8%B7%9F%E7%9D%80%E4%BA%BA%E7%94%9F%E4%B8%80%E4%B8%B2%E5%90%83%E5%BE%90%E5%B7%9E%E7%99%BD%E4%B8%B2"
         },
         {
           "rank": 9,
-          "title": "一个视频带你看蓝箭航天基地",
-          "heat": 357033,
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E4%B8%AA%E8%A7%86%E9%A2%91%E5%B8%A6%E4%BD%A0%E7%9C%8B%E8%93%9D%E7%AE%AD%E8%88%AA%E5%A4%A9%E5%9F%BA%E5%9C%B0"
+          "title": "韩国考生为何能大规模AI作弊",
+          "heat": 679930,
+          "url": "https://search.bilibili.com/all?keyword=%E9%9F%A9%E5%9B%BD%E8%80%83%E7%94%9F%E4%B8%BA%E4%BD%95%E8%83%BD%E5%A4%A7%E8%A7%84%E6%A8%A1AI%E4%BD%9C%E5%BC%8A"
         },
         {
           "rank": 10,
-          "title": "AI为何要死磕数学难题",
-          "heat": 300193,
-          "url": "https://search.bilibili.com/all?keyword=AI%E4%B8%BA%E4%BD%95%E8%A6%81%E6%AD%BB%E7%A3%95%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98"
+          "title": "NiKo BLAST 香港站Vlog",
+          "heat": 564270,
+          "url": "https://search.bilibili.com/all?keyword=NiKo%20BLAST%20%E9%A6%99%E6%B8%AF%E7%AB%99Vlog"
         },
         {
           "rank": 11,
-          "title": "明日方舟莫菲丝技能展示PV",
-          "heat": 292733,
-          "url": "https://search.bilibili.com/all?keyword=%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E8%8E%AB%E8%8F%B2%E4%B8%9D%E6%8A%80%E8%83%BD%E5%B1%95%E7%A4%BAPV"
+          "title": "恋与深空日卡3.0沈星回印象PV",
+          "heat": 564269,
+          "url": "https://search.bilibili.com/all?keyword=%E6%81%8B%E4%B8%8E%E6%B7%B1%E7%A9%BA%E6%97%A5%E5%8D%A13.0%E6%B2%88%E6%98%9F%E5%9B%9E%E5%8D%B0%E8%B1%A1PV"
         },
         {
           "rank": 12,
-          "title": "少女前线蓝蝶契约测试PV",
-          "heat": 283817,
-          "url": "https://search.bilibili.com/all?keyword=%E5%B0%91%E5%A5%B3%E5%89%8D%E7%BA%BF%E8%93%9D%E8%9D%B6%E5%A5%91%E7%BA%A6%E6%B5%8B%E8%AF%95PV"
+          "title": "星布谷地幕后记录",
+          "heat": 564267,
+          "url": "https://search.bilibili.com/all?keyword=%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E5%B9%95%E5%90%8E%E8%AE%B0%E5%BD%95"
         },
         {
           "rank": 13,
-          "title": "一次性解锁GTA6全部传奇动物",
-          "heat": 257659,
-          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E6%AC%A1%E6%80%A7%E8%A7%A3%E9%94%81GTA6%E5%85%A8%E9%83%A8%E4%BC%A0%E5%A5%87%E5%8A%A8%E7%89%A9"
+          "title": "挑战绝区零fes一小时集邮七百人",
+          "heat": 564266,
+          "url": "https://search.bilibili.com/all?keyword=%E6%8C%91%E6%88%98%E7%BB%9D%E5%8C%BA%E9%9B%B6fes%E4%B8%80%E5%B0%8F%E6%97%B6%E9%9B%86%E9%82%AE%E4%B8%83%E7%99%BE%E4%BA%BA"
         },
         {
           "rank": 14,
-          "title": "我国成功发射一箭四星",
-          "heat": 257658,
-          "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E5%9B%BD%E6%88%90%E5%8A%9F%E5%8F%91%E5%B0%84%E4%B8%80%E7%AE%AD%E5%9B%9B%E6%98%9F"
+          "title": "AI短剧走红为什么仍在亏本",
+          "heat": 564265,
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%9F%AD%E5%89%A7%E8%B5%B0%E7%BA%A2%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BB%8D%E5%9C%A8%E4%BA%8F%E6%9C%AC"
         },
         {
           "rank": 15,
-          "title": "多款机型飞抵中国航展现场",
-          "heat": 257656,
-          "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E6%AC%BE%E6%9C%BA%E5%9E%8B%E9%A3%9E%E6%8A%B5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%8E%B0%E5%9C%BA"
+          "title": "花费上万的真人版弹丸论破处刑",
+          "heat": 564264,
+          "url": "https://search.bilibili.com/all?keyword=%E8%8A%B1%E8%B4%B9%E4%B8%8A%E4%B8%87%E7%9A%84%E7%9C%9F%E4%BA%BA%E7%89%88%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E5%A4%84%E5%88%91"
         },
         {
           "rank": 16,
-          "title": "咕嘎菲比doro穿越到影之刃零",
-          "heat": 257655,
-          "url": "https://search.bilibili.com/all?keyword=%E5%92%95%E5%98%8E%E8%8F%B2%E6%AF%94doro%E7%A9%BF%E8%B6%8A%E5%88%B0%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6"
+          "title": "清华教授谈鲸鱼娘的文化隐喻",
+          "heat": 564263,
+          "url": "https://search.bilibili.com/all?keyword=%E6%B8%85%E5%8D%8E%E6%95%99%E6%8E%88%E8%B0%88%E9%B2%B8%E9%B1%BC%E5%A8%98%E7%9A%84%E6%96%87%E5%8C%96%E9%9A%90%E5%96%BB"
         },
         {
           "rank": 17,
-          "title": "文班40分轻取凯尔特人",
-          "heat": 257654,
-          "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%8F%AD40%E5%88%86%E8%BD%BB%E5%8F%96%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA"
+          "title": "万字解析悬崖小屋对话",
+          "heat": 564262,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%87%E5%AD%97%E8%A7%A3%E6%9E%90%E6%82%AC%E5%B4%96%E5%B0%8F%E5%B1%8B%E5%AF%B9%E8%AF%9D"
         },
         {
           "rank": 18,
-          "title": "许飞告密争议能找到答案吗",
-          "heat": 257653,
-          "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE%E8%83%BD%E6%89%BE%E5%88%B0%E7%AD%94%E6%A1%88%E5%90%97"
+          "title": "dev1ce称我们还没输过BO3",
+          "heat": 564261,
+          "url": "https://search.bilibili.com/all?keyword=dev1ce%E7%A7%B0%E6%88%91%E4%BB%AC%E8%BF%98%E6%B2%A1%E8%BE%93%E8%BF%87BO3"
         },
         {
           "rank": 19,
-          "title": "提出黎曼猜想的黎曼啥来头",
-          "heat": 257652,
-          "url": "https://search.bilibili.com/all?keyword=%E6%8F%90%E5%87%BA%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E7%9A%84%E9%BB%8E%E6%9B%BC%E5%95%A5%E6%9D%A5%E5%A4%B4"
+          "title": "100T晋级Major第三阶段",
+          "heat": 564260,
+          "url": "https://search.bilibili.com/all?keyword=100T%E6%99%8B%E7%BA%A7Major%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5"
         },
         {
           "rank": 20,
-          "title": "如果在GTA6赚的钱成为真的钱",
-          "heat": 257651,
-          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9C%E5%9C%A8GTA6%E8%B5%9A%E7%9A%84%E9%92%B1%E6%88%90%E4%B8%BA%E7%9C%9F%E7%9A%84%E9%92%B1"
+          "title": "歌剧老师评后会友期艺人唱功",
+          "heat": 564259,
+          "url": "https://search.bilibili.com/all?keyword=%E6%AD%8C%E5%89%A7%E8%80%81%E5%B8%88%E8%AF%84%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E8%89%BA%E4%BA%BA%E5%94%B1%E5%8A%9F"
         },
         {
           "rank": 21,
-          "title": "迪士尼动画女主跨时空同框",
-          "heat": 257650,
-          "url": "https://search.bilibili.com/all?keyword=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%8A%A8%E7%94%BB%E5%A5%B3%E4%B8%BB%E8%B7%A8%E6%97%B6%E7%A9%BA%E5%90%8C%E6%A1%86"
+          "title": "为什么网友不再心疼厉娜",
+          "heat": 564258,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BD%91%E5%8F%8B%E4%B8%8D%E5%86%8D%E5%BF%83%E7%96%BC%E5%8E%89%E5%A8%9C"
         },
         {
           "rank": 22,
-          "title": "PLAVE RIIZE跨次元合作曲",
-          "heat": 257649,
-          "url": "https://search.bilibili.com/all?keyword=PLAVE%20RIIZE%E8%B7%A8%E6%AC%A1%E5%85%83%E5%90%88%E4%BD%9C%E6%9B%B2"
+          "title": "印度版游乐王子求解药",
+          "heat": 564257,
+          "url": "https://search.bilibili.com/all?keyword=%E5%8D%B0%E5%BA%A6%E7%89%88%E6%B8%B8%E4%B9%90%E7%8E%8B%E5%AD%90%E6%B1%82%E8%A7%A3%E8%8D%AF"
         },
         {
           "rank": 23,
-          "title": "12月最强回暖将开始",
-          "heat": 257648,
-          "url": "https://search.bilibili.com/all?keyword=12%E6%9C%88%E6%9C%80%E5%BC%BA%E5%9B%9E%E6%9A%96%E5%B0%86%E5%BC%80%E5%A7%8B"
+          "title": "近20年TOP100番剧推荐",
+          "heat": 564256,
+          "url": "https://search.bilibili.com/all?keyword=%E8%BF%9120%E5%B9%B4TOP100%E7%95%AA%E5%89%A7%E6%8E%A8%E8%8D%90"
         },
         {
           "rank": 24,
-          "title": "安东内利第10胜",
-          "heat": 257647,
-          "url": "https://search.bilibili.com/all?keyword=%E5%AE%89%E4%B8%9C%E5%86%85%E5%88%A9%E7%AC%AC10%E8%83%9C"
+          "title": "观众为何不认可厉娜的论证",
+          "heat": 564255,
+          "url": "https://search.bilibili.com/all?keyword=%E8%A7%82%E4%BC%97%E4%B8%BA%E4%BD%95%E4%B8%8D%E8%AE%A4%E5%8F%AF%E5%8E%89%E5%A8%9C%E7%9A%84%E8%AE%BA%E8%AF%81"
         },
         {
           "rank": 25,
-          "title": "许飞厉娜对谈为何双双崩溃",
-          "heat": 257646,
-          "url": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%AF%B9%E8%B0%88%E4%B8%BA%E4%BD%95%E5%8F%8C%E5%8F%8C%E5%B4%A9%E6%BA%83"
+          "title": "称重快餐关店近5万家原因何在",
+          "heat": 564254,
+          "url": "https://search.bilibili.com/all?keyword=%E7%A7%B0%E9%87%8D%E5%BF%AB%E9%A4%90%E5%85%B3%E5%BA%97%E8%BF%915%E4%B8%87%E5%AE%B6%E5%8E%9F%E5%9B%A0%E4%BD%95%E5%9C%A8"
         },
         {
           "rank": 26,
-          "title": "画地为牢为何让观众自发站队",
-          "heat": 257645,
-          "url": "https://search.bilibili.com/all?keyword=%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%E4%B8%BA%E4%BD%95%E8%AE%A9%E8%A7%82%E4%BC%97%E8%87%AA%E5%8F%91%E7%AB%99%E9%98%9F"
+          "title": "一个视频讲完复联5前史",
+          "heat": 564253,
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%80%E4%B8%AA%E8%A7%86%E9%A2%91%E8%AE%B2%E5%AE%8C%E5%A4%8D%E8%81%945%E5%89%8D%E5%8F%B2"
         },
         {
           "rank": 27,
-          "title": "特朗普为何不反腐还卖特赦",
-          "heat": 257644,
-          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E4%B8%8D%E5%8F%8D%E8%85%90%E8%BF%98%E5%8D%96%E7%89%B9%E8%B5%A6"
+          "title": "用26种语言背诵蜀道难",
+          "heat": 564252,
+          "url": "https://search.bilibili.com/all?keyword=%E7%94%A826%E7%A7%8D%E8%AF%AD%E8%A8%80%E8%83%8C%E8%AF%B5%E8%9C%80%E9%81%93%E9%9A%BE"
         },
         {
           "rank": 28,
-          "title": "安东内利询问是否帮助拉塞尔",
-          "heat": 257643,
-          "url": "https://search.bilibili.com/all?keyword=%E5%AE%89%E4%B8%9C%E5%86%85%E5%88%A9%E8%AF%A2%E9%97%AE%E6%98%AF%E5%90%A6%E5%B8%AE%E5%8A%A9%E6%8B%89%E5%A1%9E%E5%B0%94"
+          "title": "AI狂飙的4年都发生了什么",
+          "heat": 564251,
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"
         },
         {
           "rank": 29,
-          "title": "阿森纳2-2两度追平曼城",
-          "heat": 257642,
-          "url": "https://search.bilibili.com/all?keyword=%E9%98%BF%E6%A3%AE%E7%BA%B32-2%E4%B8%A4%E5%BA%A6%E8%BF%BD%E5%B9%B3%E6%9B%BC%E5%9F%8E"
+          "title": "罗战2的大结局为什么独特",
+          "heat": 564250,
+          "url": "https://search.bilibili.com/all?keyword=%E7%BD%97%E6%88%982%E7%9A%84%E5%A4%A7%E7%BB%93%E5%B1%80%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8B%AC%E7%89%B9"
         },
         {
           "rank": 30,
-          "title": "陶哲轩对AI证明数学最新表态",
-          "heat": 257641,
-          "url": "https://search.bilibili.com/all?keyword=%E9%99%B6%E5%93%B2%E8%BD%A9%E5%AF%B9AI%E8%AF%81%E6%98%8E%E6%95%B0%E5%AD%A6%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81"
+          "title": "农村版好莱坞大片",
+          "heat": 564249,
+          "url": "https://search.bilibili.com/all?keyword=%E5%86%9C%E6%9D%91%E7%89%88%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%A4%A7%E7%89%87"
         }
       ],
       "endpoint": "https://api.bilibili.com/x/web-interface/search/square?limit=30",
       "upstream_time": null
     },
-    "facebook": {
-      "status": "ok",
-      "items": [
-        {
-          "title": "Facebook scammer targets noticeboards with seemingly fake attack post",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOU00VXVwVkJfXzZuQnY1S3dNbnpUakdlNEtGMUx5dEk4S0RUckZvd1p4eE5LUGZkUVhvUlRvcmhfLVBlekZaaG5pZVJCMGFTaDZobHVCOU9rc2ZvRnNRNjVLbFE1N0dJUVVPcC1VaXRCV3BJUWkwWWN2Z1E0UDBldThPYWp5WGpwVGNXXy01RW8tb3NrZDBR?oc=5",
-          "heat": "",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "feed_time": "2026-11-29T21:00:14+00:00",
-          "source_url": "https://www.abc.net.au",
-          "rank": 1,
-          "translation_status": "unavailable"
-        }
-      ],
-      "collected_at": "2026-11-30T06:26:45.872966+00:00",
-      "kind": "reported_signals",
-      "region": "全球报道 · 英文优先",
-      "source_name": "英文媒体报道",
-      "source_url": "https://www.facebook.com/",
-      "partial": false,
-      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
-      "empty_reason": ""
-    },
-    "instagram": {
-      "status": "ok",
-      "items": [
-        {
-          "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkk2dllMcnlEZW5NSnBhTnp1cktQY3dldXhOWXdxZkp2OUQ0a1RLRjA4U245a3ZqSncyaUZoc3RoNUpqd3NzbV9PR04taWRxaVpjM2lZMEVuRHhmcWVLZDI3SkxDM0hmXzdMLVVQT3ZwNW9XS0xlT2tGcFBtdUdlbHo0dlMteVZBREd1Nk5lQnJoZUE5anc?oc=5",
-          "heat": "",
-          "publisher": "The Verge",
-          "feed_time": "2026-11-29T14:00:00+00:00",
-          "source_url": "https://www.theverge.com",
-          "rank": 1,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Martha Stewart Addresses Unfortunate ‘Random S---s’ Typo on Instagram",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1JVeER0NGZIeHFvWmdxZllwaTZuSGFhRWR3Z1ZpRDBNTWswd0JNU3FDUWxULUluRXFvSHJZcngtRi1VLVNIbmcyTmFIWDhQRW5veUd6N2xWdzNwVkxfYlp4bjAweWtzT1hiRzdkVDJFODVCdXlHQmEtZUhTZlRKT3NFeDZ4bGhVNmQyWXNjTHVaWUp3b3Y2LVpid05hZw?oc=5",
-          "heat": "",
-          "publisher": "People.com",
-          "feed_time": "2026-11-28T17:51:00+00:00",
-          "source_url": "https://people.com",
-          "rank": 2,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Lando Norris Reveals Why He Sometimes Deletes Instagram amid ‘Chaotic’ F1 Season (Exclusive)",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXdkbEpoQUI1eVlXS1ZQeVVJekZlN2JoeXRiQ2N5RjBfdUZLZVdnV29LWjdPY184MnZZUFp4SVEzTlZ1bjBDMXg2T2NVWmo2SXZneENFNTExUGpGdUtOWXlwdjZaVk1EM1gySWs4bGxEMjZJaGtoRWIzMUJwMGpPcnVOVlNtem1Zc3hMd0FnR2F0bmtJX3YyTnllQTFHdWRWOUlqaWtpOE5HZDNWOWp6dmM4eF93cGs?oc=5",
-          "heat": "",
-          "publisher": "People.com",
-          "feed_time": "2026-11-27T14:25:00+00:00",
-          "source_url": "https://people.com",
-          "rank": 3,
-          "title_zh": "兰多·诺里斯 (Lando Norris) 透露为何他有时会在“混乱”的 F1 赛季中删除 Instagram（独家）",
-          "translation_status": "machine"
-        },
-        {
-          "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmRlX3FCS0VhQzVBQnZZbTB2dFgxaWdyVzZxY0NOUDZPQ0tqODdMQVJFMXptZTJuSDdVdkNXSmJjWWQ0WlFLZUJvUzVQbGtNOUtRMGFnU0kxM2Uwa01pcHFNLWFnQ2dPSThEX18zSUNrbi1iN2JwNExIVjllcVhaQXlkRmJkbDhya0ZDbmNVdEVIdlQ5c3QxQzFUR1plZ0dQeVBMcUJUMXQ0OTZUX2NUMtIBtgFBVV95cUxOZzhzYm1vRGY3ZGxkMEg0TV81R0dBSlFRWEJ3bzVjRlBjcFVuRk5EOUQyZl9GVjdkUFV4MnVFTHF6Z0ZkbXpIU2RnbUtxMWJoOHJ4NHA4bE5fa3cxbEhJZmhrUkIxZTA2OXlDRUpxRXdydS1zNXhhczV4S1o4OXVhNTJJNWdkVGNLcEJ5NlBTQk1qbFdwLXlaWGpxaFI2MW0zR085TF9XSGNHZDdURy1JbldwVXNHdw?oc=5",
-          "heat": "",
-          "publisher": "Facebook",
-          "feed_time": "2026-11-27T12:33:00+00:00",
-          "source_url": "https://about.fb.com",
-          "rank": 4,
-          "translation_status": "unavailable"
-        }
-      ],
-      "collected_at": "2026-11-30T06:26:45.872738+00:00",
-      "kind": "reported_signals",
-      "region": "全球报道 · 英文优先",
-      "source_name": "英文媒体报道",
-      "source_url": "https://www.instagram.com/explore/",
-      "partial": false,
-      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
-      "empty_reason": ""
-    },
     "tiktok": {
       "status": "ok",
       "items": [
+        {
+          "title": "‘Dancing With the Stars’ Celeb Calls Out Show for TikTok Included in Finale",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa2w5NEhnSmUzNkJla2ZPbVZBclAtSEhIY1BFWVJZRjRVdXpRUWluSE9FWW9PUF9jbWc5ZlFCU2wtaVlWYkZVXzJrb1B1blNfNEUxYmpkMElvNk5sbHk3NEFKb3laV3BWc1BDcGl0b2dnWW9lTGxpRkRILWRlN3ZYMEQwVHJ4Z0F2NVd4aWlqZG9GazZKdER1THJFbm5FeE9IRnBPTFFYbzMzbGFKUWJfVzNDSE4?oc=5",
+          "heat": "",
+          "publisher": "Cosmopolitan",
+          "feed_time": "2026-12-01T14:17:00+00:00",
+          "source_url": "https://www.cosmopolitan.com",
+          "rank": 1,
+          "title_zh": "《与星共舞》名人呼吁 TikTok 节目纳入大结局",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Reels Edits, TikTok Conversion Features, and Industry News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wOG9mMEg2VVRCem96RWZnMkJmZ0FRdGVpbVljZUJEX182el9xNGh4bVh3V1NDZERORnlwR0RweEVGTkFIQU83MnZ4Z3d6OE1RWk1JMEtaeEk?oc=5",
+          "heat": "",
+          "publisher": "Social Media Examiner",
+          "feed_time": "2026-12-01T10:38:21+00:00",
+          "source_url": "https://www.socialmediaexaminer.com",
+          "rank": 2,
+          "title_zh": "Reels 编辑、TikTok 转换功能和行业新闻",
+          "translation_status": "machine"
+        },
+        {
+          "title": "TikTok kicks off the holidays with Mariah Carey livestream",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1N5MDlsbEExUTVMTUtRYW5yTXc1d2RUS1lETlIxeGJtVVlUeVQ4VERKSGUxcnUxZlpyVGRLX2lZX3EyTE5NbFRPZnRYLWd4Y0JFTHVSLWxTWV9pbzg4bFIwYS10YUNMZVBzV1VlVjVUYVQ4dGVQaHU5Uno0TjIxYktpMG9vY1JkTTV1OFBQMy1aOTJaVlNfQllzWFBrd2lLN1UtMnFVSQ?oc=5",
+          "heat": "",
+          "publisher": "Social Media Today",
+          "feed_time": "2026-12-01T05:43:14+00:00",
+          "source_url": "https://www.socialmediatoday.com",
+          "rank": 3,
+          "title_zh": "TikTok 通过玛丽亚凯莉直播拉开了假期的序幕",
+          "translation_status": "machine"
+        },
+        {
+          "title": "TikTok LIVE and Art Basel Offer an Early Look at Zero 10 in Miami Beach",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFRjWUQzS0VfbGl5bmVPTEpObFFFaFBzd05YTWdENmx1TjE0YlBadmMyelJYNXJwdEtYWDZfV1hlZllROW9fRTZlQnJxNkg3RjB0blcydTdtWVRnZGUxRkY0OE9wUXRzbHo2Q05Memd2TUIyMkh0c0I4aHVDd0RITGVrS1JVX1gzSWE1TXIydUxrWGFUdGxmR3VUbnBkT2t0djE5V1lzNE15OG8?oc=5",
+          "heat": "",
+          "publisher": "Newsroom | TikTok",
+          "feed_time": "2026-11-30T20:34:33+00:00",
+          "source_url": "https://newsroom.tiktok.com",
+          "rank": 4,
+          "title_zh": "TikTok LIVE 和巴塞尔艺术展在迈阿密海滩提供零 10 的早期展示",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Jamie Miller Is Bringing ‘Babydoll’ to ‘The Voice’’s TikTok Night (Exclusive)",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZkg3UXJ2Ujk0RlRDd2JfY21VelhycklKTjRKQlVVaGJra1RlR3pucFFxajRMWE5KUnByNWRlb2tjUGI2R2lsZUhMal9SLUlsZG5aS2VBRXhPb2JwTDJnckNJQ0JuYUFkUEZOMzJnWVMzQ2UtdUNlaDZic1hjZ1ZlTHZJYWotUk5xX3BCNzZUZm83b2hweFk0Q2lIcnJxdw?oc=5",
+          "heat": "",
+          "publisher": "People.com",
+          "feed_time": "2026-11-30T20:00:00+00:00",
+          "source_url": "https://people.com",
+          "rank": 5,
+          "title_zh": "杰米·米勒 (Jamie Miller) 将带着《Babydoll》参加《The Voice》的 TikTok 之夜（独家）",
+          "translation_status": "machine"
+        },
+        {
+          "title": "TikTok launches new BookTok prompt ahead of National Year of Reading finale",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkRQLWtIS3J5OEk3UUxjZjlPU2xMRllpbUZsRTdTYjUtcDdTTDFYSTk4R1Z5ODc2MnJsdmlqdWQ4cW5VR05nMGpXVTNtVGRlbVdIbWs1TWVDaTJCbS1ZSU8zdkd0cWl5aGlXU2R2cjJFU0x1dzEzbUNNcFd2V0lXUE5mWjhGbUtHSTRKOTdYYWJPSWhHSjNsOUVtbWo2V3RHdk5UYXNTcUJqc2JkWFp3eWk3Q0c?oc=5",
+          "heat": "",
+          "publisher": "Newsroom | TikTok",
+          "feed_time": "2026-11-30T18:44:04+00:00",
+          "source_url": "https://newsroom.tiktok.com",
+          "rank": 6,
+          "title_zh": "TikTok 在全国阅读年大结局之前推出新的 BookTok 提示",
+          "translation_status": "machine"
+        },
+        {
+          "title": "It's TIIIIME! Mariah Carey brings the magic of Christmas to TikTok with Mariah Carey’s Christmastime LIVE",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlVHd1BzQ3NzaXA2OERTcFluYWVFN2EwckRPLWxoNE04NEEyVDJTR1dvdDc4d1FHMF8zZWpYWjVDSVRmcFVBbjkweGRMb2pER0sxb0wwZDRtanYtR1JHcEhyci03QlVQbG5UODd4LTRKV3dmazRfVDZuRngxVEM0elBDMzlCYVU4ZEpBTzRBbUxMc04wOXZ4S192QVJCZmZxV3NkV1hYUFppSHpiTW5sNnh6NzZQLUtuMHlCaWk2RjROaHBhM1I2X0ZTMzNndE91c1c5dw?oc=5",
+          "heat": "",
+          "publisher": "Newsroom | TikTok",
+          "feed_time": "2026-11-30T12:05:37+00:00",
+          "source_url": "https://newsroom.tiktok.com",
+          "rank": 7,
+          "title_zh": "现在是时候了！玛丽亚·凯莉 (Mariah Carey) 通过玛丽亚·凯莉 (Mariah Carey) 的圣诞现场直播将圣诞节的魔力带入 TikTok",
+          "translation_status": "machine"
+        },
+        {
+          "title": "TikTok celebrates gamers at awards event",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcC1HWTFsSnQ0NnlqMjI2UG5jbHVkMll0VXVmYjJma1VNVVlvYWJyV3U0Vm9RMWpwWWRpTmZWX05OSlp0SVRXT0dsSDBNMzYzTko2anFGT1FlR3V5UWVpNlFOTnFkYU9WYktJMWVkZ3dGLWtFUm8yVkMySGJrVzNLOVBiTFZyZW9FVTFLS19oWQ?oc=5",
+          "heat": "",
+          "publisher": "Social Media Today",
+          "feed_time": "2026-11-30T06:15:41+00:00",
+          "source_url": "https://www.socialmediatoday.com",
+          "rank": 8,
+          "title_zh": "TikTok 在颁奖典礼上向游戏玩家致敬",
+          "translation_status": "machine"
+        },
         {
           "title": "TikTok Beats Critics as Indonesian Moviegoers Hop Between Cinema and Streaming",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaU8zRXZWcjl3dm5CZkY4dFFPU2VFekFzYmRaeWh5ZnlrUVlNOVhUT3FCUDVvRVRHM2gta0VJNTdLenZxMkdGUEtCbko3anhsZ0VncmhEX0NuZFVVZkM1LTRFZWRmX0NRX1RHQXVOTHpmQUY1OC1fblVpRVNhc0xnU1NVTzZrdExIY2gwX1RqbnNUVFFHSFIxQ0NGMnFIZGY5ZlMtYlBubHJUb2NKV01ScmVqMVdPR3hpamlr?oc=5",
@@ -499,31 +540,12 @@
           "publisher": "Variety",
           "feed_time": "2026-11-29T06:57:00+00:00",
           "source_url": "https://variety.com",
-          "rank": 1,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Singaporean Creator Aidan James Loo Named Changemaker of the Year at TikTok's Inaugural Regional Awards",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRFlfc0k0cDROa2RCV2pfcjJ5b3ZLNVoyRzVZQVRGY25ac3RydXAtOHVZbExFNVFLQ3FHM1ZUelhZem5CdGZlQ1BsMjVEUVNxU1NDaFc1NlozMmVHVmxESUVSMjdsU1dMeGQ4MVBfWjZxUWVJWEMxM3JPbHhGb21ZNld4WWlQTkpjOWhzWE1UQmR4YVk2TEdkWEw3Z0stYTFIUERuc2NsWDlGbk12ZEI5S0w1Zk1DRldJOFM0VmJPdm5WanhPbmdrQTdGRENVMm1nTWxtV1B6REM?oc=5",
-          "heat": "",
-          "publisher": "Newsroom | TikTok",
-          "feed_time": "2026-11-28T05:20:07+00:00",
-          "source_url": "https://newsroom.tiktok.com",
-          "rank": 2,
-          "translation_status": "unavailable"
-        },
-        {
-          "title": "Singaporean Creator Kong Man Jing (@justkeepthinking) Won Regional Title at TikTok Awards Southeast Asia 2026",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPM1dvc3c0LThYX29TSGlPTEo5MkJFMURlbHoyU2Jvd3B0MTRfTmExMS1FZTlUZXRaa25KU0doOVZiN3FmUEpaU0lGRjlSSlh4R2gxR1E5aVluUjFjd3NhQ01ZeHlJRlVuQVpITVZ4RVlSNVVadGpLMGctWmJjRXFTa3AwY2sxRjgyMXlkQVJyM2tkRDhaM3FLUjAyTHBZS1R3bWh1OU1id3NzVkRsOGxiUkhmSFBiVGxoUDJCM1RPbFE0TkNfaXZ4Y212TllyVV81UnU2eWExSlpCTHRURnc?oc=5",
-          "heat": "",
-          "publisher": "Newsroom | TikTok",
-          "feed_time": "2026-11-28T05:20:07+00:00",
-          "source_url": "https://newsroom.tiktok.com",
-          "rank": 3,
-          "translation_status": "unavailable"
+          "rank": 9,
+          "title_zh": "印度尼西亚电影观众在电影院和流媒体之间切换，TikTok 击败了批评者",
+          "translation_status": "machine"
         }
       ],
-      "collected_at": "2026-11-30T06:26:45.875543+00:00",
+      "collected_at": "2026-12-01T14:31:47.635934+00:00",
       "kind": "reported_signals",
       "region": "全球报道 · 英文优先",
       "source_name": "英文媒体报道",
@@ -532,189 +554,480 @@
       "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
       "empty_reason": ""
     },
-    "weibo": {
+    "instagram": {
       "status": "ok",
-      "collected_at": "2026-11-30T06:26:47.277238+00:00",
+      "items": [
+        {
+          "title": "Haaland’s Instagram and Anderson’s anger: Reaction to VAR call shows Man City are still fighting - The Athletic",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0lUUnktdGFiQVdFZDljVm04Y3BhWG9mMUJoZTlLRVdIbVM5TTk2WFF5RHZfVXhyNDZnY01STHc1ZllEeDRoWnBHQnRZWk5SUEFHeWlJV2FNc1NHNXVVUEltdE5pREhnZ2YybExIcDRCZFRNVWMwWmJmc0QtZ2RzVFpWNFd2ekc3Wmgxb25PSzlXWTF0M3lSSw?oc=5",
+          "heat": "",
+          "publisher": "The New York Times",
+          "feed_time": "2026-11-30T21:50:24+00:00",
+          "source_url": "https://www.nytimes.com",
+          "rank": 1,
+          "title_zh": "哈兰德的Instagram和安德森的愤怒：对VAR电话的反应表明曼城仍在战斗 - The Athletic",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Instagram expands CTV app to India",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmJiQlk3ZklvdGlJbmp6TGxEa1VvenYwYXVVVFNXVkh3eEF2YXdHZ2dYcjA0VDZldVdwMGxsdE5oRTVZZndoSzRNUDQ0RnhpS1JncDY3blhJeUVIc3k0X1lsVlQzM3dFdW4wZVlSMTZ5bVJVdkFNTTFfVWhHUTFVcmd1Y1ZUYTA?oc=5",
+          "heat": "",
+          "publisher": "Social Media Today",
+          "feed_time": "2026-11-30T08:00:00+00:00",
+          "source_url": "https://www.socialmediatoday.com",
+          "rank": 2,
+          "title_zh": "Instagram 将 CTV 应用扩展到印度",
+          "translation_status": "machine"
+        },
+        {
+          "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcWNSR3U4VnU1UHpxNWdQQ3l6RGROT2FrRTc0b3U0Smw3V2h3bVRBTHJVMWhFdS1vbF9RT2JSSkY5Ymt6ZkdWLTI5U3lCY1VUWlV2Vk9WRDc4NGxDNElJUTFkQ2VHX0RPWE9NX2JOUmVic3hNcl9NejBvcDdfY0ZzUndfYmpjREljR2pZVGRLaTFmemZfZnV1QllBQXlqUEJyblhzaVdSWWkwNmRNeWxyLXdOWFlWY2VCenp4Sk9UODJFNlZjV1JHX29heDJwdWpMSHF0U1VnaFbSAd4BQVVfeXFMUDhFb2g3NmtIUkJmUXJqSlYwNGctb0poLVFGY3lGLU9xU1pkVjlNYVFyXzgycFRTMTBZMlZGUXFiemdiY01jbnhQRVhhUzFRZUJpenBCZlFwSGZFaUdsdWNOb0dLdlF6UXZ0NGVDX0ZsaGlvaFp6LUtnczU3empBMlRBa21ZUW5sZXZ2eFJpcGdWc01lemJVUDd2dVg5MzV3UEZLbzBNR1pGQzlnWnBwcl9EQlcxSzZlNGt0YXYxeXRIV1pQMTk5clpmb0lyYUU3cURvYWtHWUJRZllBYS13?oc=5",
+          "heat": "",
+          "publisher": "Facebook",
+          "feed_time": "2026-11-30T06:28:34+00:00",
+          "source_url": "https://about.fb.com",
+          "rank": 3,
+          "title_zh": "House of Instagram 上的《KING》沙鲁克·汗：讲故事的课程、创造性的冒险和新歌发布",
+          "translation_status": "machine"
+        },
+        {
+          "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkk2dllMcnlEZW5NSnBhTnp1cktQY3dldXhOWXdxZkp2OUQ0a1RLRjA4U245a3ZqSncyaUZoc3RoNUpqd3NzbV9PR04taWRxaVpjM2lZMEVuRHhmcWVLZDI3SkxDM0hmXzdMLVVQT3ZwNW9XS0xlT2tGcFBtdUdlbHo0dlMteVZBREd1Nk5lQnJoZUE5anc?oc=5",
+          "heat": "",
+          "publisher": "The Verge",
+          "feed_time": "2026-11-29T14:00:00+00:00",
+          "source_url": "https://www.theverge.com",
+          "rank": 4,
+          "title_zh": "GTA VI 的 Instagram 克隆版虽然浪费时间，但值得你花时间",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Martha Stewart Addresses Unfortunate ‘Random S---s’ Typo on Instagram",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1JVeER0NGZIeHFvWmdxZllwaTZuSGFhRWR3Z1ZpRDBNTWswd0JNU3FDUWxULUluRXFvSHJZcngtRi1VLVNIbmcyTmFIWDhQRW5veUd6N2xWdzNwVkxfYlp4bjAweWtzT1hiRzdkVDJFODVCdXlHQmEtZUhTZlRKT3NFeDZ4bGhVNmQyWXNjTHVaWUp3b3Y2LVpid05hZw?oc=5",
+          "heat": "",
+          "publisher": "People.com",
+          "feed_time": "2026-11-28T17:51:00+00:00",
+          "source_url": "https://people.com",
+          "rank": 5,
+          "title_zh": "玛莎·斯图尔特 (Martha Stewart) 解决了 Instagram 上不幸的“Random S---s”拼写错误",
+          "translation_status": "machine"
+        }
+      ],
+      "collected_at": "2026-12-01T14:31:47.630896+00:00",
+      "kind": "reported_signals",
+      "region": "全球报道 · 英文优先",
+      "source_name": "英文媒体报道",
+      "source_url": "https://www.instagram.com/explore/",
+      "partial": false,
+      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
+      "empty_reason": ""
+    },
+    "facebook": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Community rallies for veteran’s funeral after Facebook post asking for pallbearers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXo0NWJhQzZfRTQ3TUR1TkdfT0FXRS1EbzdkdTFPdWNmenJ0bDJtRFprbFFDdVBfV3BMTzJmZUdXRWR3LWQ3UUIzSFVadmRNSXZSd0pzSU5nRXZpeGo5dU95RWxRMkotaFVzMDBYVzBoS29Sa1FaVEE3a0ltMWVNNDY3dEYtRnNMLTUtR195T3prWFdLeTFBaE83YWQyUQ?oc=5",
+          "heat": "",
+          "publisher": "The Independent",
+          "feed_time": "2026-11-30T22:22:00+00:00",
+          "source_url": "https://www.independent.co.uk",
+          "rank": 1,
+          "title_zh": "Facebook 发帖要求抬棺材后，社区集会参加退伍军人葬礼",
+          "translation_status": "machine"
+        },
+        {
+          "title": "Facebook scammer targets noticeboards with seemingly fake attack post",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOU00VXVwVkJfXzZuQnY1S3dNbnpUakdlNEtGMUx5dEk4S0RUckZvd1p4eE5LUGZkUVhvUlRvcmhfLVBlekZaaG5pZVJCMGFTaDZobHVCOU9rc2ZvRnNRNjVLbFE1N0dJUVVPcC1VaXRCV3BJUWkwWWN2Z1E0UDBldThPYWp5WGpwVGNXXy01RW8tb3NrZDBR?oc=5",
+          "heat": "",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_time": "2026-11-29T21:00:14+00:00",
+          "source_url": "https://www.abc.net.au",
+          "rank": 2,
+          "title_zh": "Facebook 诈骗者以看似虚假的攻击帖子为目标",
+          "translation_status": "machine"
+        }
+      ],
+      "collected_at": "2026-12-01T14:31:47.631098+00:00",
+      "kind": "reported_signals",
+      "region": "全球报道 · 英文优先",
+      "source_name": "英文媒体报道",
+      "source_url": "https://www.facebook.com/",
+      "partial": false,
+      "note": "近 72 小时订阅收录的英文平台动态，可能包含旧文重新收录；按订阅时间排序，不是官方热榜。",
+      "empty_reason": ""
+    },
+    "douyin": {
+      "status": "ok",
+      "collected_at": "2026-12-01T14:31:48.749476+00:00",
       "items": [
         {
           "rank": 1,
-          "title": "后会友期 法令纹女王",
-          "heat": 1611079,
-          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%20%E6%B3%95%E4%BB%A4%E7%BA%B9%E5%A5%B3%E7%8E%8B"
+          "title": "U17世界杯中国男足vs塞尔维亚",
+          "heat": 12132761,
+          "url": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%AD%E5%9B%BD%E7%94%B7%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
         },
         {
           "rank": 2,
-          "title": "一元人民币上的贵州女子已经66岁",
-          "heat": 913156,
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B2%E7%BB%8F66%E5%B2%81"
+          "title": "“中餐”申遗成功",
+          "heat": 11465571,
+          "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F"
         },
         {
           "rank": 3,
-          "title": "神舟二十三号返回全记录",
-          "heat": 740359,
-          "url": "https://s.weibo.com/weibo?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95"
+          "title": "发展智能经济新形态新趋势",
+          "heat": 11217401,
+          "url": "https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF"
         },
         {
           "rank": 4,
-          "title": "红果AI短剧已经进化到这种水平了",
-          "heat": 696707,
-          "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9CAI%E7%9F%AD%E5%89%A7%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E8%BF%99%E7%A7%8D%E6%B0%B4%E5%B9%B3%E4%BA%86"
+          "title": "亚冠北京国安0:1拉查武里",
+          "heat": 10969685,
+          "url": "https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890%3A1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C"
         },
         {
           "rank": 5,
-          "title": "飞学",
-          "heat": 590426,
-          "url": "https://s.weibo.com/weibo?q=%E9%A3%9E%E5%AD%A6"
+          "title": "金正恩抵达北京",
+          "heat": 10290708,
+          "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC"
         },
         {
           "rank": 6,
-          "title": "05后女大学生反向代购月入6万多",
-          "heat": 394429,
-          "url": "https://s.weibo.com/weibo?q=05%E5%90%8E%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8D%E5%90%91%E4%BB%A3%E8%B4%AD%E6%9C%88%E5%85%A56%E4%B8%87%E5%A4%9A"
+          "title": "让世界见识到中餐的厉害",
+          "heat": 10174450,
+          "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3"
         },
         {
           "rank": 7,
-          "title": "宋雨琦跑步摔了",
-          "heat": 391550,
-          "url": "https://s.weibo.com/weibo?q=%E5%AE%8B%E9%9B%A8%E7%90%A6%E8%B7%91%E6%AD%A5%E6%91%94%E4%BA%86"
+          "title": "2026年最后一个月来了",
+          "heat": 9090321,
+          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E4%B8%AA%E6%9C%88%E6%9D%A5%E4%BA%86"
         },
         {
           "rank": 8,
-          "title": "短剧演员自曝遭欠薪5个月",
-          "heat": 359124,
-          "url": "https://s.weibo.com/weibo?q=%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%87%AA%E6%9B%9D%E9%81%AD%E6%AC%A0%E8%96%AA5%E4%B8%AA%E6%9C%88"
+          "title": "浦项铁人2:1上海海港",
+          "heat": 9017518,
+          "url": "https://www.douyin.com/search/%E6%B5%A6%E9%A1%B9%E9%93%81%E4%BA%BA2%3A1%E4%B8%8A%E6%B5%B7%E6%B5%B7%E6%B8%AF"
         },
         {
           "rank": 9,
-          "title": "建议大家要多交低熵体朋友",
-          "heat": 258144,
-          "url": "https://s.weibo.com/weibo?q=%E5%BB%BA%E8%AE%AE%E5%A4%A7%E5%AE%B6%E8%A6%81%E5%A4%9A%E4%BA%A4%E4%BD%8E%E7%86%B5%E4%BD%93%E6%9C%8B%E5%8F%8B"
+          "title": "固体草莓奶茶挖着吃好上头",
+          "heat": 8952886,
+          "url": "https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4"
         },
         {
           "rank": 10,
-          "title": "诅咒孩子WiFi名事件双方已调解",
-          "heat": 256577,
-          "url": "https://s.weibo.com/weibo?q=%E8%AF%85%E5%92%92%E5%AD%A9%E5%AD%90WiFi%E5%90%8D%E4%BA%8B%E4%BB%B6%E5%8F%8C%E6%96%B9%E5%B7%B2%E8%B0%83%E8%A7%A3"
+          "title": "自制爆浆橘子脆皮捏捏",
+          "heat": 7982378,
+          "url": "https://www.douyin.com/search/%E8%87%AA%E5%88%B6%E7%88%86%E6%B5%86%E6%A9%98%E5%AD%90%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F"
         },
         {
           "rank": 11,
-          "title": "考编两年失败二十余次后上岸",
-          "heat": 250765,
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%BC%96%E4%B8%A4%E5%B9%B4%E5%A4%B1%E8%B4%A5%E4%BA%8C%E5%8D%81%E4%BD%99%E6%AC%A1%E5%90%8E%E4%B8%8A%E5%B2%B8"
+          "title": "上海地铁回应计次票无法激活",
+          "heat": 7921535,
+          "url": "https://www.douyin.com/search/%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E5%9B%9E%E5%BA%94%E8%AE%A1%E6%AC%A1%E7%A5%A8%E6%97%A0%E6%B3%95%E6%BF%80%E6%B4%BB"
         },
         {
           "rank": 12,
-          "title": "何洁收入言论与豪宅反差",
-          "heat": 243266,
-          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E6%B4%81%E6%94%B6%E5%85%A5%E8%A8%80%E8%AE%BA%E4%B8%8E%E8%B1%AA%E5%AE%85%E5%8F%8D%E5%B7%AE"
+          "title": "12月必跳的丁程鑫舞蹈挑战",
+          "heat": 7815036,
+          "url": "https://www.douyin.com/search/12%E6%9C%88%E5%BF%85%E8%B7%B3%E7%9A%84%E4%B8%81%E7%A8%8B%E9%91%AB%E8%88%9E%E8%B9%88%E6%8C%91%E6%88%98"
         },
         {
           "rank": 13,
-          "title": "曝杜海涛沈梦辰没办婚礼的原因",
-          "heat": 238257,
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%9D%9C%E6%B5%B7%E6%B6%9B%E6%B2%88%E6%A2%A6%E8%BE%B0%E6%B2%A1%E5%8A%9E%E5%A9%9A%E7%A4%BC%E7%9A%84%E5%8E%9F%E5%9B%A0"
+          "title": "十万狂花入梦来大结局",
+          "heat": 7793462,
+          "url": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80"
         },
         {
           "rank": 14,
-          "title": "张馨予说健身拿到大结果了",
-          "heat": 233619,
-          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%A6%A8%E4%BA%88%E8%AF%B4%E5%81%A5%E8%BA%AB%E6%8B%BF%E5%88%B0%E5%A4%A7%E7%BB%93%E6%9E%9C%E4%BA%86"
+          "title": "XLG官宣ZmjjKK加入",
+          "heat": 7764301,
+          "url": "https://www.douyin.com/search/XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5"
         },
         {
           "rank": 15,
-          "title": "四级没过05后女生做跨境月入6万",
-          "heat": 232861,
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E7%BA%A7%E6%B2%A1%E8%BF%8705%E5%90%8E%E5%A5%B3%E7%94%9F%E5%81%9A%E8%B7%A8%E5%A2%83%E6%9C%88%E5%85%A56%E4%B8%87"
+          "title": "火箭110:105战胜湖人",
+          "heat": 7747359,
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110%3A105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA"
         },
         {
           "rank": 16,
-          "title": "还珠格格当年真是好正常的剧情",
-          "heat": 232808,
-          "url": "https://s.weibo.com/weibo?q=%E8%BF%98%E7%8F%A0%E6%A0%BC%E6%A0%BC%E5%BD%93%E5%B9%B4%E7%9C%9F%E6%98%AF%E5%A5%BD%E6%AD%A3%E5%B8%B8%E7%9A%84%E5%89%A7%E6%83%85"
+          "title": "虞书欣云初令切换狠人主母人格",
+          "heat": 7743535,
+          "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E4%BA%91%E5%88%9D%E4%BB%A4%E5%88%87%E6%8D%A2%E7%8B%A0%E4%BA%BA%E4%B8%BB%E6%AF%8D%E4%BA%BA%E6%A0%BC"
         },
         {
           "rank": 17,
-          "title": "张凌赫新身份官宣",
-          "heat": 232524,
-          "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%96%B0%E8%BA%AB%E4%BB%BD%E5%AE%98%E5%AE%A3"
+          "title": "在日中国留学生将人推下站台致死",
+          "heat": 7742086,
+          "url": "https://www.douyin.com/search/%E5%9C%A8%E6%97%A5%E4%B8%AD%E5%9B%BD%E7%95%99%E5%AD%A6%E7%94%9F%E5%B0%86%E4%BA%BA%E6%8E%A8%E4%B8%8B%E7%AB%99%E5%8F%B0%E8%87%B4%E6%AD%BB"
         },
         {
           "rank": 18,
-          "title": "许飞表现引质疑",
-          "heat": 232338,
-          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E8%A1%A8%E7%8E%B0%E5%BC%95%E8%B4%A8%E7%96%91"
+          "title": "丁俊晖击败卡特进16强",
+          "heat": 7740093,
+          "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA"
         },
         {
           "rank": 19,
-          "title": "A股继续爆发大涨",
-          "heat": 232155,
-          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E7%BB%A7%E7%BB%AD%E7%88%86%E5%8F%91%E5%A4%A7%E6%B6%A8"
+          "title": "云初令定档",
+          "heat": 7732035,
+          "url": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3"
         },
         {
           "rank": 20,
-          "title": "珠海籍飞行员驾歼10C回家",
-          "heat": 231941,
-          "url": "https://s.weibo.com/weibo?q=%E7%8F%A0%E6%B5%B7%E7%B1%8D%E9%A3%9E%E8%A1%8C%E5%91%98%E9%A9%BE%E6%AD%BC10C%E5%9B%9E%E5%AE%B6"
+          "title": "雪化作泪滴",
+          "heat": 7728296,
+          "url": "https://www.douyin.com/search/%E9%9B%AA%E5%8C%96%E4%BD%9C%E6%B3%AA%E6%BB%B4"
         },
         {
           "rank": 21,
-          "title": "Gumayusi谈Zeus回归T1",
-          "heat": 231737,
-          "url": "https://s.weibo.com/weibo?q=Gumayusi%E8%B0%88Zeus%E5%9B%9E%E5%BD%92T1"
+          "title": "谁能召唤雷神之锤",
+          "heat": 7725892,
+          "url": "https://www.douyin.com/search/%E8%B0%81%E8%83%BD%E5%8F%AC%E5%94%A4%E9%9B%B7%E7%A5%9E%E4%B9%8B%E9%94%A4"
         },
         {
           "rank": 22,
-          "title": "上海 31度",
-          "heat": 231495,
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%2031%E5%BA%A6"
+          "title": "2026星光大赏首批阵容名单",
+          "heat": 7705101,
+          "url": "https://www.douyin.com/search/2026%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%90%8D%E5%8D%95"
         },
         {
           "rank": 23,
-          "title": "朋友四十岁存三四百万后不工作",
-          "heat": 231404,
-          "url": "https://s.weibo.com/weibo?q=%E6%9C%8B%E5%8F%8B%E5%9B%9B%E5%8D%81%E5%B2%81%E5%AD%98%E4%B8%89%E5%9B%9B%E7%99%BE%E4%B8%87%E5%90%8E%E4%B8%8D%E5%B7%A5%E4%BD%9C"
+          "title": "现发团贾冰版冷面教程点赞超千万",
+          "heat": 7699509,
+          "url": "https://www.douyin.com/search/%E7%8E%B0%E5%8F%91%E5%9B%A2%E8%B4%BE%E5%86%B0%E7%89%88%E5%86%B7%E9%9D%A2%E6%95%99%E7%A8%8B%E7%82%B9%E8%B5%9E%E8%B6%85%E5%8D%83%E4%B8%87"
         },
         {
           "rank": 24,
-          "title": "长期喝白开水与长期喝茶的身体差别",
-          "heat": 231274,
-          "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E6%9C%9F%E5%96%9D%E7%99%BD%E5%BC%80%E6%B0%B4%E4%B8%8E%E9%95%BF%E6%9C%9F%E5%96%9D%E8%8C%B6%E7%9A%84%E8%BA%AB%E4%BD%93%E5%B7%AE%E5%88%AB"
+          "title": "毛孩子版就这样暴力长开",
+          "heat": 7697303,
+          "url": "https://www.douyin.com/search/%E6%AF%9B%E5%AD%A9%E5%AD%90%E7%89%88%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80"
         },
         {
           "rank": 25,
-          "title": "我将每天背诵伊能静这段话",
-          "heat": 230944,
-          "url": "https://s.weibo.com/weibo?q=%E6%88%91%E5%B0%86%E6%AF%8F%E5%A4%A9%E8%83%8C%E8%AF%B5%E4%BC%8A%E8%83%BD%E9%9D%99%E8%BF%99%E6%AE%B5%E8%AF%9D"
+          "title": "这婚盲选出来还结不结",
+          "heat": 7687910,
+          "url": "https://www.douyin.com/search/%E8%BF%99%E5%A9%9A%E7%9B%B2%E9%80%89%E5%87%BA%E6%9D%A5%E8%BF%98%E7%BB%93%E4%B8%8D%E7%BB%93"
         },
         {
           "rank": 26,
-          "title": "两京十五日疑似道具错误",
-          "heat": 230851,
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E7%96%91%E4%BC%BC%E9%81%93%E5%85%B7%E9%94%99%E8%AF%AF"
+          "title": "天赐杯子默队战胜TCG",
+          "heat": 7686003,
+          "url": "https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG"
         },
         {
           "rank": 27,
-          "title": "段宜恩手写信宣布结婚",
-          "heat": 230546,
-          "url": "https://s.weibo.com/weibo?q=%E6%AE%B5%E5%AE%9C%E6%81%A9%E6%89%8B%E5%86%99%E4%BF%A1%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A"
+          "title": "准备给现发团上点才艺",
+          "heat": 7685164,
+          "url": "https://www.douyin.com/search/%E5%87%86%E5%A4%87%E7%BB%99%E7%8E%B0%E5%8F%91%E5%9B%A2%E4%B8%8A%E7%82%B9%E6%89%8D%E8%89%BA"
         },
         {
           "rank": 28,
-          "title": "血糖控制不好是因为对食物不够了解",
-          "heat": 230415,
-          "url": "https://s.weibo.com/weibo?q=%E8%A1%80%E7%B3%96%E6%8E%A7%E5%88%B6%E4%B8%8D%E5%A5%BD%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%AF%B9%E9%A3%9F%E7%89%A9%E4%B8%8D%E5%A4%9F%E4%BA%86%E8%A7%A3"
+          "title": "探访神舟23着陆场背后的故事",
+          "heat": 7683977,
+          "url": "https://www.douyin.com/search/%E6%8E%A2%E8%AE%BF%E7%A5%9E%E8%88%9F23%E7%9D%80%E9%99%86%E5%9C%BA%E8%83%8C%E5%90%8E%E7%9A%84%E6%95%85%E4%BA%8B"
         },
         {
           "rank": 29,
-          "title": "鲁豫把追星说透了",
-          "heat": 230313,
-          "url": "https://s.weibo.com/weibo?q=%E9%B2%81%E8%B1%AB%E6%8A%8A%E8%BF%BD%E6%98%9F%E8%AF%B4%E9%80%8F%E4%BA%86"
+          "title": "陀思妥耶夫斯基简直在写我",
+          "heat": 7679549,
+          "url": "https://www.douyin.com/search/%E9%99%80%E6%80%9D%E5%A6%A5%E8%80%B6%E5%A4%AB%E6%96%AF%E5%9F%BA%E7%AE%80%E7%9B%B4%E5%9C%A8%E5%86%99%E6%88%91"
         },
         {
           "rank": 30,
-          "title": "韩国100分状元作弊过程曝光",
-          "heat": 221138,
-          "url": "https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD100%E5%88%86%E7%8A%B6%E5%85%83%E4%BD%9C%E5%BC%8A%E8%BF%87%E7%A8%8B%E6%9B%9D%E5%85%89"
+          "title": "此刻的生活好多修罗场",
+          "heat": 7678186,
+          "url": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A5%BD%E5%A4%9A%E4%BF%AE%E7%BD%97%E5%9C%BA"
+        }
+      ],
+      "endpoint": "https://aweme-lq.snssdk.com/aweme/v1/hot/search/list/?aid=1128&version_code=880",
+      "upstream_time": null
+    },
+    "weibo": {
+      "status": "ok",
+      "collected_at": "2026-12-01T14:31:48.956484+00:00",
+      "items": [
+        {
+          "rank": 1,
+          "title": "转转就5090显卡回收道歉",
+          "heat": 1127611,
+          "url": "https://s.weibo.com/weibo?q=%E8%BD%AC%E8%BD%AC%E5%B0%B15090%E6%98%BE%E5%8D%A1%E5%9B%9E%E6%94%B6%E9%81%93%E6%AD%89"
+        },
+        {
+          "rank": 2,
+          "title": "U17国足vs塞尔维亚U17",
+          "heat": 829369,
+          "url": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17"
+        },
+        {
+          "rank": 3,
+          "title": "中国46项非遗位居世界第一",
+          "heat": 700235,
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD46%E9%A1%B9%E9%9D%9E%E9%81%97%E4%BD%8D%E5%B1%85%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80"
+        },
+        {
+          "rank": 4,
+          "title": "长相思曾连夜开会救杨紫梅林戏",
+          "heat": 672702,
+          "url": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F"
+        },
+        {
+          "rank": 5,
+          "title": "杉杉来了赶上好时候了",
+          "heat": 558178,
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%89%E6%9D%89%E6%9D%A5%E4%BA%86%E8%B5%B6%E4%B8%8A%E5%A5%BD%E6%97%B6%E5%80%99%E4%BA%86"
+        },
+        {
+          "rank": 6,
+          "title": "男子突发脑梗自救捡回一命",
+          "heat": 497308,
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E7%AA%81%E5%8F%91%E8%84%91%E6%A2%97%E8%87%AA%E6%95%91%E6%8D%A1%E5%9B%9E%E4%B8%80%E5%91%BD"
+        },
+        {
+          "rank": 7,
+          "title": "许飞厉娜做了完全相反的选择",
+          "heat": 488537,
+          "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%81%9A%E4%BA%86%E5%AE%8C%E5%85%A8%E7%9B%B8%E5%8F%8D%E7%9A%84%E9%80%89%E6%8B%A9"
+        },
+        {
+          "rank": 8,
+          "title": "星光大赏",
+          "heat": 482104,
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F"
+        },
+        {
+          "rank": 9,
+          "title": "婚礼前一天发现93年新娘是86年的",
+          "heat": 476782,
+          "url": "https://s.weibo.com/weibo?q=%E5%A9%9A%E7%A4%BC%E5%89%8D%E4%B8%80%E5%A4%A9%E5%8F%91%E7%8E%B093%E5%B9%B4%E6%96%B0%E5%A8%98%E6%98%AF86%E5%B9%B4%E7%9A%84"
+        },
+        {
+          "rank": 10,
+          "title": "金正恩首次对中国国事访问",
+          "heat": 470256,
+          "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%AD%A3%E6%81%A9%E9%A6%96%E6%AC%A1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9B%BD%E4%BA%8B%E8%AE%BF%E9%97%AE"
+        },
+        {
+          "rank": 11,
+          "title": "天霸青训",
+          "heat": 455009,
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%A9%E9%9C%B8%E9%9D%92%E8%AE%AD"
+        },
+        {
+          "rank": 12,
+          "title": "日本推人事件遇难者为19岁女大学生",
+          "heat": 446024,
+          "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E9%81%87%E9%9A%BE%E8%80%85%E4%B8%BA19%E5%B2%81%E5%A5%B3%E5%A4%A7%E5%AD%A6%E7%94%9F"
+        },
+        {
+          "rank": 13,
+          "title": "红果",
+          "heat": 436796,
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C"
+        },
+        {
+          "rank": 14,
+          "title": "厉娜广告文案被指内涵许飞",
+          "heat": 428977,
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%B9%BF%E5%91%8A%E6%96%87%E6%A1%88%E8%A2%AB%E6%8C%87%E5%86%85%E6%B6%B5%E8%AE%B8%E9%A3%9E"
+        },
+        {
+          "rank": 15,
+          "title": "于正破防",
+          "heat": 421744,
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%8E%E6%AD%A3%E7%A0%B4%E9%98%B2"
+        },
+        {
+          "rank": 16,
+          "title": "小鱼儿给胡可的祝福错发给沙溢",
+          "heat": 416402,
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E9%B1%BC%E5%84%BF%E7%BB%99%E8%83%A1%E5%8F%AF%E7%9A%84%E7%A5%9D%E7%A6%8F%E9%94%99%E5%8F%91%E7%BB%99%E6%B2%99%E6%BA%A2"
+        },
+        {
+          "rank": 17,
+          "title": "警方介入24岁女主播遭入室杀害",
+          "heat": 367648,
+          "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E4%BB%8B%E5%85%A524%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E9%81%AD%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3"
+        },
+        {
+          "rank": 18,
+          "title": "邝玲玲卡地亚",
+          "heat": 311538,
+          "url": "https://s.weibo.com/weibo?q=%E9%82%9D%E7%8E%B2%E7%8E%B2%E5%8D%A1%E5%9C%B0%E4%BA%9A"
+        },
+        {
+          "rank": 19,
+          "title": "腾讯被曝砍亏损业务买芯片",
+          "heat": 309095,
+          "url": "https://s.weibo.com/weibo?q=%E8%85%BE%E8%AE%AF%E8%A2%AB%E6%9B%9D%E7%A0%8D%E4%BA%8F%E6%8D%9F%E4%B8%9A%E5%8A%A1%E4%B9%B0%E8%8A%AF%E7%89%87"
+        },
+        {
+          "rank": 20,
+          "title": "多地学校周边禁售槟榔",
+          "heat": 304599,
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E5%9C%B0%E5%AD%A6%E6%A0%A1%E5%91%A8%E8%BE%B9%E7%A6%81%E5%94%AE%E6%A7%9F%E6%A6%94"
+        },
+        {
+          "rank": 21,
+          "title": "沙溢字体一股老人味",
+          "heat": 299890,
+          "url": "https://s.weibo.com/weibo?q=%E6%B2%99%E6%BA%A2%E5%AD%97%E4%BD%93%E4%B8%80%E8%82%A1%E8%80%81%E4%BA%BA%E5%91%B3"
+        },
+        {
+          "rank": 22,
+          "title": "原来皮肤好是可以养出来的",
+          "heat": 294819,
+          "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%9A%AE%E8%82%A4%E5%A5%BD%E6%98%AF%E5%8F%AF%E4%BB%A5%E5%85%BB%E5%87%BA%E6%9D%A5%E7%9A%84"
+        },
+        {
+          "rank": 23,
+          "title": "不会护肤的人天亮了",
+          "heat": 293396,
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8D%E4%BC%9A%E6%8A%A4%E8%82%A4%E7%9A%84%E4%BA%BA%E5%A4%A9%E4%BA%AE%E4%BA%86"
+        },
+        {
+          "rank": 24,
+          "title": "U17国足落后塞尔维亚",
+          "heat": 265411,
+          "url": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%E8%90%BD%E5%90%8E%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
+        },
+        {
+          "rank": 25,
+          "title": "商家回应狗试穿婴儿衣服后退货",
+          "heat": 247429,
+          "url": "https://s.weibo.com/weibo?q=%E5%95%86%E5%AE%B6%E5%9B%9E%E5%BA%94%E7%8B%97%E8%AF%95%E7%A9%BF%E5%A9%B4%E5%84%BF%E8%A1%A3%E6%9C%8D%E5%90%8E%E9%80%80%E8%B4%A7"
+        },
+        {
+          "rank": 26,
+          "title": "男子自测HIV隐瞒7年致脑部重症",
+          "heat": 234338,
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E8%87%AA%E6%B5%8BHIV%E9%9A%90%E7%9E%927%E5%B9%B4%E8%87%B4%E8%84%91%E9%83%A8%E9%87%8D%E7%97%87"
+        },
+        {
+          "rank": 27,
+          "title": "曝谭松韵张凌赫田曦薇星光大赏第一排",
+          "heat": 223112,
+          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%B0%AD%E6%9D%BE%E9%9F%B5%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%94%B0%E6%9B%A6%E8%96%87%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%AC%AC%E4%B8%80%E6%8E%92"
+        },
+        {
+          "rank": 28,
+          "title": "白鹿朝玉阶定妆现场清唱最美的太阳",
+          "heat": 195742,
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E6%9C%9D%E7%8E%89%E9%98%B6%E5%AE%9A%E5%A6%86%E7%8E%B0%E5%9C%BA%E6%B8%85%E5%94%B1%E6%9C%80%E7%BE%8E%E7%9A%84%E5%A4%AA%E9%98%B3"
+        },
+        {
+          "rank": 29,
+          "title": "李多海女儿出生了",
+          "heat": 194557,
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%8E%E5%A4%9A%E6%B5%B7%E5%A5%B3%E5%84%BF%E5%87%BA%E7%94%9F%E4%BA%86"
+        },
+        {
+          "rank": 30,
+          "title": "A股集体调整",
+          "heat": 180092,
+          "url": "https://s.weibo.com/weibo?q=A%E8%82%A1%E9%9B%86%E4%BD%93%E8%B0%83%E6%95%B4"
         }
       ],
       "endpoint": "https://weibo.com/ajax/side/hotSearch",
@@ -847,196 +1160,8 @@
       ],
       "endpoint": "https://60s.okbaike.com/v2/rednote",
       "upstream_time": null,
-      "checked_at": "2026-11-30T06:26:45.828240+00:00",
+      "checked_at": "2026-12-01T14:31:47.622483+00:00",
       "error": "HTTP Error 406: Not Acceptable; HTTP Error 500: Internal Server Error; HTTP Error 500: Internal Server Error"
-    },
-    "douyin": {
-      "status": "ok",
-      "collected_at": "2026-11-30T06:26:48.663617+00:00",
-      "items": [
-        {
-          "rank": 1,
-          "title": "金正恩将访华",
-          "heat": 11479814,
-          "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E"
-        },
-        {
-          "rank": 2,
-          "title": "中国男篮致歉",
-          "heat": 11209242,
-          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89"
-        },
-        {
-          "rank": 3,
-          "title": "神23载人飞行任务取得圆满成功",
-          "heat": 11169780,
-          "url": "https://www.douyin.com/search/%E7%A5%9E23%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%A1%8C%E4%BB%BB%E5%8A%A1%E5%8F%96%E5%BE%97%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F"
-        },
-        {
-          "rank": 4,
-          "title": "巴基斯坦航天员顺利出舱",
-          "heat": 11141496,
-          "url": "https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1"
-        },
-        {
-          "rank": 5,
-          "title": "神舟二十三号返回全记录",
-          "heat": 10549123,
-          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95"
-        },
-        {
-          "rank": 6,
-          "title": "桑托斯压哨上篮绝杀快船",
-          "heat": 10544900,
-          "url": "https://www.douyin.com/search/%E6%A1%91%E6%89%98%E6%96%AF%E5%8E%8B%E5%93%A8%E4%B8%8A%E7%AF%AE%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9"
-        },
-        {
-          "rank": 7,
-          "title": "大宋舞王丝滑摇",
-          "heat": 9367242,
-          "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%8B%E8%88%9E%E7%8E%8B%E4%B8%9D%E6%BB%91%E6%91%87"
-        },
-        {
-          "rank": 8,
-          "title": "贾冰冷面复刻",
-          "heat": 9358930,
-          "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E5%A4%8D%E5%88%BB"
-        },
-        {
-          "rank": 9,
-          "title": "向鹏黄友政确认加盟德甲联赛",
-          "heat": 9311591,
-          "url": "https://www.douyin.com/search/%E5%90%91%E9%B9%8F%E9%BB%84%E5%8F%8B%E6%94%BF%E7%A1%AE%E8%AE%A4%E5%8A%A0%E7%9B%9F%E5%BE%B7%E7%94%B2%E8%81%94%E8%B5%9B"
-        },
-        {
-          "rank": 10,
-          "title": "中国男篮加时不敌黎巴嫩",
-          "heat": 9287455,
-          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9"
-        },
-        {
-          "rank": 11,
-          "title": "阿森纳2:2曼城",
-          "heat": 9210350,
-          "url": "https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B32%3A2%E6%9B%BC%E5%9F%8E"
-        },
-        {
-          "rank": 12,
-          "title": "马刺大胜凯尔特人",
-          "heat": 9208702,
-          "url": "https://www.douyin.com/search/%E9%A9%AC%E5%88%BA%E5%A4%A7%E8%83%9C%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA"
-        },
-        {
-          "rank": 13,
-          "title": "谣言扰人心 正道定前程",
-          "heat": 9093914,
-          "url": "https://www.douyin.com/search/%E8%B0%A3%E8%A8%80%E6%89%B0%E4%BA%BA%E5%BF%83%20%E6%AD%A3%E9%81%93%E5%AE%9A%E5%89%8D%E7%A8%8B"
-        },
-        {
-          "rank": 14,
-          "title": "简约的秋冬韩系松弛风look",
-          "heat": 9056529,
-          "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook"
-        },
-        {
-          "rank": 15,
-          "title": "神舟二十三号返回任务圆满成功",
-          "heat": 8489758,
-          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F"
-        },
-        {
-          "rank": 16,
-          "title": "王楚钦孙颖莎2:1胜印度组合",
-          "heat": 8306639,
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2%3A1%E8%83%9C%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88"
-        },
-        {
-          "rank": 17,
-          "title": "航天员张志远顺利出舱",
-          "heat": 8284916,
-          "url": "https://www.douyin.com/search/%E8%88%AA%E5%A4%A9%E5%91%98%E5%BC%A0%E5%BF%97%E8%BF%9C%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1"
-        },
-        {
-          "rank": 18,
-          "title": "潮汕的年味儿已进入倒计时",
-          "heat": 8180913,
-          "url": "https://www.douyin.com/search/%E6%BD%AE%E6%B1%95%E7%9A%84%E5%B9%B4%E5%91%B3%E5%84%BF%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%80%92%E8%AE%A1%E6%97%B6"
-        },
-        {
-          "rank": 19,
-          "title": "摄影师拍到神舟返回绝美画面",
-          "heat": 7850166,
-          "url": "https://www.douyin.com/search/%E6%91%84%E5%BD%B1%E5%B8%88%E6%8B%8D%E5%88%B0%E7%A5%9E%E8%88%9F%E8%BF%94%E5%9B%9E%E7%BB%9D%E7%BE%8E%E7%94%BB%E9%9D%A2"
-        },
-        {
-          "rank": 20,
-          "title": "LVG新加坡Major出局",
-          "heat": 7829799,
-          "url": "https://www.douyin.com/search/LVG%E6%96%B0%E5%8A%A0%E5%9D%A1Major%E5%87%BA%E5%B1%80"
-        },
-        {
-          "rank": 21,
-          "title": "冬日户外穿搭日记",
-          "heat": 7812551,
-          "url": "https://www.douyin.com/search/%E5%86%AC%E6%97%A5%E6%88%B7%E5%A4%96%E7%A9%BF%E6%90%AD%E6%97%A5%E8%AE%B0"
-        },
-        {
-          "rank": 22,
-          "title": "秋冬基础款搭配公式",
-          "heat": 7776769,
-          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%90%AD%E9%85%8D%E5%85%AC%E5%BC%8F"
-        },
-        {
-          "rank": 23,
-          "title": "感受都市御姐风穿搭",
-          "heat": 7775749,
-          "url": "https://www.douyin.com/search/%E6%84%9F%E5%8F%97%E9%83%BD%E5%B8%82%E5%BE%A1%E5%A7%90%E9%A3%8E%E7%A9%BF%E6%90%AD"
-        },
-        {
-          "rank": 24,
-          "title": "十秒搞定妈生卧蚕画法",
-          "heat": 7771549,
-          "url": "https://www.douyin.com/search/%E5%8D%81%E7%A7%92%E6%90%9E%E5%AE%9A%E5%A6%88%E7%94%9F%E5%8D%A7%E8%9A%95%E7%94%BB%E6%B3%95"
-        },
-        {
-          "rank": 25,
-          "title": "上天安排的最大嘛",
-          "heat": 7767549,
-          "url": "https://www.douyin.com/search/%E4%B8%8A%E5%A4%A9%E5%AE%89%E6%8E%92%E7%9A%84%E6%9C%80%E5%A4%A7%E5%98%9B"
-        },
-        {
-          "rank": 26,
-          "title": "火星大力拳出击",
-          "heat": 7761200,
-          "url": "https://www.douyin.com/search/%E7%81%AB%E6%98%9F%E5%A4%A7%E5%8A%9B%E6%8B%B3%E5%87%BA%E5%87%BB"
-        },
-        {
-          "rank": 27,
-          "title": "沈星回灵辉之王新日卡PV",
-          "heat": 7757351,
-          "url": "https://www.douyin.com/search/%E6%B2%88%E6%98%9F%E5%9B%9E%E7%81%B5%E8%BE%89%E4%B9%8B%E7%8E%8B%E6%96%B0%E6%97%A5%E5%8D%A1PV"
-        },
-        {
-          "rank": 28,
-          "title": "能告诉我这凳子放这合适吗",
-          "heat": 7741127,
-          "url": "https://www.douyin.com/search/%E8%83%BD%E5%91%8A%E8%AF%89%E6%88%91%E8%BF%99%E5%87%B3%E5%AD%90%E6%94%BE%E8%BF%99%E5%90%88%E9%80%82%E5%90%97"
-        },
-        {
-          "rank": 29,
-          "title": "本萌宠神图有了",
-          "heat": 7735222,
-          "url": "https://www.douyin.com/search/%E6%9C%AC%E8%90%8C%E5%AE%A0%E7%A5%9E%E5%9B%BE%E6%9C%89%E4%BA%86"
-        },
-        {
-          "rank": 30,
-          "title": "即将迎来2026年盛大退场",
-          "heat": 7729231,
-          "url": "https://www.douyin.com/search/%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A52026%E5%B9%B4%E7%9B%9B%E5%A4%A7%E9%80%80%E5%9C%BA"
-        }
-      ],
-      "endpoint": "https://aweme-lq.snssdk.com/aweme/v1/hot/search/list/?aid=1128&version_code=880",
-      "upstream_time": null
     }
   }
 }
