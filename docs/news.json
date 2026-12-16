@@ -1,7 +1,67 @@
 {
-  "checked_at": "2026-12-15T18:30:53.056122+00:00",
+  "checked_at": "2026-12-16T11:06:58.078514+00:00",
   "feeds_ok": 4,
   "items": [
+    {
+      "id": "auto-495414c71fcaf3f6aef9",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.16",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "The 60 best brand marketing campaigns of 2026",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T09:44:59+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXpJQlhrMDROb1Z0NFFILVZpUzhXcUd1LWpibDBLclozR3gtNndCMGpGbXNlQXlWSlUtVzRaT0p2TkFOcUFzX2Vha01NTFQyZFhRLUhNTzRJazZGLVlrTVVxUFZvY0ZWbE0xZks4eTV4eVYwSjBndmo5VVpTZmhXckR3?oc=5",
+      "publisher": "Famous Campaigns"
+    },
+    {
+      "id": "auto-758a6fe96f85d4effec8",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.16",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "OpenAI's Skydive: Could AI agents take over marketing campaign execution?",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T02:50:02+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnBnMTEwdUNQM2wtZGJmMEZnTVoyNzNucTFFQ01FS2NoalpsaFdwN0JlMnlMc2ZUMVRaQktoVVYzSnpxYm5ZY0xzdnFha0hoQ2wzN1BBNTBpRlhKVTJqNlpmN3NuTGhCcloxSkFZeE00cTk0NDdoVEx1WTIzbWR6aWx6M3MwQ3BLOWZZVDFlZ2pWTm1qSm5vc1M2LTZHTzFEQVhXT3gxY2s2SmQ3SUx5SXJCeEs2XzJMaVZhZkpubVJyTFXSAcgBQVVfeXFMUFczeHhOLXZ6YXdGdDh1eVp5YlZRUGY0YmN5MHVaeXo5bUZkS1VuNkJSLXpabXF5QXdyQTFka0tfUVdFWnV5OTl3R1FtdVRnVUpjaG53eWd6VE00d3I0T0tLTi1USGtnYjJtQ3V1cVZxYmVISUczaEFWYXFldktjNGE3VVZlMVh0WnNhWFB1SmhfbGZ1YUUyRVNJbENCVVFPd2RBRE9lMEswNFlrY0ExVXlxd1VFY3E1RVNZUFVrNjRHRmJXT3JQZnQ?oc=5",
+      "publisher": "Storyboard18"
+    },
+    {
+      "id": "auto-160452a18e4899137f16",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.16",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "北京环球度假区与百事核心食品品牌达成战略合作",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T02:34:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oc0x3ZHJmSXdHUGZNS1BzOWVtb1ZFZ2NpeERhejNDR1hnaHZuSWpUc1BNcmxfajhIc3BDN0tpOGZvdElCdlpVa1hxelg?oc=5",
+      "publisher": "中国旅游网"
+    },
+    {
+      "id": "auto-9ecde05525b40015b62e",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.16",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "喜茶 × SKULLPANDA 慵懒过冬",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T02:30:31+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84ZWFPcWdfX3dTd3hZWDREb013TEZpOVgtRVM3OE94bk9ldjhxVTVZZmpWNUo1TTFPelFISFhIUmVTREwwMjhjbnAyU2VuZw?oc=5",
+      "publisher": "SocialBeta"
+    },
     {
       "id": "auto-d95e1a5fcf866d50c1b4",
       "kind": "hot",
@@ -13,9 +73,24 @@
       "title": "Netflix Taps Kieran Culkin for “Unhinged” Holiday Marketing Campaign",
       "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
       "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-15T18:00:00+00:00",
+      "published_at": "2026-12-15T18:00:16+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWpGdHNHQ2N1X1U1NFFUcTVxbkZNbndsUXhHb2FXU1FiZE5CcFk4Y0NHeVJrcnJYTVNrYWFrVVQ3R2pKX3BhRWhzVEdoMlB5Wk50U2xYNDJRZk1Pb1lid2UySGlvLXE0RklWTFFKZlYwRDVDZEJTZE1rNkh1RFBXajJidlV1dmVnT2pjSnB4ZGR0WXIwWDFvcDNQQlFpbWFyV0dSdFpiejlkSXIyR0FnS0lpaw?oc=5",
       "publisher": "The Hollywood Reporter"
+    },
+    {
+      "id": "auto-b53a461e9831fde345d7",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.15",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "Neverland and Center Parcs launch ‘Up’, a New Initiative Helping Children Experience the Power of Nature",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-15T16:52:08+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTF9GNHkwaXVEeGpPaDBDRzYxZnlGUF9Hb0NsbEFZUktGOVhDTXJDNkV6RGdvVThCTUs0RnJ5Ri1GTkdOVWd1SDVDbkptVlpPRGVLb0RubXprZ2xHVU54YzZGU0lqU2RHR21ONzVDQUhkdUU4Zmg5Yi1yQXViZ19ZTC02cHJGbVM1WERaR3FTVW82RVE5d1oyRGdReDVFTVlPX2tkdS10QmRCUDZIUEZHckdMRFlMbHNiZ0ZwWThueTdNQQ?oc=5",
+      "publisher": "Roastbrief US"
     },
     {
       "id": "auto-075e08fe4a6e6bb7a24c",
@@ -48,21 +123,6 @@
       "publisher": "Net Influencer"
     },
     {
-      "id": "auto-f78c1b53582bf926661d",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.15",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "喜茶再度携手泡泡玛特 推出SKULLPANDA首个全球茶饮联名活动",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-15T10:01:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWhIWUhJYUxTQ2UtenkxMWwyUGNiT2dxRTNuelJNMmpTOGVoN29iQjNBTHBjbjBPTlpYa1dmTmdIeXdRcWFDWjQxSV90V1daWmJDcGh0SXB2cHNxaVpkb1JfNlJocXBTRWN6Y3dEN3Y5M1paUlBZRU1DaDJaSGlvTUc4cUNleG44?oc=5",
-      "publisher": "Sohu"
-    },
-    {
       "id": "auto-1062842fd33e9945f7f4",
       "kind": "hot",
       "tag": "品牌运营",
@@ -76,6 +136,21 @@
       "published_at": "2026-12-15T09:52:56+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTjVoQ0s1Q1ZOdEl0QnNGWXZ1RmZMRm9UQWtHb1ZfYmoxSlk3aUhxa3FjcUJIWnhLbDVLUzBFX1BzaUpoSm1zZVktbHJKUzYwakx1b2dnZkdvVWNLQXhXWnl0d3R4MUFiZmktV05rX081dEFhRHllU2RXNlUzb1MtQXhvMGNLdWpaR1d6Y2M5WEpZdks5MGY5cHRuNWE5SlRZenR0X0F6M3VtQXYzZkV5MjBVemdlalF6TEE?oc=5",
       "publisher": "MediaPost"
+    },
+    {
+      "id": "auto-f78c1b53582bf926661d",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.15",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "喜茶再度携手泡泡玛特 推出SKULLPANDA首个全球茶饮联名活动",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-15T09:48:53+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTHVYOFltUUZBQm5IaVBPRmlmVUZvQlA4VWhlN00tN1UzdFV3R2tQdzI1V1ZPeHBoMnNzR3kwM3BYUXgzbDl5OXJBemM5d2ZYNGhjNURCcW00NVU1NV9Zc3ZyVQ?oc=5",
+      "publisher": "红餐网"
     },
     {
       "id": "auto-9fae89213b387fe03b8b",
@@ -106,6 +181,21 @@
       "published_at": "2026-12-15T04:44:00+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QSEtmZWt3RzFzZ0ZWVFRWTTl4d0I3THBPX0REMEVndEVDQkxoQ0VWUjUwRkxpaFFfWEgxNW82VFpkQW9JSjFVTFlEcw?oc=5",
       "publisher": "手机新浪网"
+    },
+    {
+      "id": "auto-e58f2a69b9a4bf7cca45",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.15",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "国泰海通证券：IP联名持续活跃 线下场景加速拓展",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-15T03:44:15+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmdDTWhPdEpTY2FSMWJwbW5zdm1hbmp2R1kzeTktTzlHTjlnOFFTT2NxVjVQRF9mSGZkSC13M0xYZ2VCMUxaaWpVNFJPNktHYlhXM0RkbFdzUEZyZ3hFT2VnSnZHemN6VVVBVnhKNDk1QnMwM2pZQlpkQ2dUVFFEWW42VWw4VkRrWTZ5VjNkQVNMYVRhb3BUX0hFRGhnMWUwWkZZYlpnTEcwRTlZaGVYVm9wM21QWUVpemkxb0RMd3g5dVo3TXpfTkVn?oc=5",
+      "publisher": "Moomoo"
     },
     {
       "id": "auto-1e298d2f084630684b85",
@@ -166,21 +256,6 @@
       "published_at": "2026-12-15T01:07:36+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sZFU4Z29iMEJfOHJLZEpTcXhPaktaOExDVWwtVDZLSkZJeUtaSk5tNHlzcGlCUzh6dFBudFcybXpENXJ2a3F0VzNMaGU1cXBNSVMwVGFRTW90dy1PSWN1MWZpZlhfS3o2?oc=5",
       "publisher": "南粤清风网"
-    },
-    {
-      "id": "auto-495414c71fcaf3f6aef9",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "全球",
-      "date": "2026.12.15",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "The 60 best brand marketing campaigns of 2026",
-      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-15T00:05:20+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXpJQlhrMDROb1Z0NFFILVZpUzhXcUd1LWpibDBLclozR3gtNndCMGpGbXNlQXlWSlUtVzRaT0p2TkFOcUFzX2Vha01NTFQyZFhRLUhNTzRJazZGLVlrTVVxUFZvY0ZWbE0xZks4eTV4eVYwSjBndmo5VVpTZmhXckR3?oc=5",
-      "publisher": "Famous Campaigns"
     },
     {
       "id": "auto-d07cd3c2d7e036e9b919",
@@ -423,6 +498,21 @@
       "publisher": "Business of Apps"
     },
     {
+      "id": "auto-91190f92efc42f7a2e45",
+      "kind": "hot",
+      "tag": "内容运营",
+      "region": "全球",
+      "date": "2026.12.12",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "How To Attract Customers to Your Online Store in 2027",
+      "body": "每日资讯 · 全球平台动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUN1UVFVV1hZekhxdURxV3JxYW9BUWpmSS03dE9IYlk4cXVVZ2NUMVQzOXQ1aUtvemxZN1I0SzV3UEpPeF9BZTR3eUhXTDg1VDdrRHV6NktuVzV6amRhRnhwLXh1TXBaaEJFM3V4TV9IazZOSlRZUUxtTzQ4VlMyZThaUXpIaURIeU9naUlTSWpaNUp3bFo3T1REMXJxUQ?oc=5",
+      "publisher": "Shopify"
+    },
+    {
       "id": "auto-64945a3734415c4a91c5",
       "kind": "hot",
       "tag": "电商运营",
@@ -436,6 +526,21 @@
       "published_at": "2026-12-12T05:35:00+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6YTFmLVdKS3h2REJRZ29wRnBxNU5Ud0Q1TGRPUzVjVW1vZ0doWG5sU1kxbV90NnRkVDNUZmswRTQzVWtrS1U2RVdEb3ZhMGZESzVaX3JpaDN5YW1IVzhMdmtnY2E0Q3FJMVBF?oc=5",
       "publisher": "中国新闻网"
+    },
+    {
+      "id": "auto-f11ba2b3ace8f2b16375",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.12",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "瑞幸们流水式合作，IP联名进入“大通胀时代”？",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-12T02:00:59+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51WEt0eS14R19IV0pDT00tUTR4THBrVmpsdlpuaV9TQXhyOHhEc0ZfelRsTTByQmV2SHI4bW1CWVZNaW5FVDYyNnQzakpJWUxEcDlHQQ?oc=5",
+      "publisher": "CBNData-第一财经商业数据中心"
     },
     {
       "id": "auto-19a000df2df061e9e538",
@@ -601,6 +706,21 @@
       "published_at": "2026-12-11T01:36:14+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81YjhBSjF3MHBVMzM0N0l3X2VReWs4ZVJuR0VHZEJQMHBQQkQzUmdBaTVsQlpwU0xWOEJiTHhpSXJqbkdGWGFsR3FEamt3OFlFS3daZHlaeC1GY1lqRFBRZVp0cTk?oc=5",
       "publisher": "证券之星"
+    },
+    {
+      "id": "auto-28c6412544e5e2206fbe",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.10",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "从奶茶到潮玩，音乐IP进入年轻人的购物车",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-10T18:51:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1IT1FtUlFTbnVfMnl6dTcwdmFVNWJ1b2dPX282cndVNkQzcWQxRWNpbmhWSnlHWDBldjBzVG9UbEFzRkFpRlZaZlJXM09pZw?oc=5",
+      "publisher": "36Kr"
     },
     {
       "id": "auto-a889de432f30593225c3",
@@ -901,21 +1021,6 @@
       "published_at": "2026-12-09T21:49:54+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlA0YklIODc0TFlOZXZVeXp4akNmVjAtUmRwRjZZUnlac0hEUjJrb1lOVmh6QmJzTnJveVA2UFlZRUNackpnekZDa2IwZklCMXNYOTVaRUtzZTVTeGtkV3FhTkhwTFFTODBULWVXd0FiVm9HdkFrUG1rRFYtdk13Zkg4Q3hITjVGZml4aW1pVXR3cUhuVlNhWG0yQ2V4dXE1a3VCN1NGUVhVRmFlTWNZYnJCdF9wNmpwLUd4dDF3?oc=5",
       "publisher": "MediaPost"
-    },
-    {
-      "id": "auto-f11ba2b3ace8f2b16375",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.09",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "瑞幸们流水式合作，IP联名进入“大通胀时代”？",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-09T19:52:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTanBvc3BESC01QmxSV3VadG1pemltc2xHbkFtTnl4QktYaDNyeGpVZEphanJWVWlwbVJybmtFVVNrVUp3Zy03MW42QXkyZw?oc=5",
-      "publisher": "36Kr"
     },
     {
       "id": "auto-3e87c8cdd2b2303178c8",
@@ -1696,111 +1801,6 @@
       "published_at": "2026-12-06T08:16:00+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1Z6RU02OVhWRUNrM24wemtyMGxoNHVRRWlpUDgyZDRKZVM2UmNHXzdCN1VLN0p3UjZxeEI4RFppR2xWbU1pZWZNbVpKd0dKMFpxTzhya2ZJUEg3YllxLUFqZmVOdFZlR0lMU2N5NG1kbUNoNUxzQWhwUmk1YjJxYWFLVVZvOFBPWi04b2FmYw?oc=5",
       "publisher": "21财经"
-    },
-    {
-      "id": "auto-2786b981d449a74999f8",
-      "kind": "hot",
-      "tag": "电商运营",
-      "region": "中国",
-      "date": "2026.12.06",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "跨境电商周报：TikTok Shop明年登陆澳洲；Shopify黑五网一GMV同比增24%",
-      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T08:11:59+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82MThJYzlNRmxhdktoLVhCX2tpUEVEWl9xVTJyYkpmTmRfeVhzN0VhdDhiX1Q2a1p2TUh6Ukd0THRqYXJlT2E1SXpfZDdSQ1hjOTNWUDlR?oc=5",
-      "publisher": "亿邦动力"
-    },
-    {
-      "id": "auto-73cd16bae57edac2eb84",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.06",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "➕杨先生糕点 ➕Mooekiss 苹果妹商务来到8个！ #赵露思[超话]##告别信# ​",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T04:04:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jTUJiSFZaUnZLbHo2dk1LN2hWTWZzRGNkMmZNbTl5VTR4VmNnOXV5dmZLWENSbnB0eWp5YkU1bDItc005NUNJbXJlWTNTa0xHY3lyOUVTU1FCcGowbU8zclEzTQ?oc=5",
-      "publisher": "新浪网"
-    },
-    {
-      "id": "auto-586a37cfa46ca0e68a8d",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.05",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "这位“财神爷”源自广州海珠，它携手广州设计周启幕城市好运文化周",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-05T16:36:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3pMdWh0N0k1WHFGWmk5MzJVQU1DYW9ZN0RzY2FMZDAzcVFZUUQxbmRKamZaZW5XT3lVZWtTVTNleFF4WXpUNE1hTURYSXRFSWRSUzFfZTM4ZW9QZ040Z054WmY3TmRTMjZyY2c5NTFEUzNjNWFaVnE3WTItcjkwY1NGc0d0a3VkT0pNQw?oc=5",
-      "publisher": "Sohu"
-    },
-    {
-      "id": "auto-e24baefbbf98cc0fdd98",
-      "kind": "hot",
-      "tag": "电商运营",
-      "region": "中国",
-      "date": "2026.12.05",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "「新生态 · 新范式」主动式营销，开启鸿蒙商业化增长新局",
-      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-05T08:00:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3MkFmNjZsMVhDNWZoUkpfZ2I4MU04THRiNGNrOHJlV2ZuZG94aTNKQ2lYenViQ2VNZVJBZVphRjZXdlBkcTRuWHVTb1VTOHB4UjJsdDNBZ0s?oc=5",
-      "publisher": "Jiemian.com"
-    },
-    {
-      "id": "auto-21510f9ceffa54fca684",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "全球",
-      "date": "2026.12.05",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "Marketing Channels: 17 Effective Types for 2026",
-      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-05T08:00:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxWkVyZkd2WTkyVm5jWnNxUVZRUE81eDJ3aXJ5eW1yQklfcmZfekdqVU55Q2tCN2VEcHNmeFN3SzV5cEpJU2x0cWEwX0lfU1FjbVpqRmk3NE8tZko5bkVsSGtnWQ?oc=5",
-      "publisher": "Shopify"
-    },
-    {
-      "id": "auto-2f2c666d51fdc56fb778",
-      "kind": "hot",
-      "tag": "电商运营",
-      "region": "中国",
-      "date": "2026.12.05",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "借势AI数字新势能激活吉林省优质农产品新赛道-中国吉林网",
-      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-05T03:08:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTZmVVWUUwaktlRG1NZTd3eHRPYk9kYWJtRmhfTERGNUVlbFdEVS1YRlBJMGJHQTJBY1EtV1NlanNmZnlZTV9rT2FtOF80Qmt2dVFfd1N5bkhPV2hZbHppeUdOTHlCQQ?oc=5",
-      "publisher": "第一新闻"
-    },
-    {
-      "id": "auto-edf0ae568835879bcad3",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "全球",
-      "date": "2026.12.04",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "Cactus Launches Sports and Entertainment Marketing Practice Connecting Sponsorship Strategy and Creative",
-      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-04T18:39:16+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbEJkRGhSdmNyYWJLN09yR1pCM0RNcFd5UWVXeWFienhxUzRUcHp0Q1I1czRLNmxkM1Ytek9fZGE1YklYanRFQjJRNjdTUUNhblBhM1NLNkltcE1OV29WOUlYamZpMTRxUzRwUGlhZFZWdGlRRXFmQ05XRVNVN1ZxNVYybVhlLXFMbU1TNHVPdDZLek8tUEJ4d185S3RGNndhUDVKTG9JTGRYMU1jaEJLQ0kzY2ZibWNfbHNjNTZpNDdLZTFCc2c?oc=5",
-      "publisher": "Roastbrief US"
     }
   ]
 }
