@@ -1,7 +1,52 @@
 {
-  "checked_at": "2026-12-16T11:06:58.078514+00:00",
+  "checked_at": "2026-12-17T04:47:39.828752+00:00",
   "feeds_ok": 4,
   "items": [
+    {
+      "id": "auto-52472f9a957e50d5e00b",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.16",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "Dec 16th, 2026 Marketing Brew Issue",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T19:11:51+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tOU1PbVlZc3dtSWJjbmJvUjdwM1F3ZHpvRnh0Qm9HZU02ZmpaZUVpdzlLaFJSNUdsS0JiM3hWRWRtcjBwbUhQV2wtY0l2ZEM1Ui1lclRRYkVxSHJkY1AxSQ?oc=5",
+      "publisher": "Marketing Brew"
+    },
+    {
+      "id": "auto-767946cb6c4906609ecb",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.16",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "Pre-Marketing: When to Stop Teasing and Start Delivering",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T12:04:44+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS1RMVi1KaDI5LXg0TmFjeTVETlQ5QjdrNERDTDAtQUdfTFpSc04xWE1tdUg4MTFsaGJiRWFaWUNjbU9rQ0xJdjRqTGpHTWJ6YktJY3l6OFVrb2dQamtfaGFONWRKNkpCSUlRVl8zeVFlejc5SFRqUlBMSVBibmNOR0Z5dE9fbmYyZEZWRV9nNVBHN0hnNEtNX1l0dnJhYzljb3owOVgtOWtaRlBM?oc=5",
+      "publisher": "Fibre2Fashion"
+    },
+    {
+      "id": "auto-1f9ad56f3b3beb7e1aa2",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.16",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "跨越千里蓉湾“携手” 共绘智媒文创新图景——“2026成都传媒集团成都传媒产业集团产业生态合作对接会”亮相大湾区",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-16T10:20:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WFVGalRjN3BmRFpjbFIzUDB0OWY3Yzh1ZUpCZm1kOUtibmxYLWh0NHpHN2s2VWhzMGQwRVdpVU9SaGx2S1p4Y1g1dno4c0tKMXQxUmpzQ3dudkptYk1tUllzRUtvUQ?oc=5",
+      "publisher": "每日经济新闻"
+    },
     {
       "id": "auto-495414c71fcaf3f6aef9",
       "kind": "hot",
@@ -123,6 +168,21 @@
       "publisher": "Net Influencer"
     },
     {
+      "id": "auto-b0e03f2fb865a0235f32",
+      "kind": "hot",
+      "tag": "电商运营",
+      "region": "中国",
+      "date": "2026.12.15",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "跳出阿坝看阿坝，站位全局谋阿坝，5年发展蓝图已绘就｜五年奋进新阿坝",
+      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-15T10:58:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14dFdhS1NCM0JoX0c4dVQ2S1F2VzY1VmdzSVZGMEVYUmlGaFJMTkpEXzNJNjVQa2RYYW91b3B1ajViN05PdVBzcWtaWE8yUQ?oc=5",
+      "publisher": "川观新闻"
+    },
+    {
       "id": "auto-1062842fd33e9945f7f4",
       "kind": "hot",
       "tag": "品牌运营",
@@ -224,8 +284,8 @@
       "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
       "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
       "published_at": "2026-12-15T02:59:28+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rZzJ3bWlPUFRPREpuSnlWSTI3OGV4a1dybkRualhpQU1qSHJXc3dwRExDUzJ5WkpnY1MyRTBDZ1hRUkM2WlQ1SDFqUlVQVy1od19BSVRB?oc=5",
-      "publisher": "Sohu"
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45M2taQ2RHUktLc3BtalktYlJJcmxWM21LT08yTkMzTEpST2Fsd3RYa1BCS2lUMXRPQThuNUphQWRUUEhMN3JwTmZtVmJVd0RlYmRHelpPVU02dXYtbmpvRFhLTFUxVThwdnR0azh5RVNnS1Z0RUJLRGt2VXk?oc=5",
+      "publisher": "中国日报网"
     },
     {
       "id": "auto-6a88784e9d2e8d62d56f",
@@ -286,6 +346,21 @@
       "published_at": "2026-12-14T08:54:38+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOEJkcU9hZWpaN2FhR2VTcHhVTG9NOFdKTVRvWGhxTFFBZUNuZDFpbHVacGxxSFhOYnhtRmFtaHRUTFRabGsxbjVOU0sxZDAzclNPM2JHdDd1NEdORmc?oc=5",
       "publisher": "中华网"
+    },
+    {
+      "id": "auto-5d867061674bccc71868",
+      "kind": "hot",
+      "tag": "电商运营",
+      "region": "中国",
+      "date": "2026.12.14",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "“数商聚齐鲁·好品行天下” 杭州市头部电商平台（机构）山东行活动成功举办- 财经",
+      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-14T08:17:42+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43dS0xTGNlVVBMZVhuTndaQW1NYmdWNE5QQlNLRG05enI3bHNNRXFKZDFkMkluZXpfSnBDT21zM25rdW11OEUtc3FsYUhSSEd4ZGlDZVpVRVhlU3ZsQmVCSDJGSFZCdw?oc=5",
+      "publisher": "济南新闻"
     },
     {
       "id": "auto-fc253c04e70dd8a31202",
@@ -438,6 +513,21 @@
       "publisher": "yespress.io"
     },
     {
+      "id": "auto-12daa2691184d020dd68",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "全球",
+      "date": "2026.12.12",
+      "art": "meta",
+      "word": "DAILY SIGNAL",
+      "title": "Greatest Digital PR Campaigns: 25 Examples, 4 Eras",
+      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-12T18:12:34+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iNE5mVXlJM0d3NzJwTHU1dmlmdzJ0SXYxTklGMXc4alZwTzRwaXhNbTJhbWRfT2Q2anhxbkRkajR4cTBmM1V2QllRdC1SQzdHSG1qN2s0QlZTa3FLZVlpU0xxRHAwQQ?oc=5",
+      "publisher": "Everything-PR"
+    },
+    {
       "id": "auto-beaff16a584ff9ca1640",
       "kind": "hot",
       "tag": "品牌运营",
@@ -511,6 +601,21 @@
       "published_at": "2026-12-12T08:00:00+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYUN1UVFVV1hZekhxdURxV3JxYW9BUWpmSS03dE9IYlk4cXVVZ2NUMVQzOXQ1aUtvemxZN1I0SzV3UEpPeF9BZTR3eUhXTDg1VDdrRHV6NktuVzV6amRhRnhwLXh1TXBaaEJFM3V4TV9IazZOSlRZUUxtTzQ4VlMyZThaUXpIaURIeU9naUlTSWpaNUp3bFo3T1REMXJxUQ?oc=5",
       "publisher": "Shopify"
+    },
+    {
+      "id": "auto-1c4fdfb28d9eeecb96e8",
+      "kind": "hot",
+      "tag": "品牌运营",
+      "region": "中国",
+      "date": "2026.12.12",
+      "art": "lego",
+      "word": "DAILY SIGNAL",
+      "title": "首发破万台 闪鱼小黄人联名款开创随身WiFi国际IP联名先河",
+      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
+      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wRWJwWkVfQkoyMTFhdE9nNmNMOHNoZ0hLVjVRM2FoVDNBX1I5aEdNOF9QSDVWOEFOTzhidkNVWjY4SER1Qk1yV2xweFFla0hR?oc=5",
+      "publisher": "凤凰网财经"
     },
     {
       "id": "auto-64945a3734415c4a91c5",
@@ -869,7 +974,7 @@
       "body": "每日资讯 · 全球平台动态。点击展开查看收录说明。",
       "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43cGFEMFVXMFZycFZvOC1hNWZsc1VGekhjMHF5djMzbUNQZVRZYnFHNlliclM4SGlDdXRLMkFJT2hIbXBUTTYzZVRlY09iMEpVaERrNXlnU2xSMF8xZWNUS3JWcFlyUk0wSndIRjJJYVNDWndTRTFCZWdR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LcExZWkxXV1JrVXZEcDdkc051Z1FjT3FDalJfS0sxOHJkbDVLYWRFRXM0dFhGcDR5TVp6akxlU3BOM1dUMVNMNXQxZWVUSnVKYW41UUpRWExYTm5tWnRFZnc0TFhraVNrXzBlYmJWdS1lX3Z6b05BZEdR?oc=5",
       "publisher": "Shopify"
     },
     {
@@ -1696,111 +1801,6 @@
       "published_at": "2026-12-07T05:07:03+00:00",
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnZxVlI4SDczVzF6RjFlU1VOMlBZSXFHQkVtczI2dE83X2tUNllaUjl6Wm9GTktpbGxVeC1fQnQ2VnkybG0yT2VkeGtfSW90T1d2MjF0UWktcExVZTBuX3llX1dvZkFmOTROMGVIemRlVGlXYjlPcWprVFVmLXZnbDBXLVFYY0oyZ0E?oc=5",
       "publisher": "huacheng.gz-cmc.com"
-    },
-    {
-      "id": "auto-91ec8528f40118d0846a",
-      "kind": "hot",
-      "tag": "电商运营",
-      "region": "中国",
-      "date": "2026.12.07",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "江苏省广告赋能大健康产业专场对接活动在南京江北新区举办",
-      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-07T03:37:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9pZUZSdGctb3VMUFlCenBTUVIwWVNYMWlEb0psZ2E1M0ttejk5dmlaWFRsX1p6cFFPdjFjVGJQNXRHSXpWT08wd3NNVEswZnVDVTNQdUZZbk5kRnVXbFlhZ2d0NG1BMmtheHA5cHRrNTZDcUdvR3VMaFB3?oc=5",
-      "publisher": "紫牛新闻"
-    },
-    {
-      "id": "auto-89e6a9fcc3553cbeb418",
-      "kind": "hot",
-      "tag": "电商运营",
-      "region": "中国",
-      "date": "2026.12.07",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "2026企业家博鳌论坛系列活动举行新一代数智技术产业成果实践范本发布_行业动态",
-      "body": "每日资讯 · 中国运营动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-07T02:09:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84aG1hdUlIUW9nX3JIY3U2MExOd3VmTGFWM3Z4VmhMS0UtWUtJbElrWWRTTVhldTJabE4xSDUyRVpTUDk1d1pFMlFCd1BpdU14Y0RwVWJ2Qzk?oc=5",
-      "publisher": "投资界"
-    },
-    {
-      "id": "auto-d9c926260f5ca66f273b",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.06",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "黄金品牌，正在想办法让消费者忘掉克价",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T18:39:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rcTZmU3FOMjIwdHJPNjFZWmpnaENHSXBXZEQ2czVSaDNvdXkxclRVRmt4UGttbkJpTjRlVnpQR1IzbW41RHFBUHdHVG12QQ?oc=5",
-      "publisher": "36Kr"
-    },
-    {
-      "id": "auto-25b769e217f910573c61",
-      "kind": "hot",
-      "tag": "内容运营",
-      "region": "全球",
-      "date": "2026.12.06",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "Creator Economy: $250B Market, Platforms and Top Creators",
-      "body": "每日资讯 · 全球平台动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T14:27:10+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wSFVVTWdpU2lkS1I2MUxoNk9vV3IzVmMzUUNoR3l6UktFcnA1ZTZIY3ZkZTExTWNLN2ZhUWpHRE5vZ1NXVWM1NFJ3MWJzdGlUd0Jmd3U1Zkk?oc=5",
-      "publisher": "Everything-PR"
-    },
-    {
-      "id": "auto-a5357724e3b3175f3ddf",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "全球",
-      "date": "2026.12.06",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "Best Influencer Marketing Agencies: 11 Ranked for 2026",
-      "body": "每日资讯 · 全球品牌营销。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T14:24:18+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ickdOWVFqNi1CeTZRNVF3NTRRZnNyT3QzYVNWOGdNQVQ1VTA1SXNnRFppYjVFSXlXelBuR21LU0RGejlHNWk0NktsZmRwNXd0US0tNjJndEl6eGVzSXRKNWR3ZlpXNURWOEQ4cw?oc=5",
-      "publisher": "Everything-PR"
-    },
-    {
-      "id": "auto-32ceac21fd5e9b95d40d",
-      "kind": "hot",
-      "tag": "内容运营",
-      "region": "全球",
-      "date": "2026.12.06",
-      "art": "meta",
-      "word": "DAILY SIGNAL",
-      "title": "How Much Do OnlyFans Creators Make? Median Is $150-$180",
-      "body": "每日资讯 · 全球平台动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T14:17:16+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVdLUTJrd0IxMmxWRlh1LWoteHFQX2QzZ1NoLU5nT1p5OVJqdkFMem5FdVpoZFpVQmJXV2J4eUstcGZ0a0k2RThwbWVJbHB3U0ZDNXc4eHlhMHFJdzVtNkNja2FKbGNOR1Z6Rk1XZHdPZDJ6Qmw1NGQydGhXRnBLXw?oc=5",
-      "publisher": "Everything-PR"
-    },
-    {
-      "id": "auto-c0ebbdb8917c1d6d5a69",
-      "kind": "hot",
-      "tag": "品牌运营",
-      "region": "中国",
-      "date": "2026.12.06",
-      "art": "lego",
-      "word": "DAILY SIGNAL",
-      "title": "RDD三月破亿，赵露思能否撑起长期生意？",
-      "body": "每日资讯 · IP合作动态。点击展开查看收录说明。",
-      "extra": "这是一条自动收录的新闻标题，保留原标题语言；不代表已验证的营销成效或合作授权可用性。",
-      "published_at": "2026-12-06T08:16:00+00:00",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU1Z6RU02OVhWRUNrM24wemtyMGxoNHVRRWlpUDgyZDRKZVM2UmNHXzdCN1VLN0p3UjZxeEI4RFppR2xWbU1pZWZNbVpKd0dKMFpxTzhya2ZJUEg3YllxLUFqZmVOdFZlR0lMU2N5NG1kbUNoNUxzQWhwUmk1YjJxYWFLVVZvOFBPWi04b2FmYw?oc=5",
-      "publisher": "21财经"
     }
   ]
 }
